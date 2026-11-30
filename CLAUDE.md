@@ -28,9 +28,9 @@
 - **Part 8 抗病工程与未来展望（`docs/part8-抗病工程与未来展望/`，Ch24–Ch26）**：`ch24-从基础到抗病育种.md`、`ch25-微生物组工程与生物防治.md`、`ch26-未解决的问题与未来方向.md`
 - **附录（`docs/appendix/`）**：术语表、基因与模块速查、经典文献导引及 `版本说明与证据边界.md`
 
-### 单顶栏「科学史附册」（`docs/history/`，60 篇专题）
+### 双顶栏「科学史附册」（`docs/history/`，60 篇专题）
 
-- 独立于 27 个编号章节之外，统一收纳于单顶栏 `科学史附册`：包含 **32 篇经典基因或功能模块研究史**（`docs/history/genes/*.md`）与 **28 篇课题组研究脉络**（`docs/history/labs/*.md`），辅以总导览（`index.md`）、跨主题发现年表（`timeline.md`）与署名判断方法（`sources-and-attribution.md`）。
+- 独立于 27 个编号章节之外，在顶部导航栏直接拆分为两个清晰可见的一级栏目：**`经典基因史 (32篇)`**（`docs/history/genes/*.md`）与 **`课题组脉络 (28篇)`**（`docs/history/labs/*.md`），辅以总导览（`index.md`）、跨主题发现年表（`timeline.md`）与署名判断方法（`sources-and-attribution.md`）。
 - 目录元数据维护在 `data/history-catalog.json`；`docs/history/genes/index.md` 与 `docs/history/labs/index.md` 由 `scripts/build_history_catalog.py` 自动生成，请勿手工直接编辑生成索引。
 - 科学史写作严格遵循 `docs/history/sources-and-attribution.md`：
   - 先修概念统一置于时间轴之前的 `!!! info "阅读前先分清：概念与证据坐标"` 提示框，禁止在文章中段回退插入先修节打断年代叙事。

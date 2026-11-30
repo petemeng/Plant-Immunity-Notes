@@ -6,6 +6,25 @@
 
 本书面向高年级本科生、研究生及植物生物学与作物保护相关领域的科研人员编写。全书坚持由浅入深、以核心科学问题驱动逻辑推演，不仅阐明**细胞与组织层面的分子应答过程**，更系统复盘**关键科学假说的提出背景、竞争性解释的排除思路以及对照实验的因果推断边界**，协助读者从掌握信号网络延伸至独立审读原始文献与开展课题设计。
 
+<div class="quick-entry-grid" markdown>
+<div class="quick-entry-card" markdown>
+### [主干机制与抗病工程（Ch00–Ch26）](part1-病理舞台与免疫骨架/ch00-细胞分子与侵染基础.md)
+系统覆盖 [细胞与侵染基础](part1-病理舞台与免疫骨架/ch00-细胞分子与侵染基础.md)、[PTI–ETI 协同](part1-病理舞台与免疫骨架/ch02-PTI与ETI协同网络.md)、[PRR 早期信号](part2-组织边界与表面感知/ch04-表面模式识别与早期信号.md)、[NLR 抗病小体](part3-胞内识别与全株协调/ch05-NLR受体与抗病小体.md)、[系统免疫与预激](part3-胞内识别与全株协调/ch08-系统免疫与防御预激.md)、[根际共生](part5-根系共生与环境生态/ch14-共生识别与免疫协调.md) 与 [作物抗病育种](part8-抗病工程与未来展望/ch24-从基础到抗病育种.md)。
+</div>
+<div class="quick-entry-card" markdown>
+### [研究逻辑与实验组学技术（Ch20–Ch23）](part7-实验逻辑与研究技术/index.md)
+详解 [因果推断与 16S 定量](part7-实验逻辑与研究技术/ch20-免疫证据与因果推断.md)、[Co-IP / Y2H / BN-PAGE / TurboID](part7-实验逻辑与研究技术/ch21-蛋白质相互作用研究技术.md)、[ChIP-seq / CUT&Tag / DAP-seq / ATAC-seq](part7-实验逻辑与研究技术/ch22-表达定位与转录调控研究技术.md) 及 [CFU / ROS / 钙波 / 单核空间组学](part7-实验逻辑与研究技术/ch23-遗传学与免疫表型研究技术.md)。
+</div>
+<div class="quick-entry-card" markdown>
+### [经典基因与模块研究史（32 篇 · 支持检索）](history/genes/index.md)
+逐篇追踪 [FLS2](history/genes/FLS2.md)、[BAK1](history/genes/BAK1.md)、[BIK1](history/genes/BIK1.md)、[RBOHD](history/genes/RBOHD.md)、[ZAR1](history/genes/ZAR1.md)、[NPR1](history/genes/NPR1.md)、[EDS1/PAD4](history/genes/EDS1-PAD4-SAG101.md)、[RIN4](history/genes/RIN4.md)、[SARD1/CBP60g](history/genes/SARD1-CBP60g.md)、[XA21](history/genes/XA21.md)、[MLO](history/genes/MLO.md)、[Lr34](history/genes/Lr34.md) 等发现脉络。
+</div>
+<div class="quick-entry-card" markdown>
+### [代表性课题组学术脉络（28 篇 · 支持检索）](history/labs/index.md)
+系统梳理 [Boller](history/labs/Boller.md)、[Zipfel](history/labs/Zipfel.md)、[Dangl](history/labs/Dangl.md)、[Jones](history/labs/Jones.md)、[Parker](history/labs/Parker.md)、[Kamoun](history/labs/Kamoun.md)、[周俭民](history/labs/Zhou-Jianmin.md)、[柴继杰](history/labs/Chai-Jijie.md)、[董欣年](history/labs/Dong-Xinnian.md)、[张跃林](history/labs/Zhang-Yuelin.md)、[何胜阳](history/labs/He-Shengyang.md) 等课题组攻坚历程。
+</div>
+</div>
+
 !!! info "阅读路径指引"
     - **跨学科或基础巩固起点**：建议先浏览[学习路线、经典教材与公开课导读](learning/学习路线与知识地图.md)；若需补充植物细胞壁、质外体与共质体区室、吸器界面拓扑、分子生物学中心法则或植物病理学侵染循环等先修知识，可从基础导论 [Ch00 细胞、分子与病原侵染基础](part1-病理舞台与免疫骨架/ch00-细胞分子与侵染基础.md) 开始研读。
     - **构建全局知识框架**：读完 [Ch01 植物免疫全景](part1-病理舞台与免疫骨架/ch01-植物免疫全景.md) 后，可结合[植物免疫九维框架与拓展地图](learning/植物免疫九维框架与拓展地图.md)，将分散于各章的免疫受体、蛋白激酶、激素通路、组织空间分区与抗病育种策略纳入统一的逻辑坐标。

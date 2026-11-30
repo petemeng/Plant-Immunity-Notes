@@ -44,22 +44,36 @@ def directory(kind, records):
 
 
 def navblock(data):
-    lines = [
-        START.rstrip("\n"),
-        "  - 科学史附册:",
-        "      - 导览与配对阅读: history/index.md",
+    lines = [START.rstrip("\n")]
+    # Tab 1: 32 classic gene & module histories
+    lines += [
+        "  - 经典基因史 (32篇):",
+        "      - 基因与模块目录 (可检索): history/genes/index.md",
+        "      - 科学史总导览与配对阅读: history/index.md",
         "      - 跨主题发现年表: history/timeline.md",
+    ]
+    gene_groups = defaultdict(list)
+    for record in data["genes"]:
+        gene_groups[record[2]].append(record)
+    for category, records in gene_groups.items():
+        lines.append(f"      - {category}:")
+        for slug, name, _, _ in records:
+            lines.append(f"          - {name}: history/genes/{slug}.md")
+
+    # Tab 2: 28 representative laboratory histories
+    lines += [
+        "  - 课题组脉络 (28篇):",
+        "      - 课题组目录 (可检索): history/labs/index.md",
         "      - 资料与署名规则: history/sources-and-attribution.md",
     ]
-    for kind, label in (("genes", "经典基因研究史 (32篇)"), ("labs", "课题组研究脉络 (28篇)")):
-        lines += [f"      - {label}:", f"          - 系列目录: history/{kind}/index.md"]
-        groups = defaultdict(list)
-        for record in data[kind]:
-            groups[record[2]].append(record)
-        for category, records in groups.items():
-            lines.append(f"          - {category}:")
-            for slug, name, _, _ in records:
-                lines.append(f"              - {name}: history/{kind}/{slug}.md")
+    lab_groups = defaultdict(list)
+    for record in data["labs"]:
+        lab_groups[record[2]].append(record)
+    for category, records in lab_groups.items():
+        lines.append(f"      - {category}:")
+        for slug, name, _, _ in records:
+            lines.append(f"          - {name}: history/labs/{slug}.md")
+
     lines.append(END.rstrip("\n"))
     return "\n".join(lines) + "\n"
 
@@ -93,7 +107,7 @@ def main():
         _, after = rest.split(END, 1)
         new = before + navblock(data) + after
     else:
-        marker = "  - 附录与复习:\n"
+        marker = "  - 附录与索引:\n"
         if marker not in old:
             raise SystemExit("Missing navigation insertion point")
         new = old.replace(marker, navblock(data) + marker, 1)

@@ -2,9 +2,9 @@
 
 为什么FLS2被称为受体，而一个与免疫有关的蛋白却不能直接这样命名？为什么NPR1研究几十年仍在更新？为什么同一个抗性位点的分子解释会被后来研究修正？这些问题需要把结论放回发现过程，才能真正理解。
 
-本系列与8篇27章教材（Ch00–Ch26）并行，包含 **32篇经典基因或功能模块研究史**、**28篇课题组研究脉络**。前者以研究对象为线索，跨团队追踪证据；后者以持续的科学问题为线索，说明一个研究方向如何从遗传学走向分子机制、结构或生态。模块篇覆盖多个相关基因，因此“32篇”不等于只有32个基因。
+本系列与8篇27章教材（Ch00–Ch26）并行，包含 **32篇经典基因或功能模块研究史**、**29篇课题组研究脉络**。前者以研究对象为线索，跨团队追踪证据；后者以持续的科学问题为线索，说明一个研究方向如何从遗传学走向分子机制、结构或生态。模块篇覆盖多个相关基因，因此“32篇”不等于只有32个基因。
 
-**本次深化覆盖全部60篇。** 每篇从简要历史介绍扩展为专题研读：补足先修概念，具体拆解至少两项关键研究的竞争解释、实际发现和后续承接，增加模型或问题演进对照表。每篇四道带解析自测，两个系列共240题；FLS2、ZAR1、EDS1和NPR1另配原创机制与证据图。
+**本次深化覆盖全部61篇。** 每篇从简要历史介绍扩展为专题研读：补足先修概念，具体拆解至少两项关键研究的竞争解释、实际发现和后续承接，增加模型或问题演进对照表。每篇四道带解析自测，两个系列共244题；FLS2、ZAR1、EDS1和NPR1另配机制与证据演进图。
 
 ![基因史与课题组史如何互相参照](../assets/images/textbook/history-reading-map.svg)
 
@@ -17,7 +17,7 @@
 | 你的问题 | 阅读入口 | 能获得什么 |
 |---|---|---|
 | 我想把一个经典分子真正读懂 | [经典基因研究史：32篇](genes/index.md) | 身份、命名、关键发现、模型修订、代表论文与自测 |
-| 我想理解一个团队怎样形成研究主线 | [课题组研究脉络：28篇](labs/index.md) | 问题起点、阶段转折、证据演变、合作贡献与边界 |
+| 我想理解一个团队怎样形成研究主线 | [课题组研究脉络：29篇](labs/index.md) | 问题起点、阶段转折、证据演变、合作贡献与边界 |
 | 我想先建立年代感 | [跨主题发现年表](timeline.md) | 把不同分支的关键节点放在同一时间轴上 |
 | 我担心把历史模型当成今天的定论 | [资料、署名与判断方法](sources-and-attribution.md) | 区分发现层次，核对论文，识别过度归属与模型变化 |
 
@@ -56,8 +56,8 @@
 | 一组值得连读的问题 | 基因或机制入口 | 团队研究线索 | 阅读后应能解释 |
 |---|---|---|---|
 | 受体不只是一个配体结合蛋白 | [FLS2](genes/FLS2.md)、[BAK1](genes/BAK1.md)、[BIK1](genes/BIK1.md) | [Felix](labs/Felix.md)、[Zipfel](labs/Zipfel.md)、[何平](labs/He-Ping.md)、[单立波](labs/Shan-Libo.md) | 识别、组装、胞内传递与受体周转怎样分工 |
-| NLR并非统一的一种开关 | [ZAR1](genes/ZAR1.md)、[EDS1模块](genes/EDS1-PAD4-SAG101.md)、[ADR1/NRG1](genes/ADR1-NRG1.md) | [周俭民](labs/Zhou-Jianmin.md)、[柴继杰](labs/Chai-Jijie.md)、[Parker](labs/Parker.md)、[Jones](labs/Jones.md) | 直接通道、小分子信号与辅助执行装置有何不同 |
-| 系统防御需要代谢与转录连接 | [NPR1](genes/NPR1.md)、[ICS1/EDS5/PBS3](genes/ICS1-EDS5-PBS3.md)、[ALD1/FMO1](genes/ALD1-FMO1.md) | [董欣年](labs/Dong-Xinnian.md)、[李昕](labs/Li-Xin.md)、[张跃林](labs/Zhang-Yuelin.md)、[Pieterse](labs/Pieterse.md) | 信号合成、响应能力、蛋白状态与远距离保护怎样区分 |
+| NLR并非统一的一种开关 | [ZAR1](genes/ZAR1.md)、[EDS1模块](genes/EDS1-PAD4-SAG101.md)、[ADR1/NRG1](genes/ADR1-NRG1.md) | [周俭民](labs/Zhou-Jianmin.md)、[柴继杰](labs/Chai-Jijie.md)、[Parker](labs/Parker.md)、[Jones](labs/Jones.md)、[丁平涛](labs/Ding-Pingtao.md) | 直接通道、小分子信号、辅助执行与双层受体协同有何不同 |
+| 系统防御需要代谢与转录连接 | [NPR1](genes/NPR1.md)、[ICS1/EDS5/PBS3](genes/ICS1-EDS5-PBS3.md)、[ALD1/FMO1](genes/ALD1-FMO1.md) | [董欣年](labs/Dong-Xinnian.md)、[李昕](labs/Li-Xin.md)、[张跃林](labs/Zhang-Yuelin.md)、[Pieterse](labs/Pieterse.md)、[丁平涛](labs/Ding-Pingtao.md) | 信号合成、响应能力、蛋白状态与远距离保护怎样区分 |
 | RNA防御需要解释生成、分配与空间 | [第11章非编码RNA与抗病毒免疫](../part4-攻防博弈与多元对手/ch11-非编码RNA与抗病毒免疫.md) | [戚益军](labs/Qi-Yijun.md)、[金海翎](labs/Jin-Hailing.md)、[马文勃](labs/Ma-Wenbo.md) | 细胞内装载、细胞外载荷与接收方功能为何需要不同证据 |
 | 抗性发现为何还需要长期机制检验 | [XA21](genes/XA21.md)、[Pi-ta](genes/Pi-ta.md)、[Lr34](genes/Lr34.md)、[MLO](genes/MLO.md) | [Ronald](labs/Ronald.md)、[Dodds](labs/Dodds.md)、[Schulze-Lefert](labs/Schulze-Lefert.md) | 抗性位点、识别身份、配体模型和育种价值为何不能混写 |
 

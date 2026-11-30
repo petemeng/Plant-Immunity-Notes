@@ -37,7 +37,7 @@
 | 2013 | FLS2—BAK1结构；SOBIR1相关进展 | 配体、共受体及缺少激酶的受体怎样协作 | [FLS2](genes/FLS2.md)、[SOBIR1](genes/SOBIR1.md) |
 | 2014 | BIK1—RBOHD与LYK5 | 信号执行连接与受体分工获得更具体解释 | [RBOHD](genes/RBOHD.md)、[CERK1/LYK5](genes/CERK1-LYK5.md) |
 | 2015 | RaxX、RLP23与整合结构域研究 | 配体认知修正与识别策略多样性 | [XA21](genes/XA21.md)、[RLP23](genes/RLP23.md)、[RPS4/RRS1](genes/RPS4-RRS1.md) |
-| 2016 | FLS3与叶片水环境 | 自然变异和组织生理状态提出新问题 | [FLS3](genes/FLS3.md)、[何胜阳](labs/He-Shengyang.md) |
+| 2016 | FLS3、SARD4哌啶酸合成与叶片水环境 | 自然变异、系统免疫前体酶与组织生理状态提出新问题 | [FLS3](genes/FLS3.md)、[ALD1/FMO1](genes/ALD1-FMO1.md)、[丁平涛](labs/Ding-Pingtao.md)、[何胜阳](labs/He-Shengyang.md) |
 | 2018 | NHP代谢信号与MAPKKK连接 | 系统免疫获得化学身份，早期级联继续修订 | [ALD1/FMO1](genes/ALD1-FMO1.md)、[MPK3/MPK6](genes/MPK3-MPK6.md) |
 | 2019 | ZAR1抗病小体；水杨酸合成路径细化 | 免疫组装与跨区室代谢获得新解释 | [ZAR1](genes/ZAR1.md)、[ICS1/EDS5/PBS3](genes/ICS1-EDS5-PBS3.md) |
 | 2020 | TNL复合体结构、NPR1凝聚体和叶部群落稳态 | 免疫研究同时进入分子组装、细胞空间与群落层级 | [柴继杰](labs/Chai-Jijie.md)、[Staskawicz](labs/Staskawicz.md)、[董欣年](labs/Dong-Xinnian.md)、[何胜阳](labs/He-Shengyang.md) |
@@ -46,7 +46,7 @@
 
 | 年份 | 代表节点 | 科学问题发生的变化 | 深入阅读 |
 |---|---|---|---|
-| 2021 | PRR与NLR相互增强；ZAR1和辅助NLR通道证据 | 细胞内外识别与共同执行过程重新连接 | [周俭民](labs/Zhou-Jianmin.md)、[Jones](labs/Jones.md)、[ZAR1](genes/ZAR1.md)、[ADR1/NRG1](genes/ADR1-NRG1.md) |
+| 2021 | PRR与NLR相互增强及染色质开放景观；ZAR1和辅助NLR通道证据 | 细胞内外识别、染色质顺式调控与共同执行过程重新连接 | [周俭民](labs/Zhou-Jianmin.md)、[Jones](labs/Jones.md)、[丁平涛](labs/Ding-Pingtao.md)、[ZAR1](genes/ZAR1.md)、[ADR1/NRG1](genes/ADR1-NRG1.md) |
 | 2022 | TIR产物及EDS1受体模块 | 遗传依赖关系推进到化学信号与感知分工 | [EDS1/PAD4/SAG101](genes/EDS1-PAD4-SAG101.md)、[Parker](labs/Parker.md) |
 | 2022 | NPR1结构与变暖条件下的防御转录 | 调控因子获得结构约束，环境效应追溯到具体环节 | [NPR1](genes/NPR1.md)、[何胜阳](labs/He-Shengyang.md) |
 | 2024 | Ptr相关识别对Pi-ta经典模型的挑战 | 抗性位点名称与因果分子身份需要重新区分 | [Pi-ta](genes/Pi-ta.md) |

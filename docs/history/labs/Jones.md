@@ -155,4 +155,4 @@ Jones与Dangl提出的免疫框架具有广泛影响，但概念性综述不是�
 
 以下按相关科学问题连接；具体发现归属以正文原始文献为准。
 
-[RPS4与RRS1](../genes/RPS4-RRS1.md) · [ADR1与NRG1家族](../genes/ADR1-NRG1.md) · [番茄Cf-9](../genes/Cf9.md) · [全部基因研究史](../genes/index.md) · [课题组目录](index.md)
+[RPS4与RRS1](../genes/RPS4-RRS1.md) · [ADR1与NRG1家族](../genes/ADR1-NRG1.md) · [番茄Cf-9](../genes/Cf9.md) · [丁平涛团队](Ding-Pingtao.md) · [全部基因研究史](../genes/index.md) · [课题组目录](index.md)

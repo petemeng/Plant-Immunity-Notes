@@ -45,9 +45,9 @@ def directory(kind, records):
 
 def navblock(data):
     lines = [START.rstrip("\n")]
-    # Tab 1: 32 classic gene & module histories
+    # Tab 1: classic gene & module histories
     lines += [
-        "  - 经典基因史 (32篇):",
+        f"  - 经典基因史 ({len(data['genes'])}篇):",
         "      - 基因与模块目录 (可检索): history/genes/index.md",
         "      - 科学史总导览与配对阅读: history/index.md",
         "      - 跨主题发现年表: history/timeline.md",
@@ -60,9 +60,9 @@ def navblock(data):
         for slug, name, _, _ in records:
             lines.append(f"          - {name}: history/genes/{slug}.md")
 
-    # Tab 2: 28 representative laboratory histories
+    # Tab 2: representative laboratory histories
     lines += [
-        "  - 课题组脉络 (28篇):",
+        f"  - 课题组脉络 ({len(data['labs'])}篇):",
         "      - 课题组目录 (可检索): history/labs/index.md",
         "      - 资料与署名规则: history/sources-and-attribution.md",
     ]

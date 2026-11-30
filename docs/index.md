@@ -20,8 +20,8 @@
 逐篇追踪 [FLS2](history/genes/FLS2.md)、[BAK1](history/genes/BAK1.md)、[BIK1](history/genes/BIK1.md)、[RBOHD](history/genes/RBOHD.md)、[ZAR1](history/genes/ZAR1.md)、[NPR1](history/genes/NPR1.md)、[EDS1/PAD4](history/genes/EDS1-PAD4-SAG101.md)、[RIN4](history/genes/RIN4.md)、[SARD1/CBP60g](history/genes/SARD1-CBP60g.md)、[XA21](history/genes/XA21.md)、[MLO](history/genes/MLO.md)、[Lr34](history/genes/Lr34.md) 等发现脉络。
 </div>
 <div class="quick-entry-card" markdown>
-### [代表性课题组学术脉络（28 篇 · 支持检索）](history/labs/index.md)
-系统梳理 [Boller](history/labs/Boller.md)、[Zipfel](history/labs/Zipfel.md)、[Dangl](history/labs/Dangl.md)、[Jones](history/labs/Jones.md)、[Parker](history/labs/Parker.md)、[Kamoun](history/labs/Kamoun.md)、[周俭民](history/labs/Zhou-Jianmin.md)、[柴继杰](history/labs/Chai-Jijie.md)、[董欣年](history/labs/Dong-Xinnian.md)、[张跃林](history/labs/Zhang-Yuelin.md)、[何胜阳](history/labs/He-Shengyang.md) 等课题组攻坚历程。
+### [代表性课题组学术脉络（29 篇 · 支持检索）](history/labs/index.md)
+系统梳理 [Boller](history/labs/Boller.md)、[Zipfel](history/labs/Zipfel.md)、[Dangl](history/labs/Dangl.md)、[Jones](history/labs/Jones.md)、[Parker](history/labs/Parker.md)、[Kamoun](history/labs/Kamoun.md)、[周俭民](history/labs/Zhou-Jianmin.md)、[柴继杰](history/labs/Chai-Jijie.md)、[董欣年](history/labs/Dong-Xinnian.md)、[张跃林](history/labs/Zhang-Yuelin.md)、[何胜阳](history/labs/He-Shengyang.md)、[丁平涛](history/labs/Ding-Pingtao.md) 等课题组攻坚历程。
 </div>
 </div>
 
@@ -38,7 +38,7 @@
 
 ## 全书体系与章节导览（v2.1）
 
-全书主体共分 **八篇 27 章（Ch00–Ch26）**，按照**“病理舞台与免疫骨架 → 表面防线与早期感知 → 胞内识别与全株协调 → 多元攻防博弈 → 根系共生与生态权衡 → 演化动力学 → 实验逻辑与原图解析 → 抗病工程转化”**的学科脉络逐层展开，并配套 **60 篇科学史双系列附册**与**速查附录**。
+全书主体共分 **八篇 27 章（Ch00–Ch26）**，按照**“病理舞台与免疫骨架 → 表面防线与早期感知 → 胞内识别与全株协调 → 多元攻防博弈 → 根系共生与生态权衡 → 演化动力学 → 实验逻辑与原图解析 → 抗病工程转化”**的学科脉络逐层展开，并配套 **61 篇科学史双系列附册**与**速查附录**。
 
 | 篇章架构 | 章节目录与直达链接 | 核心科学问题 |
 |---|---|---|
@@ -51,7 +51,7 @@
 | **第六篇**<br>演化动力学 | [Ch18 免疫系统的起源与演化](part6-演化动力学/ch18-免疫系统的起源与演化.md)<br>[Ch19 病原体—宿主协同进化](part6-演化动力学/ch19-病原体宿主协同进化.md) | 从轮藻登陆到被子植物辐射演化，核心免疫模块如何起源与分化？群体水平的协同进化与平衡选择如何维持免疫受体基因的多态性？ |
 | **第七篇**<br>实验逻辑与研究技术 | [第七篇导览：从真实论文原图学起](part7-实验逻辑与研究技术/index.md)<br>[Ch20 免疫证据与因果推断](part7-实验逻辑与研究技术/ch20-免疫证据与因果推断.md)<br>[Ch21 蛋白质相互作用研究技术](part7-实验逻辑与研究技术/ch21-蛋白质相互作用研究技术.md)<br>[Ch22 表达、定位与转录调控研究技术](part7-实验逻辑与研究技术/ch22-表达定位与转录调控研究技术.md)<br>[Ch23 遗传学与免疫表型研究技术](part7-实验逻辑与研究技术/ch23-遗传学与免疫表型研究技术.md)<br>[原图来源与使用说明](part7-实验逻辑与研究技术/原图来源与使用说明.md) | 相关性、必要性与充分性证据如何严格区分？Co-IP、Y2H、Split-LUC、RT-qPCR、ChIP、遗传回补、ROS/MAPK 检测与钙成像原图各自的结论边界是什么？ |
 | **第八篇**<br>抗病工程与未来展望 | [Ch24 从基础到抗病育种](part8-抗病工程与未来展望/ch24-从基础到抗病育种.md)<br>[Ch25 微生物组工程与生物防治](part8-抗病工程与未来展望/ch25-微生物组工程与生物防治.md)<br>[Ch26 未解决的问题与未来方向](part8-抗病工程与未来展望/ch26-未解决的问题与未来方向.md) | 跨科 PRR 转移、多基因抗病盒聚合、感病基因精准编辑、uORF 翻译门控与纳米抗体工程受体（Pikobodies）如何实现田间持久抗性与稳产协同？ |
-| **科学史附册**<br>基因与学派脉络 | [科学史总导览](history/index.md) · [跨主题里程碑年表](history/timeline.md)<br>[经典基因与功能模块研究史（32篇）](history/genes/index.md)<br>[代表性课题组研究脉络（28篇）](history/labs/index.md) | 从 *FLS2*、*ZAR1*、*EDS1*、*NPR1* 到水稻 *XA21* 与小麦 *Sr35*，重要免疫机制如何在假说交锋与实验修正中逐步确立？ |
+| **科学史附册**<br>基因与学派脉络 | [科学史总导览](history/index.md) · [跨主题里程碑年表](history/timeline.md)<br>[经典基因与功能模块研究史（32篇）](history/genes/index.md)<br>[代表性课题组研究脉络（29篇）](history/labs/index.md) | 从 *FLS2*、*ZAR1*、*EDS1*、*NPR1* 到水稻 *XA21* 与小麦 *Sr35*，重要免疫机制如何在假说交锋与实验修正中逐步确立？ |
 | **附录与复习** | [术语表](appendix/术语表.md) · [模式植物与模式病原体索引](appendix/模式植物与模式病原体索引.md)<br>[推荐阅读与经典文献指引](appendix/推荐阅读与经典文献指引.md)<br>[概念辨析与常见误区](appendix/概念辨析与常见误区.md) · [版本说明与证据边界](appendix/版本说明与证据边界.md) | 核心专业术语中英文规范释义、模式宿主—病原互作体系参数、分级经典文献导引与高频概念辨析。 |
 
 ---
@@ -61,7 +61,7 @@
 1. **解剖空间定位与科学问题驱动**：在进入分子机制前，每章首先明确互作所处的组织解剖结构与生理能量约束，自然引出核心科学问题；关键基因与蛋白质首次出现时均交代其分子功能、规范中英文全称及缩写，并围绕关键实验节点解析对照设计的逻辑。
 2. **60 幅开放获取（CC BY / CC BY 4.0）论文原图与分面板导读**：全书主干与实验技术专章精选嵌入 **60 幅开放获取的奠基性与前沿研究论文原图**，辅以教材自绘三维组织解剖与多组学对比示意图。每幅论文原图均配有分面板「**读图要点**」，系统说明实验分组、阴阳对照、定量标尺与结论边界。
 3. **渐进分层结构（`??? note "专题拓展"`）与章末自测思考**：主干正文聚焦核心信号通路与因果逻辑；旁系同源分工、单双子叶作物谱系差异、高阶结构约束及科学假说修正过程则归入各节可折叠的「**专题拓展**」模块。初读时可沿主干正文把握整体脉络，深入研读或查阅文献时再展开拓展模块，并结合章末「**本章自测与思考**」检验证据推演能力。
-4. **分子机制与 60 篇科学史附册互证**：将主干章节与[经典基因研究史](history/genes/index.md)、[课题组研究脉络](history/labs/index.md)对照阅读，可清晰追踪异分支酸途径末端水杨酸合成、PTI–ETI 双向协同、NPR1 二聚体变构以及细胞表面受体配体鉴定等核心认识是如何随实验证据积累而逐步演进的。
+4. **分子机制与 61 篇科学史附册互证**：将主干章节与[经典基因研究史](history/genes/index.md)、[课题组研究脉络](history/labs/index.md)对照阅读，可清晰追踪异分支酸途径末端水杨酸合成、PTI–ETI 双向协同、NPR1 二聚体变构以及细胞表面受体配体鉴定等核心认识是如何随实验证据积累而逐步演进的。
 
 ---
 

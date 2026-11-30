@@ -141,7 +141,7 @@ Peng与Tian共同第一作者、张跃林通讯的2026年9月研究，将问题�
 
 官方身份与团队研究方向：[四川大学生命科学学院张跃林主页](https://life.scu.edu.cn/info/1048/4265.htm)。
 
-继续阅读：[李昕团队](Li-Xin.md) · [Ausubel团队](Ausubel.md) · [研究史系列](../index.md)
+继续阅读：[李昕团队](Li-Xin.md) · [丁平涛团队](Ding-Pingtao.md) · [Ausubel团队](Ausubel.md) · [研究史系列](../index.md)
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

@@ -107,25 +107,21 @@ mRNA携带可用于合成蛋白的信息。仅在互作样品中检测到植物m
 
 这些进展由多代研究者共同完成。Zhang、Weiberg、Wang、Cai、He等第一作者承担了各阶段的主要研究工作，Kaloshian、Huang、Abreu-Goodger、Birch等合作者参与不同论文。非囊泡RNA研究则来自Zand Karimi、Baldrich、Rutter及Innes、Meyers等合作团队。研究史应呈现这种共同积累，而不是把整个跨界RNA领域写成一个人的单线传记。
 
-## 自测
+## 自测与复习
 
-**1. 在细胞外囊泡相关样品中测到RNA，能否直接认定RNA位于囊泡内部？**
+??? question "1. 在细胞外囊泡相关样品中测到RNA，能否直接认定RNA位于囊泡内部？"
+    **参考答案：**不能。样品可能同时含有囊泡外RNA—蛋白复合体；共同分离、膜内定位与实际运输功能是不同层次的证据。2022年和2025年的独立研究使这个区别尤其重要。
 
-解析：不能。样品可能同时含有囊泡外RNA—蛋白复合体；共同分离、膜内定位与实际运输功能是不同层次的证据。2022年和2025年的独立研究使这个区别尤其重要。
+??? question "2. 2024年mRNA研究与早期小RNA研究只是RNA长度不同吗？"
+    **参考答案：**不是。小RNA主要涉及调控信息，mRNA可以提供翻译模板。讨论后者必须增加“接收细胞是否翻译”和“所得蛋白是否产生作用”的证据层次。
 
-**2. 2024年mRNA研究与早期小RNA研究只是RNA长度不同吗？**
+??? question "3. miR393b*名称中的星号是否说明它一定是无功能的副产物？"
+    **参考答案：**不是。命名反映历史上的链区分，功能取决于装载与靶标等证据。2011年工作将其与AGO2和宿主防御分泌联系，说明同一前体的不同链可以参加不同调控。
 
-解析：不是。小RNA主要涉及调控信息，mRNA可以提供翻译模板。讨论后者必须增加“接收细胞是否翻译”和“所得蛋白是否产生作用”的证据层次。
+??? question "4. 小RNA未与TET8标记EV共同分布，能否单独否定所有mRNA的跨界翻译？"
+    **参考答案：**不能。它对被检查的小RNA载荷和相关运输模型提出直接挑战；mRNA的来源、载体和翻译是另一组需要独立评价的命题。既不能忽略该负证据，也不能把其适用范围无限扩大。
 
-**3. miR393b*名称中的星号是否说明它一定是无功能的副产物？**
-
-解析：不是。命名反映历史上的链区分，功能取决于装载与靶标等证据。2011年工作将其与AGO2和宿主防御分泌联系，说明同一前体的不同链可以参加不同调控。
-
-**4. 小RNA未与TET8标记EV共同分布，能否单独否定所有mRNA的跨界翻译？**
-
-解析：不能。它对被检查的小RNA载荷和相关运输模型提出直接挑战；mRNA的来源、载体和翻译是另一组需要独立评价的命题。既不能忽略该负证据，也不能把其适用范围无限扩大。
-
-## 原始文献与延伸核验
+## 参考文献
 
 1. Zhang X, Zhao H, Gao S, et al. 2011. **Arabidopsis Argonaute 2 regulates innate immunity via miRNA393*-mediated silencing of a Golgi-localized SNARE gene MEMB12.** *Molecular Cell* 42:356–366. [DOI](https://doi.org/10.1016/j.molcel.2011.04.010)。
 2. Weiberg A, Wang M, Lin FM, et al. 2013. **Fungal small RNAs suppress plant immunity by hijacking host RNA interference pathways.** *Science* 342:118–123. [DOI](https://doi.org/10.1126/science.1239705)；[2025年勘误](https://doi.org/10.1126/science.aec0182)。

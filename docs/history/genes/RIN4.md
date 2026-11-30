@@ -82,7 +82,7 @@ Axtell与Staskawicz从相反方向追问：观察到的RIN4减少会不会只是
 
 可以把2002年论文读成“找到交汇点”，把2003年论文读成“确定变化的方向”。前者需要互作与功能证据相互支持，后者需要证明宿主改变并非免疫启动后的附带结果。再读2011年论文时，问题进一步收窄为：能否用更具体的蛋白状态解释前面观察到的遗传关系？
 
-这三步体现了方法互补。共免疫沉淀回答复合体关联；免疫印迹回答蛋白形式与积累；遗传学回答该关系是否影响生物学结果。它们各自有边界，合在一起才形成机制。与本书技术篇一起阅读时，应特别警惕“共沉淀即直接结合”和“条带变化即功能变化”两种跳跃。
+这三步体现了方法互补。共免疫沉淀回答复合体关联；免疫印迹回答蛋白形式与积累；遗传学回答该关系是否影响生物学结果。它们各自有边界，合在一起才形成机制。与本书[实验逻辑与研究技术篇](../../part7-实验逻辑与研究技术/ch21-蛋白质相互作用研究技术.md)一起阅读时，应特别警惕“共沉淀即直接结合”和“条带变化即功能变化”两种跳跃。
 
 ## 尚未结束的问题与贡献归属
 
@@ -102,33 +102,29 @@ Mackey、Holt、Wiig和Dangl等建立了最初交汇点；Axtell与Staskawicz提
 
 复习时建议将“蛋白数量、蛋白状态、所在位置、伙伴关系”列成四个独立变量。同一个免疫终点可能由其中不同变量引起。只有说明自己真正测到了哪一项，才能避免用“RIN4被调控”这样宽泛的句子掩盖尚未得到证据的机制。
 
-## 自测
+## 自测与复习
 
-**1. RIN4究竟是免疫正调控因子还是负调控因子？**
+??? question "1. RIN4究竟是免疫正调控因子还是负调控因子？"
+    **参考答案：**不能脱离条件二选一。它对特定受体功能、基础防御和膜过程的作用不同；需要写明背景、读出及比较对象。
 
-不能脱离条件二选一。它对特定受体功能、基础防御和膜过程的作用不同；需要写明背景、读出及比较对象。
+??? question "2. 为什么研究RIN4缺失时还要考虑RPS2背景？"
+    **参考答案：**因为缺失RIN4可能触发RPS2相关失调，掩盖其他功能。组合遗传分析能分离被监视对象本身的作用与监视系统被激活的后果。
 
-**2. 为什么研究RIN4缺失时还要考虑RPS2背景？**
+??? question "3. 2004年发现RIN4不是唯一作用对象，为什么没有推翻宿主监视模型？"
+    **参考答案：**因为监视模型解释的是植物怎样利用RIN4变化建立识别，并未逻辑上要求所有外来活动都只作用于RIN4。识别线索与全部生理靶点不能混为一个集合。
 
-因为缺失RIN4可能触发RPS2相关失调，掩盖其他功能。组合遗传分析能分离被监视对象本身的作用与监视系统被激活的后果。
+??? question "4. H⁺-ATPase与离子通道都影响离子，为什么不能用同一个机制描述？"
+    **参考答案：**膜泵利用化学能驱动转运并建立电化学条件，通道提供离子顺电化学梯度运动的路径。RIN4与膜泵的关系不能直接套用ZAR1自身形成通道的解释。
 
-**3. 2004年发现RIN4不是唯一作用对象，为什么没有推翻宿主监视模型？**
-
-因为监视模型解释的是植物怎样利用RIN4变化建立识别，并未逻辑上要求所有外来活动都只作用于RIN4。识别线索与全部生理靶点不能混为一个集合。
-
-**4. H⁺-ATPase与离子通道都影响离子，为什么不能用同一个机制描述？**
-
-膜泵利用化学能驱动转运并建立电化学条件，通道提供离子顺电化学梯度运动的路径。RIN4与膜泵的关系不能直接套用ZAR1自身形成通道的解释。
-
-## 原始论文与阅读顺序
+## 参考文献
 
 1. Mackey D, Holt BF III, Wiig A, Dangl JL. *RIN4 interacts with Pseudomonas syringae type III effector molecules and is required for RPM1-mediated resistance in Arabidopsis.* Cell, 2002. [DOI](https://doi.org/10.1016/S0092-8674(02)00661-X)。
-2. Mackey D, Belkhadir Y, Alonso JM, Ecker JR, Dangl JL. *Arabidopsis RIN4 is a target of the type III virulence effector AvrRpt2 and modulates RPS2-mediated resistance.* Cell, 2003. [DOI](https://doi.org/10.1016/S0092-8674(03)00040-0)。
-3. Axtell MJ, Staskawicz BJ. *Initiation of RPS2-specified disease resistance in Arabidopsis is coupled to the AvrRpt2-directed elimination of RIN4.* Cell, 2003. [DOI](https://doi.org/10.1016/S0092-8674(03)00036-9)。
-4. Chung EH, da Cunha L, Wu AJ, et al. *Specific threonine phosphorylation of a host target by two unrelated type III effectors activates a host innate immune receptor in plants.* Cell Host & Microbe, 2011. [PubMed](https://pubmed.ncbi.nlm.nih.gov/21320695/)。
-5. Lee D, Bourdais G, Yu G, Robatzek S, Coaker G. *Phosphorylation of the Plant Immune Regulator RPM1-INTERACTING PROTEIN4 Enhances Plant Plasma Membrane H+-ATPase Activity and Inhibits Flagellin-Triggered Immune Responses in Arabidopsis.* The Plant Cell, 2015. [全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4531345/)。
-6. Belkhadir Y, Nimchuk Z, Hubert DA, Mackey D, Dangl JL. *Arabidopsis RIN4 Negatively Regulates Disease Resistance Mediated by RPS2 and RPM1 Downstream or Independent of the NDR1 Signal Modulator and Is Not Required for the Virulence Functions of Bacterial Type III Effectors AvrRpt2 or AvrRpm1.* The Plant Cell, 2004. [DOI](https://doi.org/10.1105/tpc.104.024117)。
-7. Liu J, Elmore JM, Fuglsang AT, Palmgren MG, Staskawicz BJ, Coaker G. *RIN4 Functions with Plasma Membrane H+-ATPases to Regulate Stomatal Apertures during Pathogen Attack.* PLOS Biology, 2009. [DOI](https://doi.org/10.1371/journal.pbio.1000139)。
+2. Axtell MJ, Staskawicz BJ. *Initiation of RPS2-specified disease resistance in Arabidopsis is coupled to the AvrRpt2-directed elimination of RIN4.* Cell, 2003. [DOI](https://doi.org/10.1016/S0092-8674(03)00036-9)。
+3. Mackey D, Belkhadir Y, Alonso JM, Ecker JR, Dangl JL. *Arabidopsis RIN4 is a target of the type III virulence effector AvrRpt2 and modulates RPS2-mediated resistance.* Cell, 2003. [DOI](https://doi.org/10.1016/S0092-8674(03)00040-0)。
+4. Belkhadir Y, Nimchuk Z, Hubert DA, Mackey D, Dangl JL. *Arabidopsis RIN4 Negatively Regulates Disease Resistance Mediated by RPS2 and RPM1 Downstream or Independent of the NDR1 Signal Modulator and Is Not Required for the Virulence Functions of Bacterial Type III Effectors AvrRpt2 or AvrRpm1.* The Plant Cell, 2004. [DOI](https://doi.org/10.1105/tpc.104.024117)。
+5. Liu J, Elmore JM, Fuglsang AT, Palmgren MG, Staskawicz BJ, Coaker G. *RIN4 Functions with Plasma Membrane H+-ATPases to Regulate Stomatal Apertures during Pathogen Attack.* PLOS Biology, 2009. [DOI](https://doi.org/10.1371/journal.pbio.1000139)。
+6. Chung EH, da Cunha L, Wu AJ, et al. *Specific threonine phosphorylation of a host target by two unrelated type III effectors activates a host innate immune receptor in plants.* Cell Host & Microbe, 2011. [PubMed](https://pubmed.ncbi.nlm.nih.gov/21320695/)。
+7. Lee D, Bourdais G, Yu G, Robatzek S, Coaker G. *Phosphorylation of the Plant Immune Regulator RPM1-INTERACTING PROTEIN4 Enhances Plant Plasma Membrane H+-ATPase Activity and Inhibits Flagellin-Triggered Immune Responses in Arabidopsis.* The Plant Cell, 2015. [全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4531345/)。
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

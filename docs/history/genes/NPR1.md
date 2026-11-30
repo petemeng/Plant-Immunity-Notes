@@ -123,37 +123,32 @@ NPR1如今可理解为SA感知与防御转录组织的重要枢纽，还参与�
 
 2026年Peng、Tian、Ming、Sun、Li、Zhang等的共同贡献也应与Zhang、Gish、Li、Zheng等团队并列记录。前者含张跃林、李昕及合作研究者，后者包含郑宁等结构研究团队；作者同姓不能作为判断同一课题组的依据。贯穿这段历史的连续性来自共享科学问题，而不是某个团队包办全部层级。
 
-## 自测
+## 自测与复习
 
-**1. 为什么“PR1不表达”不能直接翻译为“NPR1不结合PR1启动子”？**
+??? question "1. 为什么“PR1不表达”不能直接翻译为“NPR1不结合PR1启动子”？"
+    **参考答案：**表达是终点，NPR1主要通过共调控伙伴组织转录。缺失可以影响多个步骤，直接DNA结合需要独立证据，且PR1与NPR1是不同基因。
 
-解析：表达是终点，NPR1主要通过共调控伙伴组织转录。缺失可以影响多个步骤，直接DNA结合需要独立证据，且PR1与NPR1是不同基因。
+??? question "2. 2022年看到活性NPR1二聚体，为什么不能与旧模型中的高分子寡聚带简单对立或等同？"
+    **参考答案：**它们涉及非共价结构组装与二硫键状态等不同概念，所用体系也不同。必须先确定测量对象，才能讨论模型支持或修正。
 
-**2. 2022年看到活性NPR1二聚体，为什么不能与旧模型中的高分子寡聚带简单对立或等同？**
+??? question "3. 为什么NPR1降解加快不一定意味着目标基因表达下降？"
+    **参考答案：**静息时清除NPR1有助于限制背景表达，激活后的核内转录又可能需要功能复合体持续更新。总量、周转速率和启动子上的有效组装不是同一变量，必须结合阶段解释。
 
-解析：它们涉及非共价结构组装与二硫键状态等不同概念，所用体系也不同。必须先确定测量对象，才能讨论模型支持或修正。
+??? question "4. TGA与MED15A在NPR1机制中分别解决什么问题？"
+    **参考答案：**TGA提供与特定调控DNA相联系的转录因子伙伴；MED15A把SA结合的NPR1连接到介体复合物及转录机器。前者帮助解释目标基因的组织，后者补足如何推动RNA合成的联系，两者不能互相替代。
 
-**3. 为什么NPR1降解加快不一定意味着目标基因表达下降？**
+## 参考文献
 
-解析：静息时清除NPR1有助于限制背景表达，激活后的核内转录又可能需要功能复合体持续更新。总量、周转速率和启动子上的有效组装不是同一变量，必须结合阶段解释。
-
-**4. TGA与MED15A在NPR1机制中分别解决什么问题？**
-
-解析：TGA提供与特定调控DNA相联系的转录因子伙伴；MED15A把SA结合的NPR1连接到介体复合物及转录机器。前者帮助解释目标基因的组织，后者补足如何推动RNA合成的联系，两者不能互相替代。
-
-## 原始论文与推荐阅读
-
-- Cao H, Bowling SA, Gordon AS, Dong X. *Characterization of an Arabidopsis mutant that is nonresponsive to inducers of systemic acquired resistance.* The Plant Cell, 1994;6:1583–1592. [DOI](https://doi.org/10.1105/tpc.6.11.1583)。
-- Cao H et al. *The Arabidopsis NPR1 gene that controls systemic acquired resistance encodes a novel protein containing ankyrin repeats.* Cell, 1997;88:57–63. [DOI](https://doi.org/10.1016/S0092-8674(00)81858-9)。
-- Ishihama N et al. *Oxicam-type non-steroidal anti-inflammatory drugs inhibit NPR1-mediated salicylic acid pathway.* Nature Communications, 2021;12:7303. [DOI](https://doi.org/10.1038/s41467-021-27489-w)。
-- Kumar S et al. *Structural basis of NPR1 in activating plant immunity.* Nature, 2022;605:561–566. [DOI](https://doi.org/10.1038/s41586-022-04699-w)。
-- Mou Z, Fan W, Dong X. *Inducers of plant systemic acquired resistance regulate NPR1 function through redox changes.* Cell, 2003;113:935–944. [DOI](https://doi.org/10.1016/S0092-8674(03)00429-X)。
-- Zavaliev R et al. *Formation of NPR1 condensates promotes cell survival during the plant immune response.* Cell, 2020;182:1093–1108.e18. [DOI](https://doi.org/10.1016/j.cell.2020.07.016)。
-- Zhang S, Gish M, Li H et al. *Transcriptional activation of plant immunity by salicylic acid.* Nature, 2026，9月16日在线发表. [DOI](https://doi.org/10.1038/s41586-026-11021-5)。
-
-- Zhang Y, Fan W, Kinkema M, Li X, Dong X. *Interaction of NPR1 with basic leucine zipper protein transcription factors that bind sequences required for salicylic acid induction of the PR-1 gene.* PNAS, 1999;96:6523–6528. [DOI](https://doi.org/10.1073/pnas.96.11.6523)。
-- Spoel SH, Mou Z, Tada Y, Spivey NW, Genschik P, Dong X. *Proteasome-mediated turnover of the transcription coactivator NPR1 plays dual roles in regulating plant immunity.* Cell, 2009;137:860–872. [DOI](https://doi.org/10.1016/j.cell.2009.03.038)。
-- Peng Y, Tian H, Ming Z et al. *Mechanisms of Transcriptional Regulation by Salicylic Acid Receptors.* Nature, 2026，9月16日在线发表. [DOI](https://doi.org/10.1038/s41586-026-11123-0)。
+1. Cao H, Bowling SA, Gordon AS, Dong X. *Characterization of an Arabidopsis mutant that is nonresponsive to inducers of systemic acquired resistance.* The Plant Cell, 1994;6:1583–1592. [DOI](https://doi.org/10.1105/tpc.6.11.1583)。
+2. Cao H et al. *The Arabidopsis NPR1 gene that controls systemic acquired resistance encodes a novel protein containing ankyrin repeats.* Cell, 1997;88:57–63. [DOI](https://doi.org/10.1016/S0092-8674(00)81858-9)。
+3. Zhang Y, Fan W, Kinkema M, Li X, Dong X. *Interaction of NPR1 with basic leucine zipper protein transcription factors that bind sequences required for salicylic acid induction of the PR-1 gene.* PNAS, 1999;96:6523–6528. [DOI](https://doi.org/10.1073/pnas.96.11.6523)。
+4. Mou Z, Fan W, Dong X. *Inducers of plant systemic acquired resistance regulate NPR1 function through redox changes.* Cell, 2003;113:935–944. [DOI](https://doi.org/10.1016/S0092-8674(03)00429-X)。
+5. Spoel SH, Mou Z, Tada Y, Spivey NW, Genschik P, Dong X. *Proteasome-mediated turnover of the transcription coactivator NPR1 plays dual roles in regulating plant immunity.* Cell, 2009;137:860–872. [DOI](https://doi.org/10.1016/j.cell.2009.03.038)。
+6. Zavaliev R et al. *Formation of NPR1 condensates promotes cell survival during the plant immune response.* Cell, 2020;182:1093–1108.e18. [DOI](https://doi.org/10.1016/j.cell.2020.07.016)。
+7. Ishihama N et al. *Oxicam-type non-steroidal anti-inflammatory drugs inhibit NPR1-mediated salicylic acid pathway.* Nature Communications, 2021;12:7303. [DOI](https://doi.org/10.1038/s41467-021-27489-w)。
+8. Kumar S et al. *Structural basis of NPR1 in activating plant immunity.* Nature, 2022;605:561–566. [DOI](https://doi.org/10.1038/s41586-022-04699-w)。
+9. Peng Y, Tian H, Ming Z et al. *Mechanisms of Transcriptional Regulation by Salicylic Acid Receptors.* Nature, 2026，9月16日在线发表. [DOI](https://doi.org/10.1038/s41586-026-11123-0)。
+10. Zhang S, Gish M, Li H et al. *Transcriptional activation of plant immunity by salicylic acid.* Nature, 2026，9月16日在线发表. [DOI](https://doi.org/10.1038/s41586-026-11021-5)。
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

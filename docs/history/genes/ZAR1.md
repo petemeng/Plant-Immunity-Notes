@@ -6,13 +6,12 @@ ZAR1即HOPZ-ACTIVATED RESISTANCE 1，是拟南芥的CNL型胞内免疫受体。�
 
 学习时先分开三个问题：**怎样感知变化，怎样组装活化，活化后具体做什么。**2019年的结构突破主要解决第二问，并为第三问提供线索；2021年的电生理与细胞证据才使第三问得到更直接解释。把两年合并成一句“2019年发现钙通道”，会丢失最值得学习的研究逻辑。
 
-## 先修：一个ZAR1分子内部也存在分工
+!!! info "阅读前先分清：概念与证据坐标"
+    **一个ZAR1分子内部也存在分工。** NLR是核苷酸结合与富亮氨酸重复受体的总称；ZAR1属于带卷曲螺旋结构域的CNL。这里的三个名称不是三个独立蛋白：氨基端的CC区参与活化装配和膜功能，中部核苷酸结合相关区域参与状态切换，羧基端LRR区参与维持静息构象并连接伙伴。识别并不必然发生在名字最像“受体”的LRR表面，更不能由LRR存在就推断它直接抓住微生物分子。
 
-NLR是核苷酸结合与富亮氨酸重复受体的总称；ZAR1属于带卷曲螺旋结构域的CNL。这里的三个名称不是三个独立蛋白：氨基端的CC区参与活化装配和膜功能，中部核苷酸结合相关区域参与状态切换，羧基端LRR区参与维持静息构象并连接伙伴。识别并不必然发生在名字最像“受体”的LRR表面，更不能由LRR存在就推断它直接抓住微生物分子。
+    核苷酸在这条历史中具有调节意义。ADP结合状态与受体静息相关；适当核苷酸状态使活化构象与寡聚装配成为可能。它不是一个消耗越多ATP就越强的普通能量模型。变构调节指某处结合或结构变化，经由蛋白内部的耦合影响另一处；因此，信息可以从RKS1传到ZAR1内部，而无需被识别的宿主蛋白直接接触ZAR1的每个功能区。
 
-核苷酸在这条历史中具有调节意义。ADP结合状态与受体静息相关；适当核苷酸状态使活化构象与寡聚装配成为可能。它不是一个消耗越多ATP就越强的普通能量模型。变构调节指某处结合或结构变化，经由蛋白内部的耦合影响另一处；因此，信息可以从RKS1传到ZAR1内部，而无需被识别的宿主蛋白直接接触ZAR1的每个功能区。
-
-另一个先修是“膜电流”与“细胞死亡”的区别。电流记录跨膜带电粒子的运动，胞内钙变化记录信号状态，死亡反映细胞最终命运。把它们排在同一模型中，需要证明彼此关系；仅看见死亡，不能倒推出具体通道存在，也不能判断通道允许哪些离子通过。
+    另一个先修是“膜电流”与“细胞死亡”的区别。电流记录跨膜带电粒子的运动，胞内钙变化记录信号状态，死亡反映细胞最终命运。把它们排在同一模型中，需要证明彼此关系；仅看见死亡，不能倒推出具体通道存在，也不能判断通道允许哪些离子通过。
 
 ## 关键年表
 
@@ -131,32 +130,28 @@ Lewis、Wu、Guttman、Desveaux等提供早期遗传入口；2015年Wang、Roux�
 
 这样的卡片能让初学者看见科学工作的连续性。一篇里程碑论文往往不是把整个领域的问题关上，而是把一个模糊问题变成几个更加精确的问题。结构、生化与遗传学各自改变了问题的可检验程度，也因此需要长期协作。
 
-## 自测
+## 自测与复习
 
-**1. 2019年看到漏斗状结构，为什么还需要2021年的研究？**
+??? question "1. 2019年看到漏斗状结构，为什么还需要2021年的研究？"
+    **参考答案：**因为形状只能提出孔道假说；实际离子导通、钙通透性及其免疫意义，需要电生理、细胞定位和功能证据。
 
-因为形状只能提出孔道假说；实际离子导通、钙通透性及其免疫意义，需要电生理、细胞定位和功能证据。
+??? question "2. ZAR1形成五聚体，是否说明所有NLR都形成五聚体？"
+    **参考答案：**不是。不同NLR的结构、激活方式和生化作用不同。ZAR1是经过详细验证的案例，推广要有新证据。
 
-**2. ZAR1形成五聚体，是否说明所有NLR都形成五聚体？**
+??? question "3. 在ZAR1—RKS1—PBL2系统中，为什么不能把PBL2、RKS1都称为同一种共受体？"
+    **参考答案：**因为它们的信息角色不同：PBL2的特定状态构成被读取的输入，RKS1读取并传递相关变化，ZAR1完成受体活化与执行装配。三者都有功能必要性，不代表它们从事相同工作。
 
-不是。不同NLR的结构、激活方式和生化作用不同。ZAR1是经过详细验证的案例，推广要有新证据。
+??? question "4. 如果只观察到活化ZAR1后植物胞内钙升高，能否排除它间接激活其他通道？"
+    **参考答案：**不能。胞内钙升高也可能由其他通道或后续损害造成。预组装复合体在人工脂膜中的导通证据，有助于把通道功能归到ZAR1装置本身；植物证据再说明其生理关联。
 
-**3. 在ZAR1—RKS1—PBL2系统中，为什么不能把PBL2、RKS1都称为同一种共受体？**
-
-因为它们的信息角色不同：PBL2的特定状态构成被读取的输入，RKS1读取并传递相关变化，ZAR1完成受体活化与执行装配。三者都有功能必要性，不代表它们从事相同工作。
-
-**4. 如果只观察到活化ZAR1后植物胞内钙升高，能否排除它间接激活其他通道？**
-
-不能。胞内钙升高也可能由其他通道或后续损害造成。预组装复合体在人工脂膜中的导通证据，有助于把通道功能归到ZAR1装置本身；植物证据再说明其生理关联。
-
-## 原始论文
+## 参考文献
 
 1. Lewis JD, Wu R, Guttman DS, Desveaux D. *Allele-specific virulence attenuation of the Pseudomonas syringae HopZ1a type III effector via the Arabidopsis ZAR1 resistance protein.* PLoS Genetics, 2010. [DOI](https://doi.org/10.1371/journal.pgen.1000894)。
-2. Wang G, Roux B, Feng F, et al. *The Decoy Substrate of a Pathogen Effector and a Pseudokinase Specify Pathogen-Induced Modified-Self Recognition and Immunity in Plants.* Cell Host & Microbe, 2015. [DOI](https://doi.org/10.1016/j.chom.2015.08.004)。
-3. Wang J, Wang J, Hu M, et al. *Ligand-triggered allosteric ADP release primes a plant NLR complex.* Science, 2019a. [DOI](https://doi.org/10.1126/science.aav5868)。
-4. Wang J, Hu M, Wang J, et al. *Reconstitution and structure of a plant NLR resistosome conferring immunity.* Science, 2019b. [DOI](https://doi.org/10.1126/science.aav5870)。
-5. Bi G, Su M, Li N, et al. *The ZAR1 resistosome is a calcium-permeable channel triggering plant immune signaling.* Cell, 2021. [DOI](https://doi.org/10.1016/j.cell.2021.05.003)。
-6. Lewis JD, Lee AHY, Hassan JA, et al. *The Arabidopsis ZED1 pseudokinase is required for ZAR1-mediated immunity induced by the Pseudomonas syringae type III effector HopZ1a.* PNAS, 2013. [DOI](https://doi.org/10.1073/pnas.1315520110)。
+2. Lewis JD, Lee AHY, Hassan JA, et al. *The Arabidopsis ZED1 pseudokinase is required for ZAR1-mediated immunity induced by the Pseudomonas syringae type III effector HopZ1a.* PNAS, 2013. [DOI](https://doi.org/10.1073/pnas.1315520110)。
+3. Wang G, Roux B, Feng F, et al. *The Decoy Substrate of a Pathogen Effector and a Pseudokinase Specify Pathogen-Induced Modified-Self Recognition and Immunity in Plants.* Cell Host & Microbe, 2015. [DOI](https://doi.org/10.1016/j.chom.2015.08.004)。
+4. Wang J, Wang J, Hu M, et al. *Ligand-triggered allosteric ADP release primes a plant NLR complex.* Science, 2019a. [DOI](https://doi.org/10.1126/science.aav5868)。
+5. Wang J, Hu M, Wang J, et al. *Reconstitution and structure of a plant NLR resistosome conferring immunity.* Science, 2019b. [DOI](https://doi.org/10.1126/science.aav5870)。
+6. Bi G, Su M, Li N, et al. *The ZAR1 resistosome is a calcium-permeable channel triggering plant immune signaling.* Cell, 2021. [DOI](https://doi.org/10.1016/j.cell.2021.05.003)。
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

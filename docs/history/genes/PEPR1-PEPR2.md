@@ -107,33 +107,28 @@ PEPR1/2系统说明，免疫既感知微生物信息，也整合植物自身状�
 
 把这条历史与FLS2对照，还可以区分信息来源与传递装置。一个配体来自微生物，另一个来自植物自身；它们仍可能动员部分共同的胞内信号组分。共享下游不意味着两类信息可以互相替代，因为配体的产生条件、组织分布和时间进程不同。植物的免疫系统由此能够综合外来分子线索与自身受损状态。
 
-## 自测
+## 自测与复习
 
-**1. PROPEP1表达升高是否等于PEPR1已经被激活？**
+??? question "1. PROPEP1表达升高是否等于PEPR1已经被激活？"
+    **参考答案：**不等于。还需考虑前体加工、活性肽的空间可达性以及受体状态。RNA、前体蛋白、成熟肽与受体输出属于不同层次。
 
-解析：不等于。还需考虑前体加工、活性肽的空间可达性以及受体状态。RNA、前体蛋白、成熟肽与受体输出属于不同层次。
+??? question "2. pepr1单突变仍响应Pep1，是否足以否定它是受体？"
+    **参考答案：**不能。PEPR2等功能重叠可以保留响应。受体身份由结合与功能证据共同建立，单突变强度受到冗余影响。
 
-**2. pepr1单突变仍响应Pep1，是否足以否定它是受体？**
+??? question "3. PEPR1和PEPR2都感知Pep1，是否说明它们对所有Pep完全等价？"
+    **参考答案：**不是。共同承担某一种配体的响应，不排除对其他配体的选择差异。2010年受体比较支持重叠识别与不同输入范围同时存在。
 
-解析：不能。PEPR2等功能重叠可以保留响应。受体身份由结合与功能证据共同建立，单突变强度受到冗余影响。
+??? question "4. MC4与PEPR1分别位于警报系统的哪一侧？"
+    **参考答案：**MC4参与细胞内前体的加工，属于信号产生侧；PEPR1在细胞表面感知可到达的成熟肽，属于接收侧。两者作用之间还隔着释放和空间可达性，不能画成同一个蛋白事件。
 
-**3. PEPR1和PEPR2都感知Pep1，是否说明它们对所有Pep完全等价？**
+## 参考文献
 
-解析：不是。共同承担某一种配体的响应，不排除对其他配体的选择差异。2010年受体比较支持重叠识别与不同输入范围同时存在。
-
-**4. MC4与PEPR1分别位于警报系统的哪一侧？**
-
-解析：MC4参与细胞内前体的加工，属于信号产生侧；PEPR1在细胞表面感知可到达的成熟肽，属于接收侧。两者作用之间还隔着释放和空间可达性，不能画成同一个蛋白事件。
-
-## 原始论文与推荐阅读
-
-- Hander T et al. *Damage on plants activates Ca2+-dependent metacaspases for release of immunomodulatory peptides.* Science, 2019;363:eaar7486. [DOI](https://doi.org/10.1126/science.aar7486)。
-- Krol E et al. *Perception of the Arabidopsis danger signal peptide 1 involves the pattern recognition receptor AtPEPR1 and its close homologue AtPEPR2.* Journal of Biological Chemistry, 2010;285:13471–13479. [DOI](https://doi.org/10.1074/jbc.M109.097394)。
-- Tang J et al. *Structural basis for recognition of an endogenous peptide by the plant receptor kinase PEPR1.* Cell Research, 2015;25:110–120. [DOI](https://doi.org/10.1038/cr.2014.161)。
-- Yamaguchi Y, Pearce G, Ryan CA. *The cell surface leucine-rich repeat receptor for AtPep1, an endogenous peptide elicitor in Arabidopsis, is functional in transgenic tobacco cells.* PNAS, 2006;103:10104–10109. [DOI](https://doi.org/10.1073/pnas.0603729103)。
-
-- Huffaker A, Pearce G, Ryan CA. *An endogenous peptide signal in Arabidopsis activates components of the innate immune response.* PNAS, 2006;103:10098–10103. [DOI](https://doi.org/10.1073/pnas.0603727103)。
-- Yamaguchi Y, Huffaker A, Bryan AC, Tax FE, Ryan CA. *PEPR2 is a second receptor for the Pep1 and Pep2 peptides and contributes to defense responses in Arabidopsis.* The Plant Cell, 2010;22:508–522. [DOI](https://doi.org/10.1105/tpc.109.068874)。
+1. Huffaker A, Pearce G, Ryan CA. *An endogenous peptide signal in Arabidopsis activates components of the innate immune response.* PNAS, 2006;103:10098–10103. [DOI](https://doi.org/10.1073/pnas.0603727103)。
+2. Yamaguchi Y, Pearce G, Ryan CA. *The cell surface leucine-rich repeat receptor for AtPep1, an endogenous peptide elicitor in Arabidopsis, is functional in transgenic tobacco cells.* PNAS, 2006;103:10104–10109. [DOI](https://doi.org/10.1073/pnas.0603729103)。
+3. Krol E et al. *Perception of the Arabidopsis danger signal peptide 1 involves the pattern recognition receptor AtPEPR1 and its close homologue AtPEPR2.* Journal of Biological Chemistry, 2010;285:13471–13479. [DOI](https://doi.org/10.1074/jbc.M109.097394)。
+4. Yamaguchi Y, Huffaker A, Bryan AC, Tax FE, Ryan CA. *PEPR2 is a second receptor for the Pep1 and Pep2 peptides and contributes to defense responses in Arabidopsis.* The Plant Cell, 2010;22:508–522. [DOI](https://doi.org/10.1105/tpc.109.068874)。
+5. Tang J et al. *Structural basis for recognition of an endogenous peptide by the plant receptor kinase PEPR1.* Cell Research, 2015;25:110–120. [DOI](https://doi.org/10.1038/cr.2014.161)。
+6. Hander T et al. *Damage on plants activates Ca2+-dependent metacaspases for release of immunomodulatory peptides.* Science, 2019;363:eaar7486. [DOI](https://doi.org/10.1126/science.aar7486)。
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

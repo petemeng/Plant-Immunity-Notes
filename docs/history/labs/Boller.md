@@ -2,7 +2,7 @@
 
 团队名称是检索入口，历史成果依据当时论文署名和单位理解；现任单位只有经官网核实后才注明。巴塞尔大学官网将Thomas Boller列为荣休教授，研究主题包括植物对微生物分子的识别。下文的“研究思路”是对公开论文的编辑归纳，并非对个人动机或内部计划的记录。[机构介绍](https://duw.unibas.ch/en/persons/thomas-boller/)
 
-**这一脉络的核心问题：没有抗体和专职免疫细胞，植物怎样从复杂环境中辨认微生物？** 阅读时可先复习第1、3章，再将这里的证据链与第21章的蛋白互作方法对照。
+**这一脉络的核心问题：没有抗体和专职免疫细胞，植物怎样从复杂环境中辨认微生物？** 阅读时可先复习[第1章植物免疫全景](../../part1-病理舞台与免疫骨架/ch01-植物免疫全景.md)与[第4章表面模式识别与早期信号](../../part2-组织边界与表面感知/ch04-表面模式识别与早期信号.md)，再将这里的证据链与[第21章蛋白质相互作用研究技术](../../part7-实验逻辑与研究技术/ch21-蛋白质相互作用研究技术.md)对照。
 
 ## 代表论文年表
 
@@ -71,11 +71,11 @@ Chinchilla等不仅分析配体与FLS2相关的结合，还利用拟南芥与番
 
 ## 第三项证据深读：2004年为什么必须走出快速反应？
 
-快速碱化、氧化响应和表达变化，能帮助追踪信号，却不能自动给出植物保护效果。一个反应也许只是伴随变化，或者强度不足以影响真实互作。Zipfel等2004年的研究将FLS2相关感知与植物防御结果连接，使模式识别不再只是细胞能“感觉到什么”的生理现象[3]。
+快速碱化、氧化响应和表达变化，能帮助追踪信号，却不能自动给出植物保护效果。一个反应也许只是伴随变化，或者强度不足以影响真实互作。Zipfel等2004年的研究将FLS2相关感知与植物防御结果连接，使模式识别不再只是细胞能“感觉到什么”的生理现象[4]。
 
 从证据逻辑上，至少需要区分感知能力、诱导后的表达状态和抗性结果。前者说明输入是否进入系统，中间层说明细胞程序是否改变，后者才涉及植物与微生物互作的结果。三层一致可以支持防御联系，但不同互作阶段仍可能使同一受体的相对贡献不同。因此，“具有抗病作用”应理解为有条件的生物学贡献，而不是包办全部抗性的总开关。
 
-同年EF-Tu工作的意义在于提供另一个输入类别[4]。若只有FLS2一个案例，模式识别仍可能被认为是鞭毛蛋白体系的特例；第二种定义明确的微生物信号出现，使研究转向受体组合的多样性。随后需要解释的是：识别不同输入的系统，为什么能产生部分重叠又不完全一致的输出？这将配体发现与受体网络研究联系起来。
+同年EF-Tu工作的意义在于提供另一个输入类别[3]。若只有FLS2一个案例，模式识别仍可能被认为是鞭毛蛋白体系的特例；第二种定义明确的微生物信号出现，使研究转向受体组合的多样性。随后需要解释的是：识别不同输入的系统，为什么能产生部分重叠又不完全一致的输出？这将配体发现与受体网络研究联系起来。
 
 ## BAK1带来的新问题：共享组分怎样保留识别差异？
 
@@ -101,32 +101,28 @@ Chinchilla等不仅分析配体与FLS2相关的结合，还利用拟南芥与番
 
 开放问题包括：模式信号在自然组织中何时可及，多个受体如何共同决定防御阈值，以及微生物感知如何与共生和正常生长兼容。阅读早期论文时，应分别记录“测到了什么”“排除了什么解释”“还缺哪一级证据”，避免只记住FLS2这个名字。
 
-## 自测与解释
+## 自测与复习
 
-**1. fls2植物对flg22不响应，是否已经证明FLS2直接结合flg22？**
+??? question "1. fls2植物对flg22不响应，是否已经证明FLS2直接结合flg22？"
+    **参考答案：**没有。它首先支持FLS2对该响应的必要性；直接结合仍需要相应生化或结构证据，并排除表达、定位等间接原因。
 
-没有。它首先支持FLS2对该响应的必要性；直接结合仍需要相应生化或结构证据，并排除表达、定位等间接原因。
+??? question "2. BAK1参与FLS2信号，是否说明生长与免疫使用同一条完整通路？"
+    **参考答案：**不能这样推论。共用一个组分与整条通路相同是不同结论，受体组合、细胞环境及下游连接仍可赋予不同输出。
 
-**2. BAK1参与FLS2信号，是否说明生长与免疫使用同一条完整通路？**
+??? question "3. 为什么从鞭毛蛋白扩展到EF-Tu，并非只是让配体清单变长？"
+    **参考答案：**它检验模式识别是否超出一个特例，并提供比较不同输入与共同输出的机会。由此才能继续讨论受体组合、识别范围和共享信号组分，而不是只解释FLS2的单一行为。
 
-不能这样推论。共用一个组分与整条通路相同是不同结论，受体组合、细胞环境及下游连接仍可赋予不同输出。
+??? question "4. 识别特征能够随FLS2改变，是否说明FLS2不需要其他细胞组分？"
+    **参考答案：**不是。它支持FLS2决定识别特异性的重要部分，但受体定位、复合体形成和下游传递仍依赖细胞环境。2007年共受体研究正说明，识别身份与有效信号装置不是同一个问题。
 
-**3. 为什么从鞭毛蛋白扩展到EF-Tu，并非只是让配体清单变长？**
-
-它检验模式识别是否超出一个特例，并提供比较不同输入与共同输出的机会。由此才能继续讨论受体组合、识别范围和共享信号组分，而不是只解释FLS2的单一行为。
-
-**4. 识别特征能够随FLS2改变，是否说明FLS2不需要其他细胞组分？**
-
-不是。它支持FLS2决定识别特异性的重要部分，但受体定位、复合体形成和下游传递仍依赖细胞环境。2007年共受体研究正说明，识别身份与有效信号装置不是同一个问题。
-
-## 核验与原始阅读
+## 参考文献
 
 本文按2026年9月核验可访问的期刊和PubMed记录；重点覆盖1999—2007年的经典证据链，不声称穷尽团队全部工作。
 
 1. Felix G et al. *Plants have a sensitive perception system for the most conserved domain of bacterial flagellin.* The Plant Journal, 1999. [论文记录](https://pubmed.ncbi.nlm.nih.gov/10377992/)
 2. Gómez-Gómez L, Boller T. *FLS2: an LRR receptor-like kinase involved in the perception of the bacterial elicitor flagellin in Arabidopsis.* Molecular Cell, 2000. [论文记录](https://pubmed.ncbi.nlm.nih.gov/10911994/)
-3. Zipfel C et al. *Bacterial disease resistance in Arabidopsis through flagellin perception.* Nature, 2004. [DOI](https://doi.org/10.1038/nature02485)
-4. Kunze G et al. *The N terminus of bacterial elongation factor Tu elicits innate immunity in Arabidopsis plants.* The Plant Cell, 2004. [论文记录](https://pubmed.ncbi.nlm.nih.gov/15548740/)
+3. Kunze G et al. *The N terminus of bacterial elongation factor Tu elicits innate immunity in Arabidopsis plants.* The Plant Cell, 2004. [论文记录](https://pubmed.ncbi.nlm.nih.gov/15548740/)
+4. Zipfel C et al. *Bacterial disease resistance in Arabidopsis through flagellin perception.* Nature, 2004. [DOI](https://doi.org/10.1038/nature02485)
 5. Chinchilla D et al. *The Arabidopsis receptor kinase FLS2 binds flg22 and determines the specificity of flagellin perception.* The Plant Cell, 2006. [论文记录](https://pubmed.ncbi.nlm.nih.gov/16377758/)
 6. Chinchilla D et al. *A flagellin-induced complex of the receptor FLS2 and BAK1 initiates plant defence.* Nature, 2007. [DOI](https://doi.org/10.1038/nature05999)
 

@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 660" role="img" aria-label="PTI早期信号时空分流、钙解码器与植物细胞因子正反馈放大网络">
+  <defs>
+    <marker id="sigG" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#1e6b43"/>
+    </marker>
+    <marker id="sigO" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#c75c14"/>
+    </marker>
+    <marker id="sigB" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#245a8c"/>
+    </marker>
+    <marker id="sigP" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#6b3fa0"/>
+    </marker>
+    <marker id="inhibR" markerWidth="8" markerHeight="10" refX="4" refY="5" orient="auto">
+      <line x1="4" y1="1" x2="4" y2="9" stroke="#a83226" stroke-width="2.4"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="1040" height="660" rx="12" fill="#ffffff" stroke="#d0dcd3" stroke-width="1.5"/>
+
+  <!-- Header + Time Axis -->
+  <rect x="0" y="0" width="1040" height="44" rx="12" fill="#1a472a"/>
+  <rect x="0" y="22" width="1040" height="22" fill="#1a472a"/>
+  <text x="24" y="28" font-family="system-ui,-apple-system,'Microsoft YaHei',sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">早期免疫信号的时空分流、Ca²⁺ 解码器与植物细胞因子（Phytocytokines）放大回路</text>
+
+  <!-- Time-scale ribbon -->
+  <rect x="16" y="52" width="1008" height="28" rx="5" fill="#e9f2ec" stroke="#c2d8c9"/>
+  <text x="140" y="70" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.5" font-weight="700" fill="#1a472a">0–30 秒：复合体组装与 RLCK 解离</text>
+  <text x="415" y="70" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.5" font-weight="700" fill="#b34e0e">5 秒–5 分钟：Ca²⁺ 内流与 ROS 爆发</text>
+  <text x="690" y="70" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.5" font-weight="700" fill="#245a8c">5–20 分钟：双轨 MAPK 与 Ca²⁺ 解码</text>
+  <text x="920" y="70" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.5" font-weight="700" fill="#6b3fa0">15–90 分钟：细胞因子正反馈与核转录</text>
+
+  <!-- Apoplast Zone -->
+  <rect x="16" y="86" width="1008" height="92" rx="6" fill="#f1f8f3" stroke="#cde0d3"/>
+  <text x="28" y="106" font-family="system-ui,sans-serif" font-size="11.5" font-weight="700" fill="#2b6340">质外体（Apoplast）</text>
+
+  <!-- Plasma Membrane Band -->
+  <rect x="16" y="178" width="1008" height="36" fill="#ebd2a0" stroke="#ba9349" stroke-width="1.4"/>
+  <text x="28" y="200" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#5e410d">质膜（PM）</text>
+
+  <!-- Cytosol Zone -->
+  <rect x="16" y="214" width="1008" height="278" fill="#fcfbf6" stroke="#e2dcc8"/>
+  <text x="28" y="236" font-family="system-ui,sans-serif" font-size="11.5" font-weight="700" fill="#5c4d2c">细胞质（Cytosol）</text>
+
+  <!-- Nucleus Zone -->
+  <rect x="290" y="502" width="734" height="108" rx="14" fill="#eef2fa" stroke="#7c96c2" stroke-width="1.8" stroke-dasharray="8,4"/>
+  <text x="312" y="524" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#234270">细胞核（Nucleus · 核孔复合体与染色质重塑）</text>
+
+  <!-- Tonoplast / Vacuole corner for PROPEP1 -->
+  <rect x="16" y="502" width="256" height="108" rx="12" fill="#f6effa" stroke="#a588bd" stroke-width="1.5"/>
+  <text x="32" y="523" font-family="system-ui,sans-serif" font-size="11.5" font-weight="700" fill="#512da8">液泡膜锚定前体库（Tonoplast）</text>
+
+  <!-- 1. PRR-BAK1 -> BIK1 hub -->
+  <rect x="94" y="138" width="88" height="84" rx="10" fill="#2d7a4f" stroke="#18472c" stroke-width="1.5"/>
+  <text x="138" y="162" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#ffffff">PRR–BAK1</text>
+  <text x="138" y="178" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#d9f2e3">配体诱导二聚化</text>
+  <text x="138" y="208" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#fff2b8">反式自磷酸化</text>
+  <rect x="112" y="106" width="52" height="20" rx="10" fill="#e06d1b"/>
+  <text x="138" y="120" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#ffffff">PAMP</text>
+
+  <!-- BIK1/RLCK VII Hub -->
+  <rect x="84" y="256" width="126" height="54" rx="10" fill="#d97724" stroke="#854208" stroke-width="1.6"/>
+  <text x="147" y="278" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#ffffff">BIK1 / RLCK VII</text>
+  <text x="147" y="296" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#fff4e8">酪氨酸/丝苏氨酸双磷酸化枢纽</text>
+  <path d="M138,224 L144,252" stroke="#1e6b43" stroke-width="2.2" marker-end="url(#sigG)"/>
+
+  <!-- 2. Ca2+ Channels on PM (CNGC2/4 + OSCA1.3) -->
+  <rect x="276" y="164" width="112" height="62" rx="8" fill="#3273a8" stroke="#194263" stroke-width="1.5"/>
+  <text x="332" y="188" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#ffffff">CNGC2/4 · OSCA1.3</text>
+  <text x="332" y="205" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#dceefa">磷酸化门控 Ca²⁺ 通道</text>
+  <text x="332" y="124" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#1d4f7a">胞外 Ca²⁺ (~1 mM)</text>
+  <path d="M332,130 L332,250" stroke="#245a8c" stroke-width="2.6" marker-end="url(#sigB)"/>
+  <path d="M210,272 C248,262 272,244 296,228" fill="none" stroke="#c75c14" stroke-width="2" marker-end="url(#sigO)"/>
+
+  <!-- Cytosolic Ca2+ Surge Hub -->
+  <ellipse cx="342" cy="288" rx="68" ry="30" fill="#dceefa" stroke="#245a8c" stroke-width="1.8"/>
+  <text x="342" y="285" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#163e66">[Ca²⁺]cyt 瞬时峰</text>
+  <text x="342" y="302" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#2c5885">100 nM → μM 级振荡签名</text>
+
+  <!-- 3. RBOHD + Apoplastic ROS Loop + PBL13 Brake -->
+  <rect x="454" y="160" width="132" height="68" rx="8" fill="#c75c14" stroke="#753104" stroke-width="1.5"/>
+  <text x="520" y="184" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">RBOHD 氧化酶</text>
+  <text x="520" y="200" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#ffe9d6">N端 S39/339/343/347 + EF-hand</text>
+  <text x="520" y="216" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#ffe9d6">跨膜电子传递 NADPH→O₂•⁻</text>
+
+  <!-- Apoplastic O2.- -> H2O2 -> PIP2;1 / HPCA1 -->
+  <rect x="466" y="100" width="124" height="36" rx="18" fill="#fff0db" stroke="#c75c14" stroke-width="1.4"/>
+  <text x="528" y="116" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#8f3c04">O₂•⁻ → SOD → H₂O₂</text>
+  <text x="528" y="130" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#9c4c16">杀菌 · 壁交联 · 气孔关闭</text>
+  <path d="M520,160 L520,140" stroke="#c75c14" stroke-width="2" marker-end="url(#sigO)"/>
+
+  <!-- Aquaporin PIP2;1 & HPCA1 -->
+  <rect x="618" y="168" width="90" height="54" rx="8" fill="#558b9e" stroke="#285161" stroke-width="1.4"/>
+  <text x="663" y="191" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#ffffff">PIP2;1 / HPCA1</text>
+  <text x="663" y="207" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#e1f3f7">H₂O₂ 跨膜/氧化感知</text>
+  <path d="M590,118 C640,118 660,136 663,164" fill="none" stroke="#c75c14" stroke-width="1.8" marker-end="url(#sigO)"/>
+
+  <!-- BIK1 & Ca2+ -> RBOHD activation + PBL13 C-term brake -->
+  <path d="M210,264 C320,236 420,236 476,230" fill="none" stroke="#c75c14" stroke-width="2" marker-end="url(#sigO)"/>
+  <path d="M402,272 L472,232" stroke="#245a8c" stroke-width="1.8" marker-end="url(#sigB)"/>
+  <rect x="466" y="252" width="122" height="40" rx="6" fill="#fbeee9" stroke="#b56557"/>
+  <text x="527" y="270" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#8a2c1d">PBL13 + E3 连接酶 PIRE</text>
+  <text x="527" y="284" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#6e3a30">磷酸化 C端 S862 促降解刹车</text>
+  <path d="M527,252 L527,232" stroke="#a83226" stroke-width="1.8" marker-end="url(#inhibR)"/>
+
+  <!-- 4. Ca2+ Decoders (CPK4/5/6/11 + CAMTA3 + CBL-CIPK) -->
+  <rect x="274" y="352" width="154" height="58" rx="8" fill="#e6f2fa" stroke="#3973a8" stroke-width="1.5"/>
+  <text x="351" y="372" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#17446e">CPK4 / CPK5 / CPK6 / CPK11</text>
+  <text x="351" y="388" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#2d5982">自带 EF-hand + 激酶域</text>
+  <text x="351" y="402" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#2d5982">正反馈磷酸化 RBOHD &amp; 入核激活 WRKY</text>
+  <path d="M346,318 L349,348" stroke="#245a8c" stroke-width="2" marker-end="url(#sigB)"/>
+  <path d="M412,358 C442,334 454,270 492,232" fill="none" stroke="#245a8c" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#sigB)"/>
+
+  <rect x="446" y="352" width="142" height="58" rx="8" fill="#e6f2fa" stroke="#3973a8" stroke-width="1.5"/>
+  <text x="517" y="372" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#17446e">CaM/CML &amp; CBL-CIPK</text>
+  <text x="517" y="388" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#2d5982">解除 CAMTA3/SR1 转录抑制</text>
+  <text x="517" y="402" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#2d5982">激活 CBP60g / SARD1 免疫枢纽</text>
+  <path d="M388,312 L482,348" stroke="#245a8c" stroke-width="1.8" marker-end="url(#sigB)"/>
+
+  <!-- 5. Dual MAPK Cascades -->
+  <rect x="614" y="264" width="182" height="72" rx="8" fill="#e8f5ec" stroke="#2e7d52" stroke-width="1.5"/>
+  <text x="705" y="284" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#184d30">主效应 MAPK 级联</text>
+  <text x="705" y="302" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#256642">MAPKKK3/5 → MKK4/5 → MPK3/6</text>
+  <text x="705" y="320" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#356e4e">RLCK VII 直接磷酸化 MAPKKK C端</text>
+
+  <rect x="614" y="352" width="182" height="62" rx="8" fill="#f0f5ea" stroke="#648c46" stroke-width="1.5"/>
+  <text x="705" y="372" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#2e5218">平行调控与受保卫级联</text>
+  <text x="705" y="389" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#3f6b22">MEKK1 → MKK1/2 → MPK4</text>
+  <text x="705" y="404" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#4f7338">释放 WRKY33 · 受 NLR SUMM2 监控</text>
+
+  <path d="M210,286 C360,322 510,308 610,298" fill="none" stroke="#1e6b43" stroke-width="2" marker-end="url(#sigG)"/>
+
+  <!-- 6. Phytocytokine Amplification Loop (MC4 -> PROPEP1 -> Pep1 -> PEPR1/2) -->
+  <rect x="52" y="368" width="174" height="58" rx="8" fill="#f3ebfa" stroke="#7a52ab" stroke-width="1.5"/>
+  <text x="139" y="388" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#4a237a">半胱氨酸蛋白酶 MC4</text>
+  <text x="139" y="405" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#5e3a8c">高浓度 Ca²⁺ 瞬时激活切割活性</text>
+  <text x="139" y="419" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#5e3a8c">（Hander et al., 2019）</text>
+  <path d="M282,302 C226,322 184,342 156,364" fill="none" stroke="#6b3fa0" stroke-width="2" marker-end="url(#sigP)"/>
+
+  <!-- PROPEP1 cleavage on tonoplast -->
+  <rect x="44" y="534" width="194" height="60" rx="8" fill="#e8dcf5" stroke="#7a52ab" stroke-width="1.4"/>
+  <text x="141" y="555" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#431d70">PROPEP1 前体 → 释放成熟 Pep1</text>
+  <text x="141" y="572" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#593585">SCOOP / PIP1 等植物细胞因子家族</text>
+  <text x="141" y="586" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#593585">把单细胞损伤放大为邻近组织警戒</text>
+  <path d="M139,426 L139,530" stroke="#6b3fa0" stroke-width="2" marker-end="url(#sigP)"/>
+
+  <!-- PEPR1/2 + MIK2 / RLK7 on right PM -->
+  <rect x="836" y="140" width="154" height="82" rx="10" fill="#6b3fa0" stroke="#3f1e69" stroke-width="1.6"/>
+  <text x="913" y="164" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#ffffff">PEPR1/2 · MIK2 · RLK7</text>
+  <text x="913" y="182" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#ebdcf7">招募 BAK1 + BIK1 二次放大</text>
+  <text x="913" y="206" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#ffe6b3">植物细胞因子受体群</text>
+
+  <rect x="852" y="102" width="122" height="24" rx="12" fill="#8e54cc"/>
+  <text x="913" y="118" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#ffffff">Pep1 / SCOOP12 / PIP1</text>
+
+  <!-- Arrow from Pep1 secretion around right to PEPR1/2, and PEPR1/2 down to MAPK/Nucleus -->
+  <rect x="822" y="266" width="180" height="86" rx="8" fill="#f5edfc" stroke="#8b62bd" stroke-width="1.4"/>
+  <text x="912" y="288" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#4a237a">正反馈锁存与全身接力</text>
+  <text x="912" y="306" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#5e3a8c">延长 MAPK/ROS 持续时间</text>
+  <text x="912" y="322" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#5e3a8c">协同乙烯/水杨酸放大局部免疫</text>
+  <text x="912" y="338" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#5e3a8c">弥补外源 PAMP 局部浓度衰减</text>
+  <path d="M913,224 L913,262" stroke="#6b3fa0" stroke-width="2" marker-end="url(#sigP)"/>
+  <path d="M822,306 L800,306" stroke="#6b3fa0" stroke-width="2" marker-end="url(#sigP)"/>
+
+  <!-- 7. Nuclear Transcriptional & Post-transcriptional Output -->
+  <path d="M351,412 L410,532" stroke="#245a8c" stroke-width="2" marker-end="url(#sigB)"/>
+  <path d="M517,412 L560,532" stroke="#245a8c" stroke-width="2" marker-end="url(#sigB)"/>
+  <path d="M705,416 L705,532" stroke="#1e6b43" stroke-width="2.2" marker-end="url(#sigG)"/>
+  <path d="M912,354 L876,532" stroke="#6b3fa0" stroke-width="2" marker-end="url(#sigP)"/>
+
+  <rect x="316" y="536" width="218" height="60" rx="8" fill="#ffffff" stroke="#5b7eb3" stroke-width="1.4"/>
+  <text x="425" y="556" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#1d3b69">CPK + MPK 协同转录因子库</text>
+  <text x="425" y="573" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#325282">WRKY33 / WRKY8 / WRKY28 / ERF</text>
+  <text x="425" y="588" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#4a6894">驱动 CYP79B2/PAD3（樟疫素）与 PROPEP</text>
+
+  <rect x="552" y="536" width="222" height="60" rx="8" fill="#ffffff" stroke="#5b7eb3" stroke-width="1.4"/>
+  <text x="663" y="556" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#1d3b69">免疫主控调节子与染色质记忆</text>
+  <text x="663" y="573" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#325282">SARD1 / CBP60g → ICS1（水杨酸合成）</text>
+  <text x="663" y="588" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#4a6894">H3K4me3 / H3K9ac 组蛋白修饰建立预激</text>
+
+  <rect x="790" y="536" width="214" height="60" rx="8" fill="#ffffff" stroke="#5b7eb3" stroke-width="1.4"/>
+  <text x="897" y="556" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#1d3b69">转录后与翻译重编程（uORF）</text>
+  <text x="897" y="573" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#325282">TBF1 等 uORF 释放预存 mRNA 快速翻译</text>
+  <text x="897" y="588" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#4a6894">补充 RBOHD/BIK1 蛋白池衔接 ETI</text>
+
+  <!-- Footer summary -->
+  <rect x="16" y="618" width="1008" height="32" rx="6" fill="#edf4ef" stroke="#c4d9ca"/>
+  <text x="32" y="639" font-family="system-ui,-apple-system,'Microsoft YaHei',sans-serif" font-size="11.5" fill="#1a472a">
+    <tspan font-weight="700">网络耦合原理：</tspan>CPK 与 MAPK 并非孤立平行线，而是在 RBOHD 膜端与 WRKY/CBP60g 核端形成“双保险与门/或门”，再经 MC4–Pep1–PEPR 回路将瞬时识别锁定为组织级抗性。
+  </text>
+</svg>

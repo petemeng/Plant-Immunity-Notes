@@ -6,6 +6,11 @@ MLO通常指MILDEW RESISTANCE LOCUS O相关基因及蛋白家族。大麦中具�
 
 它与典型显性抗性受体提供不同思路：抗性不一定来自增加一个识别器，也可能来自宿主某种功能缺失后，微生物不能再顺利建立相互作用。本篇学习目标是理解感病因子、正常生理功能与抗性代价之间的关系，避免把“感病基因”理解为植物专门帮助病原的基因。
 
+!!! info "阅读前先分清：概念与证据坐标"
+    **隐性抗性、家族冗余与同源拷贝不是同一个概念。** 隐性描述等位基因组合与表型的关系。当一个正常拷贝仍能提供足够功能，失功能性状往往要在缺少足够正常活动时才显现。它不能独自告诉我们蛋白位于何处、是否运输离子，或是否参与识别。MLO史说明抗性方向可以来自宿主功能减少，但“隐性”绝不是一个完整分子机制名称。
+
+    家族冗余则发生在不同基因之间。拟南芥MLO2、MLO6与MLO12是不同成员，贡献并不相等；小麦相关拷贝分布于多个亚基因组，涉及多倍体形成后的同源功能保留。这两种情况都会掩盖单一改变的表型，但演化来源和遗传关系不同。用一个统一的“MLO基因”概括所有物种，容易丢失真正需要解释的基因剂量问题。
+
 ## 关键年表
 
 | 年份 | 认识转折 | 原始研究 |
@@ -48,12 +53,6 @@ Consonni等2006年研究拟南芥的相关家族成员，表明MLO相关感病�
 论文页面附有后续作者更正，阅读应使用期刊当前版本。对于任何应用性结论，抗性表现、发育代价和田间稳定性也应分别评估，不能用“可遗传”替代“所有环境下没有代价”。
 
 ## 怎样拆解MLO的证据链
-
-### 先修：隐性抗性、家族冗余与同源拷贝不是同一个概念
-
-隐性描述等位基因组合与表型的关系。当一个正常拷贝仍能提供足够功能，失功能性状往往要在缺少足够正常活动时才显现。它不能独自告诉我们蛋白位于何处、是否运输离子，或是否参与识别。MLO史说明抗性方向可以来自宿主功能减少，但“隐性”绝不是一个完整分子机制名称。
-
-家族冗余则发生在不同基因之间。拟南芥MLO2、MLO6与MLO12是不同成员，贡献并不相等；小麦相关拷贝分布于多个亚基因组，涉及多倍体形成后的同源功能保留。这两种情况都会掩盖单一改变的表型，但演化来源和遗传关系不同。用一个统一的“MLO基因”概括所有物种，容易丢失真正需要解释的基因剂量问题。
 
 ### 深读一：1997年，怎样把异常抗性归因于一种正常宿主功能
 
@@ -113,32 +112,28 @@ Consonni等2006年在拟南芥中确定MLO2、MLO6和MLO12对相关感病性的�
 
 未解问题不只是“还能应用到多少作物”，还包括MLO正常功能如何随组织和环境变化，以及防御收益与生理成本能否被准确预测。与[DMR6研究史](DMR6.md)对读，可看到感病相关基因并不是一种机制单一的类别。
 
-## 自测
+## 自测与复习
 
-**1. 为什么感病相关基因不等于“专门帮助病原的基因”？**
+??? question "1. 为什么感病相关基因不等于“专门帮助病原的基因”？"
+    **参考答案：**因为基因通常具有正常生理作用，微生物相互作用可能依赖该作用。疾病命名只记录观察到的表型方向。
 
-因为基因通常具有正常生理作用，微生物相互作用可能依赖该作用。疾病命名只记录观察到的表型方向。
+??? question "2. 一个小麦MLO拷贝改变后没有强表型，能否否定MLO机制？"
+    **参考答案：**不能。多倍体中的其他拷贝可能补偿，需要考虑成员、剂量和遗传背景，而非只凭单一阴性结果判断。
 
-**2. 一个小麦MLO拷贝改变后没有强表型，能否否定MLO机制？**
+??? question "3. MLO与钙调蛋白相关，是否足以证明MLO是钙通道？"
+    **参考答案：**不足。钙调蛋白可调节多种蛋白；互作与遗传功能说明连接关系，通道性质需要独立的运输或电生理证据。
 
-不能。多倍体中的其他拷贝可能补偿，需要考虑成员、剂量和遗传背景，而非只凭单一阴性结果判断。
+??? question "4. 拟南芥mlo抗性涉及色氨酸来源代谢，能否要求大麦使用同一种产物？"
+    **参考答案：**不能。宿主功能可以保守，而物种具有不同代谢资源。需要区分保守的遗传关系和在特定物种中获得的化学机制。
 
-**3. MLO与钙调蛋白相关，是否足以证明MLO是钙通道？**
-
-不足。钙调蛋白可调节多种蛋白；互作与遗传功能说明连接关系，通道性质需要独立的运输或电生理证据。
-
-**4. 拟南芥mlo抗性涉及色氨酸来源代谢，能否要求大麦使用同一种产物？**
-
-不能。宿主功能可以保守，而物种具有不同代谢资源。需要区分保守的遗传关系和在特定物种中获得的化学机制。
-
-## 原始论文
+## 参考文献
 
 1. Büschges R, Hollricher K, Panstruga R, et al. *The barley Mlo gene: a novel control element of plant pathogen resistance.* Cell, 1997. [DOI](https://doi.org/10.1016/S0092-8674(00)81912-1)。
 2. Kim MC, Panstruga R, Elliott C, et al. *Calmodulin interacts with MLO protein to regulate defence against mildew in barley.* Nature, 2002. [DOI](https://doi.org/10.1038/416447a)。
-3. Consonni C, Humphry ME, Hartmann HA, et al. *Conserved requirement for a plant host cell protein in powdery mildew pathogenesis.* Nature Genetics, 2006. [DOI](https://doi.org/10.1038/ng1806)。
-4. Wang Y, Cheng X, Shan Q, Zhang Y, Liu J, Gao C, Qiu JL. *Simultaneous editing of three homoeoalleles in hexaploid bread wheat confers heritable resistance to powdery mildew.* Nature Biotechnology, 2014. [DOI](https://doi.org/10.1038/nbt.2969)。期刊页面含后续作者更正。
-5. Piffanelli P, Zhou F, Casais C, et al. *The barley MLO modulator of defense and cell death is responsive to biotic and abiotic stress stimuli.* Plant Physiology, 2002. [DOI](https://doi.org/10.1104/pp.010954)。
-6. Consonni C, Bednarek P, Humphry M, et al. *Tryptophan-derived metabolites are required for antifungal defense in the Arabidopsis mlo2 mutant.* Plant Physiology, 2010. [DOI](https://doi.org/10.1104/pp.109.147660)。
+3. Piffanelli P, Zhou F, Casais C, et al. *The barley MLO modulator of defense and cell death is responsive to biotic and abiotic stress stimuli.* Plant Physiology, 2002. [DOI](https://doi.org/10.1104/pp.010954)。
+4. Consonni C, Humphry ME, Hartmann HA, et al. *Conserved requirement for a plant host cell protein in powdery mildew pathogenesis.* Nature Genetics, 2006. [DOI](https://doi.org/10.1038/ng1806)。
+5. Consonni C, Bednarek P, Humphry M, et al. *Tryptophan-derived metabolites are required for antifungal defense in the Arabidopsis mlo2 mutant.* Plant Physiology, 2010. [DOI](https://doi.org/10.1104/pp.109.147660)。
+6. Wang Y, Cheng X, Shan Q, Zhang Y, Liu J, Gao C, Qiu JL. *Simultaneous editing of three homoeoalleles in hexaploid bread wheat confers heritable resistance to powdery mildew.* Nature Biotechnology, 2014. [DOI](https://doi.org/10.1038/nbt.2969)。期刊页面含后续作者更正。
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

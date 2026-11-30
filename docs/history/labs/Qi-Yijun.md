@@ -116,31 +116,27 @@ tRNA最熟悉的角色是在翻译过程中连接氨基酸与密码子，但从t
 
 尚可继续追问：感染时哪些RNA变化是主动调控，哪些只是细胞状态改变的结果？不同AGO之间的分工如何随组织变化？免疫相关小RNA的生成与其实际作用位置怎样协调？这些问题也说明，RNA基础机制和抗病结果之间仍需要持续建立因果连接。
 
-## 自测
+## 自测与复习
 
-**1. 感染后一种小RNA总量增加，能否认定它的调控作用一定增强？**
+??? question "1. 感染后一种小RNA总量增加，能否认定它的调控作用一定增强？"
+    **参考答案：**不能。还要看它是否进入功能性复合体、能否接触靶标，以及靶标和生理输出是否变化。
 
-解析：不能。还要看它是否进入功能性复合体、能否接触靶标，以及靶标和生理输出是否变化。
+??? question "2. SERRATE凝聚体促进miRNA加工，是否意味着这篇论文已经证明所有miRNA都促进抗病？"
+    **参考答案：**没有。加工机制是基础层面的发现，不同miRNA的靶标和防御效果需要分别研究。
 
-**2. SERRATE凝聚体促进miRNA加工，是否意味着这篇论文已经证明所有miRNA都促进抗病？**
+??? question "3. 核内AGO1促进某些基因转录，是否推翻它参与胞质靶RNA抑制的经典作用？"
+    **参考答案：**没有。两个结论涉及不同空间、伙伴和反应层次。应分别说明哪一类AGO1复合体在什么背景中发挥哪种作用，而不是强迫同一蛋白在所有场景中保持同一调控方向。
 
-解析：没有。加工机制是基础层面的发现，不同miRNA的靶标和防御效果需要分别研究。
+??? question "4. 为什么tRNA来源RNA的末端化学状态也属于生物学解释的一部分？"
+    **参考答案：**它可能影响检测覆盖及RNA与分子伙伴的关系。某类末端不易被常规方法捕获时，测序稀少不足以证明生物学上不重要；同时，补充检测到RNA仍需要装载、靶标和生理证据才能赋予功能。
 
-**3. 核内AGO1促进某些基因转录，是否推翻它参与胞质靶RNA抑制的经典作用？**
+## 参考文献
 
-解析：没有。两个结论涉及不同空间、伙伴和反应层次。应分别说明哪一类AGO1复合体在什么背景中发挥哪种作用，而不是强迫同一蛋白在所有场景中保持同一调控方向。
-
-**4. 为什么tRNA来源RNA的末端化学状态也属于生物学解释的一部分？**
-
-解析：它可能影响检测覆盖及RNA与分子伙伴的关系。某类末端不易被常规方法捕获时，测序稀少不足以证明生物学上不重要；同时，补充检测到RNA仍需要装载、靶标和生理证据才能赋予功能。
-
-## 原始论文与身份来源
-
-- Gu H, Lian B, Yuan Y, Kong C, Li Y, Liu C, Qi Y. **A 5′ tRNA-Ala-derived small RNA regulates anti-fungal defense in plants.** *Science China Life Sciences*, 2022;65:1–15，2021年在线. [DOI](https://doi.org/10.1007/s11427-021-2017-1)
-- Liu C, Xin Y, Xu L, et al. **Arabidopsis ARGONAUTE 1 binds chromatin to promote gene transcription in response to hormones and stresses.** *Developmental Cell*, 2018;44:348–361.e7，2017年在线. [DOI](https://doi.org/10.1016/j.devcel.2017.12.002)
-- Mi S, Cai T, Hu Y, et al. **Sorting of small RNAs into Arabidopsis Argonaute complexes is directed by the 5′ terminal nucleotide.** *Cell*, 2008;133:116–127. [DOI](https://doi.org/10.1016/j.cell.2008.02.034)
-- Wu J, Yang Z, Wang Y, et al. **Viral-inducible Argonaute18 confers broad-spectrum virus resistance in rice by sequestering a host microRNA.** *eLife*, 2015;4:e05733. [DOI](https://doi.org/10.7554/eLife.05733)
-- Xie D, Chen M, Niu J, et al. **Phase separation of SERRATE drives dicing body assembly and promotes miRNA processing in Arabidopsis.** *Nature Cell Biology*, 2021;23:32–39，2020年在线. [DOI](https://doi.org/10.1038/s41556-020-00606-5)
+1. Mi S, Cai T, Hu Y, et al. **Sorting of small RNAs into Arabidopsis Argonaute complexes is directed by the 5′ terminal nucleotide.** *Cell*, 2008;133:116–127. [DOI](https://doi.org/10.1016/j.cell.2008.02.034)
+2. Wu J, Yang Z, Wang Y, et al. **Viral-inducible Argonaute18 confers broad-spectrum virus resistance in rice by sequestering a host microRNA.** *eLife*, 2015;4:e05733. [DOI](https://doi.org/10.7554/eLife.05733)
+3. Liu C, Xin Y, Xu L, et al. **Arabidopsis ARGONAUTE 1 binds chromatin to promote gene transcription in response to hormones and stresses.** *Developmental Cell*, 2018;44:348–361.e7，2017年在线. [DOI](https://doi.org/10.1016/j.devcel.2017.12.002)
+4. Xie D, Chen M, Niu J, et al. **Phase separation of SERRATE drives dicing body assembly and promotes miRNA processing in Arabidopsis.** *Nature Cell Biology*, 2021;23:32–39，2020年在线. [DOI](https://doi.org/10.1038/s41556-020-00606-5)
+5. Gu H, Lian B, Yuan Y, Kong C, Li Y, Liu C, Qi Y. **A 5′ tRNA-Ala-derived small RNA regulates anti-fungal defense in plants.** *Science China Life Sciences*, 2022;65:1–15，2021年在线. [DOI](https://doi.org/10.1007/s11427-021-2017-1)
 
 身份与领域：[清华大学生命科学学院官方介绍](https://life.tsinghua.edu.cn/info/1053/1433.htm)。核验日期：2026-09-19。
 

@@ -109,33 +109,28 @@ LYK4与LYK5联合缺失比单独缺失更严重，则支持两者存在功能重
 
 早期工作包含Miya、Kaku、Shibuya、Shirasu等合作研究；水稻路线由Shimizu及相关团队推进；结构工作汇集Liu、周俭民、柴继杰等；LYK5研究由Cao、Liang、Stacey等合作完成。发现受体、解释结构和重建伙伴分工，是不同论文与人员的贡献。
 
-## 自测
+## 自测与复习
 
-**1. cerk1表型比lyk5更强，是否足以说明CERK1的配体亲和力更高？**
+??? question "1. cerk1表型比lyk5更强，是否足以说明CERK1的配体亲和力更高？"
+    **参考答案：**不足。表型强度还取决于信号位置、伙伴冗余和补偿；结合亲和力需要独立测量。必需激酶可以比存在冗余的配体结合组分产生更强缺失表型。
 
-解析：不足。表型强度还取决于信号位置、伙伴冗余和补偿；结合亲和力需要独立测量。必需激酶可以比存在冗余的配体结合组分产生更强缺失表型。
+??? question "2. 2014年的LYK5发现是否使2012年的CERK1结构失去意义？"
+    **参考答案：**没有。后者描述CERK1的真实分子性质，前者补充更完整的生理受体组成。重构体系中能发生的过程与细胞内主要采用的组合需要相互校验。
 
-**2. 2014年的LYK5发现是否使2012年的CERK1结构失去意义？**
+??? question "3. 为什么LYK5的胞内区域没有表现出与CERK1相同的典型激酶活性，仍不妨碍它成为重要受体组分？"
+    **参考答案：**受体复合体可以分工。配体结合和伙伴组织本身就是功能，催化信号可由CERK1提供。不能把“受体样蛋白的重要性”限定为“自身具有强激酶活性”。
 
-解析：没有。后者描述CERK1的真实分子性质，前者补充更完整的生理受体组成。重构体系中能发生的过程与细胞内主要采用的组合需要相互校验。
+??? question "4. LYK4研究怎样为2014年LYK5模型提供桥梁？"
+    **参考答案：**它提前表明CERK1之外的成员也影响几丁质响应。随后LYK4与LYK5的功能重叠解释了部分单缺失表型较弱的原因，把额外成员从零散现象整合进分工模型。
 
-**3. 为什么LYK5的胞内区域没有表现出与CERK1相同的典型激酶活性，仍不妨碍它成为重要受体组分？**
+## 参考文献
 
-解析：受体复合体可以分工。配体结合和伙伴组织本身就是功能，催化信号可由CERK1提供。不能把“受体样蛋白的重要性”限定为“自身具有强激酶活性”。
-
-**4. LYK4研究怎样为2014年LYK5模型提供桥梁？**
-
-解析：它提前表明CERK1之外的成员也影响几丁质响应。随后LYK4与LYK5的功能重叠解释了部分单缺失表型较弱的原因，把额外成员从零散现象整合进分工模型。
-
-## 原始论文与推荐阅读
-
-- Cao Y et al. *The kinase LYK5 is a major chitin receptor in Arabidopsis and forms a chitin-induced complex with related kinase CERK1.* eLife, 2014;3:e03766. [DOI](https://doi.org/10.7554/eLife.03766)。
-- Liu T et al. *Chitin-induced dimerization activates a plant immune receptor.* Science, 2012;336:1160–1164. [DOI](https://doi.org/10.1126/science.1218867)。
-- Miya A et al. *CERK1, a LysM receptor kinase, is essential for chitin elicitor signaling in Arabidopsis.* PNAS, 2007;104:19613–19618. [DOI](https://doi.org/10.1073/pnas.0705147104)。
-- Shimizu T et al. *Two LysM receptor molecules, CEBiP and OsCERK1, cooperatively regulate chitin elicitor signaling in rice.* The Plant Journal, 2010;64:204–214. [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC2996852/)。
-
-- Petutschnig EK, Jones AME, Serazetdinova L, Lipka U, Lipka V. *The lysin motif receptor-like kinase (LysM-RLK) CERK1 is a major chitin-binding protein in Arabidopsis thaliana and subject to chitin-induced phosphorylation.* Journal of Biological Chemistry, 2010;285:28902–28911. [DOI](https://doi.org/10.1074/jbc.M110.116657)。
-- Wan J, Tanaka K, Zhang XC, et al. *LYK4, a lysin motif receptor-like kinase, is important for chitin signaling and plant innate immunity in Arabidopsis.* Plant Physiology, 2012;160:396–406. [DOI](https://doi.org/10.1104/pp.112.201699)。
+1. Miya A et al. *CERK1, a LysM receptor kinase, is essential for chitin elicitor signaling in Arabidopsis.* PNAS, 2007;104:19613–19618. [DOI](https://doi.org/10.1073/pnas.0705147104)。
+2. Petutschnig EK, Jones AME, Serazetdinova L, Lipka U, Lipka V. *The lysin motif receptor-like kinase (LysM-RLK) CERK1 is a major chitin-binding protein in Arabidopsis thaliana and subject to chitin-induced phosphorylation.* Journal of Biological Chemistry, 2010;285:28902–28911. [DOI](https://doi.org/10.1074/jbc.M110.116657)。
+3. Shimizu T et al. *Two LysM receptor molecules, CEBiP and OsCERK1, cooperatively regulate chitin elicitor signaling in rice.* The Plant Journal, 2010;64:204–214. [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC2996852/)。
+4. Liu T et al. *Chitin-induced dimerization activates a plant immune receptor.* Science, 2012;336:1160–1164. [DOI](https://doi.org/10.1126/science.1218867)。
+5. Wan J, Tanaka K, Zhang XC, et al. *LYK4, a lysin motif receptor-like kinase, is important for chitin signaling and plant innate immunity in Arabidopsis.* Plant Physiology, 2012;160:396–406. [DOI](https://doi.org/10.1104/pp.112.201699)。
+6. Cao Y et al. *The kinase LYK5 is a major chitin receptor in Arabidopsis and forms a chitin-induced complex with related kinase CERK1.* eLife, 2014;3:e03766. [DOI](https://doi.org/10.7554/eLife.03766)。
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

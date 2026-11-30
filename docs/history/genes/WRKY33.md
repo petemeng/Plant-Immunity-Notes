@@ -109,34 +109,29 @@ Zhou等的结果支持CPK5/6与MPK3/6对WRKY33不同功能属性的调节：钙�
 
 尚可追问：WRKY33如何在不同细胞选择靶基因？它的活性如何终止？不同代谢支路如何竞争资源？这些问题提示我们，转录因子是一种受上下文约束的调节者，而不是可以脱离条件单独解释所有表型的标签。
 
-## 自测
+## 自测与复习
 
-**1. 某条件下WRKY33的RNA增加，能否认定其全部靶基因已经被激活？**
+??? question "1. 某条件下WRKY33的RNA增加，能否认定其全部靶基因已经被激活？"
+    **参考答案：**不能。蛋白积累、定位、磷酸化、DNA占据及转录伙伴都可能限制输出；RNA量只反映其中一层。
 
-解析：不能。蛋白积累、定位、磷酸化、DNA占据及转录伙伴都可能限制输出；RNA量只反映其中一层。
+??? question "2. MPK3/MPK6与CPK5/CPK6都作用于WRKY33，是否意味着两类激酶完全冗余？"
+    **参考答案：**不是。它们可以调节不同功能层面。是否冗余必须由具体条件下的遗传和功能证据判断。
 
-**2. MPK3/MPK6与CPK5/CPK6都作用于WRKY33，是否意味着两类激酶完全冗余？**
+??? question "3. WRKY33促进ACS2/6表达，与它促进PAD3表达有什么区别？"
+    **参考答案：**ACS2/6参与乙烯前体的合成，PAD3参与camalexin代谢，二者属于不同输出。共同受到WRKY33调控说明信号可协调多类化学过程，不意味着这些酶承担同一个反应。
 
-解析：不是。它们可以调节不同功能层面。是否冗余必须由具体条件下的遗传和功能证据判断。
+??? question "4. 为什么不能把2008年MPK4复合体结果与2011年MPK3/6结果直接画成唯一连续步骤？"
+    **参考答案：**前者主要解释复合体约束与释放，后者解释直接磷酸化及代谢调控。二者可能在网络中联系，但不同体系中的结果不能自动确定固定时序或所有刺激下的依赖关系。
 
-**3. WRKY33促进ACS2/6表达，与它促进PAD3表达有什么区别？**
+## 参考文献
 
-解析：ACS2/6参与乙烯前体的合成，PAD3参与camalexin代谢，二者属于不同输出。共同受到WRKY33调控说明信号可协调多类化学过程，不意味着这些酶承担同一个反应。
-
-**4. 为什么不能把2008年MPK4复合体结果与2011年MPK3/6结果直接画成唯一连续步骤？**
-
-解析：前者主要解释复合体约束与释放，后者解释直接磷酸化及代谢调控。二者可能在网络中联系，但不同体系中的结果不能自动确定固定时序或所有刺激下的依赖关系。
-
-## 原始论文
-
-- Birkenbihl RP, Diezel C, Somssich IE. **Arabidopsis WRKY33 is a key transcriptional regulator of hormonal and metabolic responses toward Botrytis cinerea infection.** *Plant Physiology*, 2012;159:266–285. [DOI](https://doi.org/10.1104/pp.111.192641)
-- Mao G, et al. **Phosphorylation of a WRKY transcription factor by two pathogen-responsive MAPKs drives phytoalexin biosynthesis in Arabidopsis.** *The Plant Cell*, 2011;23:1639–1653. [DOI](https://doi.org/10.1105/tpc.111.084996)
-- Zheng Z, AbuQamar S, Chen Z, Mengiste T. **Arabidopsis WRKY33 transcription factor is required for resistance to necrotrophic fungal pathogens.** *The Plant Journal*, 2006;48:592–605. [DOI](https://doi.org/10.1111/j.1365-313X.2006.02901.x)
-- Zhou J, et al. **Differential phosphorylation of the transcription factor WRKY33 by the protein kinases CPK5/CPK6 and MPK3/MPK6 cooperatively regulates camalexin biosynthesis in Arabidopsis.** *The Plant Cell*, 2020;32:2621–2638. [DOI](https://doi.org/10.1105/tpc.19.00971)
-
-- Qiu JL, Fiil BK, Petersen K et al. **Arabidopsis MAP kinase 4 regulates gene expression through transcription factor release in the nucleus.** *The EMBO Journal*, 2008;27:2214–2221. [DOI](https://doi.org/10.1038/emboj.2008.147)
-- Li G, Meng X, Wang R et al. **Dual-level regulation of ACC synthase activity by MPK3/MPK6 cascade and its downstream WRKY transcription factor during ethylene induction in Arabidopsis.** *PLoS Genetics*, 2012;8:e1002767. [DOI](https://doi.org/10.1371/journal.pgen.1002767)
-- Liu S et al. **Negative regulation of ABA signaling by WRKY33 is critical for Arabidopsis immunity towards Botrytis cinerea 2100.** *eLife*, 2015;4:e07295. [DOI](https://doi.org/10.7554/eLife.07295)
+1. Zheng Z, AbuQamar S, Chen Z, Mengiste T. **Arabidopsis WRKY33 transcription factor is required for resistance to necrotrophic fungal pathogens.** *The Plant Journal*, 2006;48:592–605. [DOI](https://doi.org/10.1111/j.1365-313X.2006.02901.x)
+2. Qiu JL, Fiil BK, Petersen K et al. **Arabidopsis MAP kinase 4 regulates gene expression through transcription factor release in the nucleus.** *The EMBO Journal*, 2008;27:2214–2221. [DOI](https://doi.org/10.1038/emboj.2008.147)
+3. Mao G, et al. **Phosphorylation of a WRKY transcription factor by two pathogen-responsive MAPKs drives phytoalexin biosynthesis in Arabidopsis.** *The Plant Cell*, 2011;23:1639–1653. [DOI](https://doi.org/10.1105/tpc.111.084996)
+4. Birkenbihl RP, Diezel C, Somssich IE. **Arabidopsis WRKY33 is a key transcriptional regulator of hormonal and metabolic responses toward Botrytis cinerea infection.** *Plant Physiology*, 2012;159:266–285. [DOI](https://doi.org/10.1104/pp.111.192641)
+5. Li G, Meng X, Wang R et al. **Dual-level regulation of ACC synthase activity by MPK3/MPK6 cascade and its downstream WRKY transcription factor during ethylene induction in Arabidopsis.** *PLoS Genetics*, 2012;8:e1002767. [DOI](https://doi.org/10.1371/journal.pgen.1002767)
+6. Liu S et al. **Negative regulation of ABA signaling by WRKY33 is critical for Arabidopsis immunity towards Botrytis cinerea 2100.** *eLife*, 2015;4:e07295. [DOI](https://doi.org/10.7554/eLife.07295)
+7. Zhou J, et al. **Differential phosphorylation of the transcription factor WRKY33 by the protein kinases CPK5/CPK6 and MPK3/MPK6 cooperatively regulates camalexin biosynthesis in Arabidopsis.** *The Plant Cell*, 2020;32:2621–2638. [DOI](https://doi.org/10.1105/tpc.19.00971)
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

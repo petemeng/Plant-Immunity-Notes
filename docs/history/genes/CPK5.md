@@ -106,34 +106,29 @@ CPK5是一个钙信号读取与分配节点，而不是全部植物钙响应的�
 
 研究钙依赖激酶还要区分信号强度与信号图样。细胞内钙的变化具有时间和空间特征，不能只用一次最高值代表全部信息；一个传感蛋白的存在，也不意味着每次钙变化都会得到同样输出。CPK5研究提供一个具体入口，但不能用单个成员概括整个钙信号系统。
 
-## 自测
+## 自测与复习
 
-**1. CDPK家族参与免疫，是否说明所有成员都与CPK5具有相同作用？**
+??? question "1. CDPK家族参与免疫，是否说明所有成员都与CPK5具有相同作用？"
+    **参考答案：**不是。家族共有结构，但成员在表达、定位、底物和调节方向上可不同。应把家族结论与具体基因证据分开。
 
-解析：不是。家族共有结构，但成员在表达、定位、底物和调节方向上可不同。应把家族结论与具体基因证据分开。
+??? question "2. 观察到远端快速ROS变化，是否已经证明建立了系统获得性抗性？"
+    **参考答案：**没有。快速传播是早期过程；系统抗性需要后续防御状态及生物学结果。预激还要求比较后续刺激时的响应能力。
 
-**2. 观察到远端快速ROS变化，是否已经证明建立了系统获得性抗性？**
+??? question "3. CPK5信号需要SARD1才能建立增强预激，是否证明SARD1是CPK5的直接磷酸化底物？"
+    **参考答案：**没有。遗传依赖说明SARD1参与相应过程，不指定中间分子步骤。直接底物关系还需蛋白层面的独立证据，Guerra等将此保留为待解问题。
 
-解析：没有。快速传播是早期过程；系统抗性需要后续防御状态及生物学结果。预激还要求比较后续刺激时的响应能力。
+??? question "4. CPK5/6与MPK3/6在WRKY33上的分工，为何可以产生协同？"
+    **参考答案：**一类输入增强DNA结合，另一类帮助转录激活。目标区域的有效占据和占据后的表达能力共同决定输出，因此两个不同任务可以组合提高同一代谢程序的响应。
 
-**3. CPK5信号需要SARD1才能建立增强预激，是否证明SARD1是CPK5的直接磷酸化底物？**
+## 参考文献
 
-解析：没有。遗传依赖说明SARD1参与相应过程，不指定中间分子步骤。直接底物关系还需蛋白层面的独立证据，Guerra等将此保留为待解问题。
-
-**4. CPK5/6与MPK3/6在WRKY33上的分工，为何可以产生协同？**
-
-解析：一类输入增强DNA结合，另一类帮助转录激活。目标区域的有效占据和占据后的表达能力共同决定输出，因此两个不同任务可以组合提高同一代谢程序的响应。
-
-## 原始论文与推荐阅读
-
-- Boudsocq M et al. *Differential innate immune signalling via Ca2+ sensor protein kinases.* Nature, 2010;464:418–422. [DOI](https://doi.org/10.1038/nature08794)。
-- Dubiella U et al. *Calcium-dependent protein kinase/NADPH oxidase activation circuit is required for rapid defense signal propagation.* PNAS, 2013;110:8744–8749. [DOI](https://doi.org/10.1073/pnas.1221294110)。
-- Guerra T et al. *Calcium-dependent protein kinase 5 links calcium signaling with N-hydroxy-l-pipecolic acid- and SARD1-dependent immune memory in systemic acquired resistance.* New Phytologist, 2020;225:310–325. [DOI](https://doi.org/10.1111/nph.16147)。
-- Zhou J et al. *Differential phosphorylation of the transcription factor WRKY33 by the protein kinases CPK5/CPK6 and MPK3/MPK6 cooperatively regulates camalexin biosynthesis in Arabidopsis.* The Plant Cell, 2020;32:2621–2638. [DOI](https://doi.org/10.1105/tpc.19.00971)。
-
-- Gao X et al. *Bifurcation of Arabidopsis NLR immune signaling via Ca2+-dependent protein kinases.* PLoS Pathogens, 2013;9:e1003127. [DOI](https://doi.org/10.1371/journal.ppat.1003127)。
-- Kadota Y et al. *Direct regulation of the NADPH oxidase RBOHD by the PRR-associated kinase BIK1 during plant immunity.* Molecular Cell, 2014;54:43–55. [DOI](https://doi.org/10.1016/j.molcel.2014.02.021)。
-- Liu N, Hake K, Wang W, Zhao T, Romeis T, Tang D. *CALCIUM-DEPENDENT PROTEIN KINASE5 Associates with the Truncated NLR Protein TIR-NBS2 to Contribute to exo70B1-Mediated Immunity.* The Plant Cell, 2017;29:746–759. [DOI](https://doi.org/10.1105/tpc.16.00822)。
+1. Boudsocq M et al. *Differential innate immune signalling via Ca2+ sensor protein kinases.* Nature, 2010;464:418–422. [DOI](https://doi.org/10.1038/nature08794)。
+2. Dubiella U et al. *Calcium-dependent protein kinase/NADPH oxidase activation circuit is required for rapid defense signal propagation.* PNAS, 2013;110:8744–8749. [DOI](https://doi.org/10.1073/pnas.1221294110)。
+3. Gao X et al. *Bifurcation of Arabidopsis NLR immune signaling via Ca2+-dependent protein kinases.* PLoS Pathogens, 2013;9:e1003127. [DOI](https://doi.org/10.1371/journal.ppat.1003127)。
+4. Kadota Y et al. *Direct regulation of the NADPH oxidase RBOHD by the PRR-associated kinase BIK1 during plant immunity.* Molecular Cell, 2014;54:43–55. [DOI](https://doi.org/10.1016/j.molcel.2014.02.021)。
+5. Liu N, Hake K, Wang W, Zhao T, Romeis T, Tang D. *CALCIUM-DEPENDENT PROTEIN KINASE5 Associates with the Truncated NLR Protein TIR-NBS2 to Contribute to exo70B1-Mediated Immunity.* The Plant Cell, 2017;29:746–759. [DOI](https://doi.org/10.1105/tpc.16.00822)。
+6. Guerra T et al. *Calcium-dependent protein kinase 5 links calcium signaling with N-hydroxy-l-pipecolic acid- and SARD1-dependent immune memory in systemic acquired resistance.* New Phytologist, 2020;225:310–325. [DOI](https://doi.org/10.1111/nph.16147)。
+7. Zhou J et al. *Differential phosphorylation of the transcription factor WRKY33 by the protein kinases CPK5/CPK6 and MPK3/MPK6 cooperatively regulates camalexin biosynthesis in Arabidopsis.* The Plant Cell, 2020;32:2621–2638. [DOI](https://doi.org/10.1105/tpc.19.00971)。
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

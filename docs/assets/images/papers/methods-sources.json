@@ -1,5 +1,5 @@
 {
-  "scope": "Thirteen figures used in Part 7 methods chapters and the calcium/cell-death companion. Earlier figures elsewhere in this directory are outside this audit.",
+  "scope": "Fourteen figures used in Part 7 methods chapters and the calcium/cell-death companion. Earlier figures elsewhere in this directory are outside this audit.",
   "verified_date": "2026-09-20",
   "figures": [
     {
@@ -22,7 +22,7 @@
       ],
       "modified": false,
       "verified_date": "2026-09-20",
-      "chapter": "part7-研究技术与实验逻辑/ch21-蛋白质相互作用研究技术.md",
+      "chapter": "part7-实验逻辑与研究技术/ch21-蛋白质相互作用研究技术.md",
       "bytes": 639273,
       "modifications": "none; complete published figure, original downloaded file bytes retained"
     },
@@ -46,7 +46,7 @@
       ],
       "modified": false,
       "verified_date": "2026-09-20",
-      "chapter": "part7-研究技术与实验逻辑/ch21-蛋白质相互作用研究技术.md",
+      "chapter": "part7-实验逻辑与研究技术/ch21-蛋白质相互作用研究技术.md",
       "bytes": 3427017,
       "modifications": "none; complete published figure, original downloaded file bytes retained"
     },
@@ -70,7 +70,7 @@
       ],
       "modified": false,
       "verified_date": "2026-09-20",
-      "chapter": "part7-研究技术与实验逻辑/ch21-蛋白质相互作用研究技术.md",
+      "chapter": "part7-实验逻辑与研究技术/ch21-蛋白质相互作用研究技术.md",
       "bytes": 1229672,
       "modifications": "none; complete published figure, original downloaded file bytes retained"
     },
@@ -98,7 +98,7 @@
       "third_party_exclusion": "No separate third-party exclusion found in checked figure credit/caption.",
       "visually_checked": true,
       "checks": "Figure 2a SARD1-HA and b CBP60g-HA ChIP normalized to IgG; c WRKY70/ACTIN1, WT not set to one. n=3 mean ± SD without invented biological repeat identity.",
-      "chapter": "part7-研究技术与实验逻辑/ch22-表达定位与转录调控研究技术.md",
+      "chapter": "part7-实验逻辑与研究技术/ch22-表达定位与转录调控研究技术.md",
       "verified_date": "2026-09-20"
     },
     {
@@ -125,7 +125,7 @@
       "third_party_exclusion": "No separate third-party exclusion found in checked figure credit/caption.",
       "visually_checked": true,
       "checks": "Figure1a SID2/ACTIN1, b free SA, c morphology, d PR1, e PR2, f spores/tissue. Documented original results paragraph misreference to 1d and original f legend inconsistent n.",
-      "chapter": "part7-研究技术与实验逻辑/ch22-表达定位与转录调控研究技术.md",
+      "chapter": "part7-实验逻辑与研究技术/ch22-表达定位与转录调控研究技术.md",
       "verified_date": "2026-09-20"
     },
     {
@@ -153,7 +153,7 @@
       "third_party_exclusion": "No separate third-party exclusion found in checked figure credit/caption.",
       "visually_checked": true,
       "checks": "A dual complete reporter cassettes; B stronger luminescence in GmCBP60b.1 vs GFP; C firefly/Renilla ratio, original *** p<.001. Original legend does not fully specify n or error definition; no invented data or DNA-binding conclusion.",
-      "chapter": "part7-研究技术与实验逻辑/ch22-表达定位与转录调控研究技术.md",
+      "chapter": "part7-实验逻辑与研究技术/ch22-表达定位与转录调控研究技术.md",
       "verified_date": "2026-09-20"
     },
     {
@@ -180,8 +180,32 @@
       "third_party_exclusion": "No separate third-party exclusion found in checked figure credit/caption.",
       "visually_checked": true,
       "checks": "A native EDS1 signal total/nuclei-depleted/nuclei-enriched with PEPC/H3/Ponceau; B EDS1-YFP in eds1-2 and snc1 eds1-2, plus free YFP. Different fraction concentration forbids raw nuclear/cytosolic grayscale ratio; no movement inference.",
-      "chapter": "part7-研究技术与实验逻辑/ch22-表达定位与转录调控研究技术.md",
+      "chapter": "part7-实验逻辑与研究技术/ch22-表达定位与转录调控研究技术.md",
       "verified_date": "2026-09-20"
+    },
+    {
+      "file": "kayaokur2019-s41467-019-09982-5-fig1.png",
+      "article_title": "CUT&Tag for efficient epigenomic profiling of small samples and single cells",
+      "authors": "Hatice S. Kaya-Okur, Steven J. Wu, Christine A. Codomo, Erica S. Pledger, Terri D. Bryson, Jorja G. Henikoff, Kami Ahmad, Steven Henikoff",
+      "year": 2019,
+      "doi": "10.1038/s41467-019-09982-5",
+      "article_url": "https://www.nature.com/articles/s41467-019-09982-5",
+      "figure": "Figure 1 a-b",
+      "source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-019-09982-5/MediaObjects/41467_2019_9982_Fig1_HTML.png",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence_url": "https://www.nature.com/articles/s41467-019-09982-5#rightslink",
+      "verification": "Complete published Figure 1a-b visually inspected. Panel a shows primary antibody, secondary antibody, and Protein A-Tn5 (pA-Tn5) transposome tethering to a chromatin factor between nucleosomes followed by Mg2+-activated targeted DNA cleavage and adapter insertion. Panel b shows immobilizing permeabilized cells/nuclei on Concanavalin A magnetic beads (M) for sequential antibody/transposome incubation and DNA library recovery. Original downloaded PNG bytes retained unmodified.",
+      "sha256": "761f1b4531f5f0cef4669941b2996bbcdb47b5e627b73f28a029d382a0699bdb",
+      "dimensions": [
+        791,
+        1344
+      ],
+      "bytes": 104484,
+      "modified": false,
+      "verified_date": "2026-11-30",
+      "chapter": "part7-实验逻辑与研究技术/ch22-表达定位与转录调控研究技术.md",
+      "modifications": "none; complete published figure, original downloaded file bytes retained"
     },
     {
       "article_title": "INDETERMINATE-DOMAIN 4 (IDD4) coordinates immune responses with plant-growth in Arabidopsis thaliana",
@@ -207,7 +231,7 @@
       ],
       "verified_at": "2026-09-20",
       "visual_check": true,
-      "chapter": "part7-研究技术与实验逻辑/ch23-遗传学与免疫表型研究技术.md",
+      "chapter": "part7-实验逻辑与研究技术/ch23-遗传学与免疫表型研究技术.md",
       "modifications": "none; complete published figure, original downloaded file bytes retained",
       "verified_date": "2026-09-20"
     },
@@ -235,7 +259,7 @@
       ],
       "verified_at": "2026-09-20",
       "visual_check": true,
-      "chapter": "part7-研究技术与实验逻辑/ch23-遗传学与免疫表型研究技术.md",
+      "chapter": "part7-实验逻辑与研究技术/ch23-遗传学与免疫表型研究技术.md",
       "modifications": "none; complete published figure, original downloaded file bytes retained",
       "verified_date": "2026-09-20"
     },
@@ -263,7 +287,7 @@
       ],
       "verified_at": "2026-09-20",
       "visual_check": true,
-      "chapter": "part7-研究技术与实验逻辑/ch23-遗传学与免疫表型研究技术.md",
+      "chapter": "part7-实验逻辑与研究技术/ch23-遗传学与免疫表型研究技术.md",
       "modifications": "none; complete published figure, original downloaded file bytes retained",
       "verified_date": "2026-09-20"
     },
@@ -278,7 +302,7 @@
       "source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-022-28813-8/MediaObjects/41467_2022_28813_Fig4_HTML.png",
       "license_evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8904797/",
       "verification": "Complete downloaded figure visually inspected and compared with full-text XML caption. a–c WRKY33 promoter YFP; d–g GCaMP3; d minutes, e seconds; e numbered locations map to f, not independent replicates. Mechanical input, not flg22. Three independent experiments do not make the displayed spatial traces a mean with error bars.",
-      "chapter": "part7-研究技术与实验逻辑/钙信号与细胞死亡原图研读.md",
+      "chapter": "part7-实验逻辑与研究技术/ch23-遗传学与免疫表型研究技术.md",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "verified_date": "2026-11-25",
@@ -303,7 +327,7 @@
       "source_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1b1f/11540030/4cea8f72e269/sciadv.adr2594-f2.jpg",
       "license_evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11540030/",
       "verification": "Complete downloaded figure visually inspected and compared with XML and PMC caption. A–D interfaces; E representative leaf HR; F native PAGE oligomerization, red asterisk not statistical significance. Exact hexamer architecture from original Figure 1 rather than native mobility arithmetic. Expression checks in supplements, not presumed to be in F. No operational engineering or pathogen propagation instructions.",
-      "chapter": "part7-研究技术与实验逻辑/钙信号与细胞死亡原图研读.md",
+      "chapter": "part7-实验逻辑与研究技术/ch23-遗传学与免疫表型研究技术.md",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "verified_date": "2026-11-25",
@@ -328,7 +352,7 @@
       "source_url": "https://journals.plos.org/plosgenetics/article/figure/image?download&size=large&id=10.1371/journal.pgen.1007628.g005",
       "license_evidence_url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1007628",
       "verification": "Complete downloaded figure visually inspected and compared with official caption and methods. A Arabidopsis phenotype counts with unequal totals; B Nb conductivity ratio and photo, six independent plants; GFP background nonzero. C1/C2 ratio does not count dead cells. Caption and methods differ on sampling day; photo is another time point. No invented error-bar definition or raw numerical values.",
-      "chapter": "part7-研究技术与实验逻辑/钙信号与细胞死亡原图研读.md",
+      "chapter": "part7-实验逻辑与研究技术/ch23-遗传学与免疫表型研究技术.md",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "verified_date": "2026-11-25",
@@ -343,5 +367,5 @@
       "visually_checked": true
     }
   ],
-  "last_extended": "2026-11-25"
+  "last_extended": "2026-11-30"
 }

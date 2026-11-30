@@ -6,6 +6,13 @@ Pi-ta是水稻稻瘟病抗性研究中的经典名称。长期文献把这一抗
 
 因此，本篇是一段正在被重新整理的研究史，不能把2000年的模型直接写成今天没有争议的结论。阅读目标是区分历史抗性位点名称、候选分子身份和后来遗传拆分结果；它们可能曾经重叠，却不是永久等同。
 
+!!! info "阅读前先分清：概念与证据坐标"
+    **位点、等位基因与蛋白身份怎样发生错位。** “抗性位点”可以先于DNA序列被发现：育种者看到某个遗传因子与性状共同分离，便给它命名。后来定位研究会把这个名称对应到某个区段，再进一步指定候选基因。当区段中有多个紧密连锁成员时，这几个阶段可能暂时重叠。历史名称被广泛沿用，并不能代替后来的因果拆分。
+
+    等位基因则指同一基因在不同材料中的版本。两个具有不同抗性名称的材料，最终可能被证明带有同一基因的不同等位形式；反过来，相近名称也可能曾被用来描述不同分子。Pi-ta、Pi-ta2与Ptr史恰好要求读者随时注明：这里说的是传统表型类别，还是序列明确的基因，还是其编码蛋白。
+
+    NLR具有核苷酸结合及富亮氨酸重复相关组织；PTR所含Armadillo重复属于另一类蛋白结构骨架。非NLR不等于不能与特异抗性有关，也不意味着它已经被证明是一种新式离子通道。2024年的功能识别证据改变的是这一系统中的分工与归属，PTR下游执行的完整物理机制仍是另一个研究问题。
+
 ## 关键年表
 
 | 年份 | 认识节点 | 原始论文 |
@@ -42,14 +49,6 @@ Xiao、Laksanavilat、Cesari及合作者2024年的研究，重点在于将经典
 也要避免用不准确的话调和矛盾，例如“Pi-ta与PTR共同直接识别，两个说法都对”。若新研究恰好是在挑战这种依赖关系，就应清楚写出冲突与证据，而不是为了模式图整齐把不一致抹平。
 
 ## 怎样并排读2000年与2024年的论文
-
-### 先修：位点、等位基因与蛋白身份怎样发生错位
-
-“抗性位点”可以先于DNA序列被发现：育种者看到某个遗传因子与性状共同分离，便给它命名。后来定位研究会把这个名称对应到某个区段，再进一步指定候选基因。当区段中有多个紧密连锁成员时，这几个阶段可能暂时重叠。历史名称被广泛沿用，并不能代替后来的因果拆分。
-
-等位基因则指同一基因在不同材料中的版本。两个具有不同抗性名称的材料，最终可能被证明带有同一基因的不同等位形式；反过来，相近名称也可能曾被用来描述不同分子。Pi-ta、Pi-ta2与Ptr史恰好要求读者随时注明：这里说的是传统表型类别，还是序列明确的基因，还是其编码蛋白。
-
-NLR具有核苷酸结合及富亮氨酸重复相关组织；PTR所含Armadillo重复属于另一类蛋白结构骨架。非NLR不等于不能与特异抗性有关，也不意味着它已经被证明是一种新式离子通道。2024年的功能识别证据改变的是这一系统中的分工与归属，PTR下游执行的完整物理机制仍是另一个研究问题。
 
 ### 深读一：2000年两篇论文的互相支持与共同盲区
 
@@ -119,32 +118,28 @@ Xiao等的核心推进，是把“经典NLR→识别，PTR→辅助”这一顺�
 
 后续需要澄清不同种质中的命名与因果对应，以及PTR如何连接下游信号。对于教学，目前最稳妥的处理是保留2000年模型的历史地位，同时明确2024年研究已经要求更新“Pi-ta NLR直接识别”的无条件说法。
 
-## 自测
+## 自测与复习
 
-**1. 一个标记长期与抗性共同遗传，是否证明其对应基因就是受体？**
+??? question "1. 一个标记长期与抗性共同遗传，是否证明其对应基因就是受体？"
+    **参考答案：**不是。紧密连锁可使邻近基因长期一起传递，仍需独立遗传拆分和功能证据确认因果身份。
 
-不是。紧密连锁可使邻近基因长期一起传递，仍需独立遗传拆分和功能证据确认因果身份。
+??? question "2. 新研究修改了分子解释，是否说明过去的抗性品种从未有效？"
+    **参考答案：**不是。品种表现是观察事实，分子归属是解释。新的证据可以更新解释，同时保留可靠的历史表型记录。
 
-**2. 新研究修改了分子解释，是否说明过去的抗性品种从未有效？**
+??? question "3. 2008年发现Ptr必要，为什么当时还不能据此决定谁承担识别？"
+    **参考答案：**“辅助因子必要”和“真正识别因子必要”都可预测同一结果。还需要分别检验另一个候选，并将等位差异与特异响应联系起来。
 
-不是。品种表现是观察事实，分子归属是解释。新的证据可以更新解释，同时保留可靠的历史表型记录。
+??? question "4. 怎样准确概括2024年的结果而不超出证据？"
+    **参考答案：**应说所检验的AVR-Pita识别依赖PTR及其等位形式，经典NLR并非必需。不要进一步写成PTR直接结合已经得到证明，或经典NLR在任何情境都没有功能。
 
-**3. 2008年发现Ptr必要，为什么当时还不能据此决定谁承担识别？**
-
-“辅助因子必要”和“真正识别因子必要”都可预测同一结果。还需要分别检验另一个候选，并将等位差异与特异响应联系起来。
-
-**4. 怎样准确概括2024年的结果而不超出证据？**
-
-应说所检验的AVR-Pita识别依赖PTR及其等位形式，经典NLR并非必需。不要进一步写成PTR直接结合已经得到证明，或经典NLR在任何情境都没有功能。
-
-## 原始论文
+## 参考文献
 
 1. Bryan GT, Wu KS, Farrall L, et al. *A single amino acid difference distinguishes resistant and susceptible alleles of the rice blast resistance gene Pi-ta.* The Plant Cell, 2000. [DOI](https://doi.org/10.1105/tpc.12.11.2033)。作为历史模型阅读。
 2. Jia Y, McAdams SA, Bryan GT, Hershey HP, Valent B. *Direct interaction of resistance gene and avirulence gene products confers rice blast resistance.* The EMBO Journal, 2000. [DOI](https://doi.org/10.1093/emboj/19.15.4004)。与2024年论文对读。
-3. Zhao H, Wang X, Jia Y, et al. *The rice blast resistance gene Ptr encodes an atypical protein required for broad-spectrum disease resistance.* Nature Communications, 2018. [DOI](https://doi.org/10.1038/s41467-018-04369-4)。
-4. Xiao G, Laksanavilat N, Cesari S, et al. *The unconventional resistance protein PTR recognizes the Magnaporthe oryzae effector AVR-Pita in an allele-specific manner.* Nature Plants, 2024. [DOI](https://doi.org/10.1038/s41477-024-01694-z)。本篇关键认识修正依据。
-5. Jia Y, Martin R. *Identification of a new locus, Ptr(t), required for rice blast resistance gene Pi-ta-mediated resistance.* Molecular Plant-Microbe Interactions, 2008. [DOI](https://doi.org/10.1094/MPMI-21-4-0396)。
-6. Meng X, Xiao G, Telebanco-Yanoria MJ, et al. *The broad-spectrum rice blast resistance (R) gene Pita2 encodes a novel R protein unique from Pita.* Rice, 2020. [DOI](https://doi.org/10.1186/s12284-020-00377-5)。
+3. Jia Y, Martin R. *Identification of a new locus, Ptr(t), required for rice blast resistance gene Pi-ta-mediated resistance.* Molecular Plant-Microbe Interactions, 2008. [DOI](https://doi.org/10.1094/MPMI-21-4-0396)。
+4. Zhao H, Wang X, Jia Y, et al. *The rice blast resistance gene Ptr encodes an atypical protein required for broad-spectrum disease resistance.* Nature Communications, 2018. [DOI](https://doi.org/10.1038/s41467-018-04369-4)。
+5. Meng X, Xiao G, Telebanco-Yanoria MJ, et al. *The broad-spectrum rice blast resistance (R) gene Pita2 encodes a novel R protein unique from Pita.* Rice, 2020. [DOI](https://doi.org/10.1186/s12284-020-00377-5)。
+6. Xiao G, Laksanavilat N, Cesari S, et al. *The unconventional resistance protein PTR recognizes the Magnaporthe oryzae effector AVR-Pita in an allele-specific manner.* Nature Plants, 2024. [DOI](https://doi.org/10.1038/s41477-024-01694-z)。本篇关键认识修正依据。
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

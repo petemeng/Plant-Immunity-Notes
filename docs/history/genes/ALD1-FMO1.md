@@ -101,35 +101,30 @@ ALD1早期研究涉及Song、Lu、McDowell与Greenberg等；FMO1、Pip及NHP研�
 
 2016—2017年上游化学的补全还包括Ding、Rekhter、Feussner、Li、Zhang及Hartmann等合作研究者；2021年糖基化延伸涉及Mohnike、Rekhter、Huang、Zhang、Feussner等。系统免疫的化学图能够逐步完整，依赖遗传、生化、代谢鉴定与全株生理研究相互接力，不能用最晚发现产物的一篇论文覆盖早期各节点的贡献。
 
-## 自测
+## 自测与复习
 
-**1. Pip能够恢复ald1的一些缺陷，却不能恢复fmo1的相应缺陷，是否已经证明FMO1把Pip转为NHP？**
+??? question "1. Pip能够恢复ald1的一些缺陷，却不能恢复fmo1的相应缺陷，是否已经证明FMO1把Pip转为NHP？"
+    **参考答案：**没有。这首先支持FMO1在Pip作用之后仍然必需。确定具体反应还需要直接的产物鉴定和酶学证据；2018年的工作补上了这一层。
 
-解析：没有。这首先支持FMO1在Pip作用之后仍然必需。确定具体反应还需要直接的产物鉴定和酶学证据；2018年的工作补上了这一层。
+??? question "2. NHP具有移动能力，为什么还要研究远端组织的NHP合成？"
+    **参考答案：**运输和局部再生成可以同时存在。到达远端的信号可能启动反馈，使远端合成更多相关代谢物；只测最终积累量不能区分其来源。
 
-**2. NHP具有移动能力，为什么还要研究远端组织的NHP合成？**
+??? question "3. SARD4补充了ALD1—FMO1简图中哪一个被省略的任务？"
+    **参考答案：**它在ALD1相关步骤之后参与脱氢哌啶酸中间体的还原，帮助形成Pip。ALD1、SARD4和FMO1分别涉及不同化学转化，不能把几个名字当作一段无内部结构的“信号通路”。
 
-解析：运输和局部再生成可以同时存在。到达远端的信号可能启动反馈，使远端合成更多相关代谢物；只测最终积累量不能区分其来源。
+??? question "4. 为什么NHP糖结合物增加，不能直接等同于有效免疫信号增加？"
+    **参考答案：**化学修饰可改变代谢物的活性与可利用状态。游离NHP、糖结合形式和最终抗性不必同向变化；还要考虑生成、修饰、移动及远端反馈。
 
-**3. SARD4补充了ALD1—FMO1简图中哪一个被省略的任务？**
+## 参考文献
 
-解析：它在ALD1相关步骤之后参与脱氢哌啶酸中间体的还原，帮助形成Pip。ALD1、SARD4和FMO1分别涉及不同化学转化，不能把几个名字当作一段无内部结构的“信号通路”。
-
-**4. 为什么NHP糖结合物增加，不能直接等同于有效免疫信号增加？**
-
-解析：化学修饰可改变代谢物的活性与可利用状态。游离NHP、糖结合形式和最终抗性不必同向变化；还要考虑生成、修饰、移动及远端反馈。
-
-## 原始论文
-
-- Chen YC, Holmes EC, Rajniak J, et al. **N-hydroxy-pipecolic acid is a mobile metabolite that induces systemic disease resistance in Arabidopsis.** *PNAS*, 2018;115:E4920–E4929. [DOI](https://doi.org/10.1073/pnas.1805291115)
-- Hartmann M, et al. **Flavin monooxygenase-generated N-hydroxypipecolic acid is a critical element of plant systemic immunity.** *Cell*, 2018;173:456–469.e16. [DOI](https://doi.org/10.1016/j.cell.2018.02.049)
-- Mishina TE, Zeier J. **The Arabidopsis flavin-dependent monooxygenase FMO1 is an essential component of biologically induced systemic acquired resistance.** *Plant Physiology*, 2006;141:1666–1675. [DOI](https://doi.org/10.1104/pp.106.081257)
-- Návarová H, Bernsdorff F, Döring AC, Zeier J. **Pipecolic acid, an endogenous mediator of defense amplification and priming, is a critical regulator of inducible plant immunity.** *The Plant Cell*, 2012;24:5123–5141. [DOI](https://doi.org/10.1105/tpc.112.103564)
-- Song JT, Lu H, McDowell JM, Greenberg JT. **A key role for ALD1 in activation of local and systemic defenses in Arabidopsis.** *The Plant Journal*, 2004;40:200–212. [DOI](https://doi.org/10.1111/j.1365-313X.2004.02200.x)
-
-- Ding P, Rekhter D, Ding Y et al. **Characterization of a Pipecolic Acid Biosynthesis Pathway Required for Systemic Acquired Resistance.** *The Plant Cell*, 2016;28:2603–2615. [DOI](https://doi.org/10.1105/tpc.16.00486)
-- Hartmann M et al. **Biochemical Principles and Functional Aspects of Pipecolic Acid Biosynthesis in Plant Immunity.** *Plant Physiology*, 2017;174:124–153. [PubMed](https://pubmed.ncbi.nlm.nih.gov/28330936/)
-- Mohnike L et al. **The glycosyltransferase UGT76B1 modulates N-hydroxy-pipecolic acid homeostasis and plant immunity.** *The Plant Cell*, 2021;33:735–749. [DOI](https://doi.org/10.1093/plcell/koaa045)
+1. Song JT, Lu H, McDowell JM, Greenberg JT. **A key role for ALD1 in activation of local and systemic defenses in Arabidopsis.** *The Plant Journal*, 2004;40:200–212. [DOI](https://doi.org/10.1111/j.1365-313X.2004.02200.x)
+2. Mishina TE, Zeier J. **The Arabidopsis flavin-dependent monooxygenase FMO1 is an essential component of biologically induced systemic acquired resistance.** *Plant Physiology*, 2006;141:1666–1675. [DOI](https://doi.org/10.1104/pp.106.081257)
+3. Návarová H, Bernsdorff F, Döring AC, Zeier J. **Pipecolic acid, an endogenous mediator of defense amplification and priming, is a critical regulator of inducible plant immunity.** *The Plant Cell*, 2012;24:5123–5141. [DOI](https://doi.org/10.1105/tpc.112.103564)
+4. Ding P, Rekhter D, Ding Y et al. **Characterization of a Pipecolic Acid Biosynthesis Pathway Required for Systemic Acquired Resistance.** *The Plant Cell*, 2016;28:2603–2615. [DOI](https://doi.org/10.1105/tpc.16.00486)
+5. Hartmann M et al. **Biochemical Principles and Functional Aspects of Pipecolic Acid Biosynthesis in Plant Immunity.** *Plant Physiology*, 2017;174:124–153. [PubMed](https://pubmed.ncbi.nlm.nih.gov/28330936/)
+6. Chen YC, Holmes EC, Rajniak J, et al. **N-hydroxy-pipecolic acid is a mobile metabolite that induces systemic disease resistance in Arabidopsis.** *PNAS*, 2018;115:E4920–E4929. [DOI](https://doi.org/10.1073/pnas.1805291115)
+7. Hartmann M, et al. **Flavin monooxygenase-generated N-hydroxypipecolic acid is a critical element of plant systemic immunity.** *Cell*, 2018;173:456–469.e16. [DOI](https://doi.org/10.1016/j.cell.2018.02.049)
+8. Mohnike L et al. **The glycosyltransferase UGT76B1 modulates N-hydroxy-pipecolic acid homeostasis and plant immunity.** *The Plant Cell*, 2021;33:735–749. [DOI](https://doi.org/10.1093/plcell/koaa045)
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

@@ -85,7 +85,7 @@ class Diagram:
         self.y=self.paragraph(32,self.y+14,text,612,22,MUTED)+18
 
     def save(self, name):
-        self.note('原创教学示意；具体来源与适用范围见本章图注。')
+        self.note('适用前提与证据推论边界详见本章图注。')
         height=int(self.y+12)
         head=f'<svg xmlns="http://www.w3.org/2000/svg" width="680" height="{height}" viewBox="0 0 680 {height}" role="img" aria-labelledby="title desc"><title id="title">{escape(self.title)}</title><desc id="desc">{escape(self.desc)}</desc><style>text{{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif}}</style><rect width="680" height="{height}" fill="#f8faf6"/>'
         OUT.mkdir(parents=True,exist_ok=True)

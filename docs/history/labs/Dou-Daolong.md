@@ -6,6 +6,11 @@
 
 卵菌不是“另一种真菌”的分类别名。选择这类研究系统既与重要作物疫病有关，也为比较不同微生物生活方式提供了机会。这里讨论南京农业大学阶段的若干代表性合作，不把所有涉及窦道龙署名的工作都称为其团队独立完成，也不将所选论文视为整个研究生涯的完整清单。
 
+!!! info "阅读前先分清：概念与证据坐标"
+    **研究病原卵菌和研究生防卵菌，为什么能进入同一条问题线。** 卵菌是一个具有自身演化历史的真核微生物类群，其中不同成员的生态关系并不相同。研究病原成员通常问植物怎样识别互作并建立防御；研究生防成员则可问有益关联如何改变植物的防御准备状态。两种研究都必须区分微生物本身的活动与植物被诱导的反应，不能只按“有益”或“有害”替代具体机制。
+
+    生物防治也有不同层次。某种微生物可能直接影响另一种微生物，也可能通过改变宿主防御而产生效果。观察最终病害减轻并不能独自判定是哪一种路线。相应蛋白研究的价值，是把整体生态现象拆成可以分别检验的宿主响应问题，同时承认单一分子不会复制完整微生物群落的全部活动。
+
 ## 关键年表
 
 | 年份 | 研究问题的推进 | 原始论文 |
@@ -50,12 +55,6 @@
 这一阶段也把基础机制带回作物背景。模型系统有利于辨认一般关系，作物证据则帮助判断这些关系是否在农业对象中成立。但分子机制与田间稳定表现之间仍有距离，不能只凭一种实验条件下的结果，就承诺跨环境、跨品种的普遍效果。
 
 ## 关键论文精读：从分子响应到防御效果与反馈
-
-### 先修：研究病原卵菌和研究生防卵菌，为什么能进入同一条问题线
-
-卵菌是一个具有自身演化历史的真核微生物类群，其中不同成员的生态关系并不相同。研究病原成员通常问植物怎样识别互作并建立防御；研究生防成员则可问有益关联如何改变植物的防御准备状态。两种研究都必须区分微生物本身的活动与植物被诱导的反应，不能只按“有益”或“有害”替代具体机制。
-
-生物防治也有不同层次。某种微生物可能直接影响另一种微生物，也可能通过改变宿主防御而产生效果。观察最终病害减轻并不能独自判定是哪一种路线。相应蛋白研究的价值，是把整体生态现象拆成可以分别检验的宿主响应问题，同时承认单一分子不会复制完整微生物群落的全部活动。
 
 ### 深读一：2015年的两项工作如何把分子现象放回细胞背景
 
@@ -112,32 +111,28 @@ Chen、Song、Tu等2025年研究SOAK1与SOBIR1的相互磷酸化。SOAK1是带�
 
 阅读贡献归属时，应分别核对原始作者、通讯作者及机构。Ma、Song、Yang、Li等第一作者的具体工作，景茂峰、王源超及国内外合作者的专长，共同构成了这条研究路线。以课题组为索引的历史叙述，应保留这种合作结构。
 
-## 自测
+## 自测与复习
 
-**1. 某植物材料的活性氧反应弱，是否能直接断定它没有产生抗性？**
+??? question "1. 某植物材料的活性氧反应弱，是否能直接断定它没有产生抗性？"
+    **参考答案：**不能。活性氧与抗性属于不同观察层级，某些防御效果可能与该读数分离。需要直接的防御结果和相关机制证据，而不能以单一指标替代结论。
 
-不能。活性氧与抗性属于不同观察层级，某些防御效果可能与该读数分离。需要直接的防御结果和相关机制证据，而不能以单一指标替代结论。
+??? question "2. 为什么“免疫负调节因子”不应简单翻译成“坏基因”？"
+    **参考答案：**因为负调节帮助系统保持稳定、限制不必要的防御代价。其价值取决于时间、组织与环境；完整评价要同时考虑植物保护和正常生长。
 
-**2. 为什么“免疫负调节因子”不应简单翻译成“坏基因”？**
+??? question "3. 生防NLP相关反应不依赖RLP23，是否意味着替代受体已被确定？"
+    **参考答案：**不是。排除一个必要入口只会缩小候选解释，不能自动确定另一个。受体身份仍需对应的遗传和分子证据。
 
-因为负调节帮助系统保持稳定、限制不必要的防御代价。其价值取决于时间、组织与环境；完整评价要同时考虑植物保护和正常生长。
+??? question "4. StBPA1与SOAK1研究都涉及负调节，能否合成一个已知复合体？"
+    **参考答案：**不能。它们是不同蛋白、不同研究体系与合作路线。共同思想是受体活动受到反馈约束，具体分子连接不能仅凭主题相近自行添加。
 
-**3. 生防NLP相关反应不依赖RLP23，是否意味着替代受体已被确定？**
-
-不是。排除一个必要入口只会缩小候选解释，不能自动确定另一个。受体身份仍需对应的遗传和分子证据。
-
-**4. StBPA1与SOAK1研究都涉及负调节，能否合成一个已知复合体？**
-
-不能。它们是不同蛋白、不同研究体系与合作路线。共同思想是受体活动受到反馈约束，具体分子连接不能仅凭主题相近自行添加。
-
-## 原始论文与身份来源
+## 参考文献
 
 1. Ma Z, Song T, Zhu L, et al. 2015. **A Phytophthora sojae Glycoside Hydrolase 12 Protein Is a Major Virulence Factor during Soybean Infection and Is Recognized as a PAMP.** *The Plant Cell*. [DOI: 10.1105/tpc.15.00390](https://doi.org/10.1105/tpc.15.00390).
 2. Song T, Ma Z, Shen D, et al. 2015. **An Oomycete CRN Effector Reprograms Expression of Plant HSP Genes by Targeting their Promoters.** *PLOS Pathogens*. [DOI: 10.1371/journal.ppat.1005348](https://doi.org/10.1371/journal.ppat.1005348).
-3. Yang K, Chen C, Wang Y, et al. 2022. **Nep1-Like Proteins From the Biocontrol Agent Pythium oligandrum Enhance Plant Disease Resistance Independent of Cell Death and Reactive Oxygen Species.** *Frontiers in Plant Science*. [DOI: 10.3389/fpls.2022.830636](https://doi.org/10.3389/fpls.2022.830636).
-4. Li J, Ma A, Ying J, et al. 2025. **StBPA1 attenuates surface receptor activation and finely regulates immune responses against bacterial and oomycete pathogens in potato.** *Developmental Cell*. [DOI: 10.1016/j.devcel.2025.07.021](https://doi.org/10.1016/j.devcel.2025.07.021).
-5. Yang K, Dong X, Li J, et al. 2021. **Type 2 Nep1-Like Proteins from the Biocontrol Oomycete Pythium oligandrum Suppress Phytophthora capsici Infection in Solanaceous Plants.** *Journal of Fungi*. [DOI](https://doi.org/10.3390/jof7070496)。
-6. Chen Y, Song Y, Tu Z, et al. 2025. **Reciprocal phosphorylation between SOAK1 and SOBIR1 fine-tunes receptor-like protein (RLP)-mediated plant immunity.** *Science Advances*. [DOI](https://doi.org/10.1126/sciadv.adt2315)。
+3. Yang K, Dong X, Li J, et al. 2021. **Type 2 Nep1-Like Proteins from the Biocontrol Oomycete Pythium oligandrum Suppress Phytophthora capsici Infection in Solanaceous Plants.** *Journal of Fungi*. [DOI](https://doi.org/10.3390/jof7070496)。
+4. Yang K, Chen C, Wang Y, et al. 2022. **Nep1-Like Proteins From the Biocontrol Agent Pythium oligandrum Enhance Plant Disease Resistance Independent of Cell Death and Reactive Oxygen Species.** *Frontiers in Plant Science*. [DOI: 10.3389/fpls.2022.830636](https://doi.org/10.3389/fpls.2022.830636).
+5. Chen Y, Song Y, Tu Z, et al. 2025. **Reciprocal phosphorylation between SOAK1 and SOBIR1 fine-tunes receptor-like protein (RLP)-mediated plant immunity.** *Science Advances*. [DOI](https://doi.org/10.1126/sciadv.adt2315)。
+6. Li J, Ma A, Ying J, et al. 2025. **StBPA1 attenuates surface receptor activation and finely regulates immune responses against bacterial and oomycete pathogens in potato.** *Developmental Cell*. [DOI: 10.1016/j.devcel.2025.07.021](https://doi.org/10.1016/j.devcel.2025.07.021).
 
 官方身份与研究领域：[南京农业大学窦道龙主页](https://faculty.njau.edu.cn/doudaolong/zh_CN/index.htm)。
 

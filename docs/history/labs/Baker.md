@@ -104,32 +104,28 @@ Li等（2012）将特定miRNA与N转录本调节相联系，并研究依赖RDR6�
 
 贡献归属应具体到原始工作。N克隆中的Whitham及其他研究者，剪接研究中的Dinesh-Kumar，激酶研究中的Jin和跨团队合作者，小RNA研究中的Li、Pignatta等，都不能在“Baker实验室发现”一句话中消失。其他实验室后来对N辅助受体或信号模块的发现，也不应自动计入Baker团队成果。
 
-## 自测
+## 自测与复习
 
-**1. N与动物免疫蛋白共享某类结构域，是否说明两者信号通路相同？**
+??? question "1. N与动物免疫蛋白共享某类结构域，是否说明两者信号通路相同？"
+    **参考答案：**不是。结构相似支持共同分子构件或相关功能的假说，具体激活方式、伙伴与输出仍需分别研究。跨生物比较应区分同源线索与功能证明。
 
-不是。结构相似支持共同分子构件或相关功能的假说，具体激活方式、伙伴与输出仍需分别研究。跨生物比较应区分同源线索与功能证明。
+??? question "2. N的可变剪接与小RNA调控，为什么应分成两个研究阶段？"
+    **参考答案：**它们作用于RNA管理的不同方面：前者改变成熟转录本的组成，后者参与转录本调节。二者都影响受体表达，但不能因同属RNA层面就合并为一种机制。
 
-**2. N的可变剪接与小RNA调控，为什么应分成两个研究阶段？**
+??? question "3. N在番茄背景中能够产生相关抗性，为什么不证明它完全不需要伙伴？"
+    **参考答案：**受体仍处于活细胞系统中，番茄可能提供相容的调控与执行组分。跨物种功能说明一部分机制兼容，不能等同于单个纯化蛋白已经足够完成整套免疫。
 
-它们作用于RNA管理的不同方面：前者改变成熟转录本的组成，后者参与转录本调节。二者都影响受体表达，但不能因同属RNA层面就合并为一种机制。
+??? question "4. RNA转录本更长，是否必然产生更长的受体蛋白？"
+    **参考答案：**不是。额外序列可能改变阅读框或提前终止，转录本还可能受到不同翻译与稳定性调节。必须区分RNA存在、预测蛋白和实际功能，不能只按RNA长度推断。
 
-**3. N在番茄背景中能够产生相关抗性，为什么不证明它完全不需要伙伴？**
-
-解析：受体仍处于活细胞系统中，番茄可能提供相容的调控与执行组分。跨物种功能说明一部分机制兼容，不能等同于单个纯化蛋白已经足够完成整套免疫。
-
-**4. RNA转录本更长，是否必然产生更长的受体蛋白？**
-
-解析：不是。额外序列可能改变阅读框或提前终止，转录本还可能受到不同翻译与稳定性调节。必须区分RNA存在、预测蛋白和实际功能，不能只按RNA长度推断。
-
-## 原始论文与身份来源
+## 参考文献
 
 1. Whitham S, Dinesh-Kumar SP, Choi D, Hehl R, Corr C, Baker B. 1994. **The product of the tobacco mosaic virus resistance gene N: similarity to Toll and the interleukin-1 receptor.** *Cell*. [DOI: 10.1016/0092-8674(94)90283-6](https://doi.org/10.1016/0092-8674(94)90283-6).
-2. Dinesh-Kumar SP, Baker BJ. 2000. **Alternatively spliced N resistance gene transcripts: their possible role in tobacco mosaic virus resistance.** *PNAS*. [DOI: 10.1073/pnas.020367497](https://doi.org/10.1073/pnas.020367497).
-3. Jin H, Axtell MJ, Dahlbeck D, Ekwenna O, Zhang S, Staskawicz B, Baker B. 2002. **NPK1, an MEKK1-like mitogen-activated protein kinase kinase kinase, regulates innate immunity and development in plants.** *Developmental Cell*. [DOI: 10.1016/S1534-5807(02)00205-8](https://doi.org/10.1016/S1534-5807(02)00205-8).
-4. Li F, Pignatta D, Bendix C, Brunkard JO, Cohn MM, Tung J, Sun H, Kumar P, Baker B. 2012. **MicroRNA regulation of plant innate immune receptors.** *PNAS*. [DOI: 10.1073/pnas.1118282109](https://doi.org/10.1073/pnas.1118282109).
-5. Whitham S, McCormick S, Baker B. 1996. **The N gene of tobacco confers resistance to tobacco mosaic virus in transgenic tomato.** *PNAS* 93:8776–8781. [DOI](https://doi.org/10.1073/pnas.93.16.8776)。
-6. Dinesh-Kumar SP, Tham WH, Baker BJ. 2000. **Structure-function analysis of the tobacco mosaic virus resistance gene N.** *PNAS* 97:14789–14794. [DOI](https://doi.org/10.1073/pnas.97.26.14789)。
+2. Whitham S, McCormick S, Baker B. 1996. **The N gene of tobacco confers resistance to tobacco mosaic virus in transgenic tomato.** *PNAS* 93:8776–8781. [DOI](https://doi.org/10.1073/pnas.93.16.8776)。
+3. Dinesh-Kumar SP, Baker BJ. 2000. **Alternatively spliced N resistance gene transcripts: their possible role in tobacco mosaic virus resistance.** *PNAS*. [DOI: 10.1073/pnas.020367497](https://doi.org/10.1073/pnas.020367497).
+4. Dinesh-Kumar SP, Tham WH, Baker BJ. 2000. **Structure-function analysis of the tobacco mosaic virus resistance gene N.** *PNAS* 97:14789–14794. [DOI](https://doi.org/10.1073/pnas.97.26.14789)。
+5. Jin H, Axtell MJ, Dahlbeck D, Ekwenna O, Zhang S, Staskawicz B, Baker B. 2002. **NPK1, an MEKK1-like mitogen-activated protein kinase kinase kinase, regulates innate immunity and development in plants.** *Developmental Cell*. [DOI: 10.1016/S1534-5807(02)00205-8](https://doi.org/10.1016/S1534-5807(02)00205-8).
+6. Li F, Pignatta D, Bendix C, Brunkard JO, Cohn MM, Tung J, Sun H, Kumar P, Baker B. 2012. **MicroRNA regulation of plant innate immune receptors.** *PNAS*. [DOI: 10.1073/pnas.1118282109](https://doi.org/10.1073/pnas.1118282109).
 
 官方身份与历史领域介绍：[UC Berkeley Plant and Microbial Biology](https://plantandmicrobiology.berkeley.edu/people/barbara-baker)。
 

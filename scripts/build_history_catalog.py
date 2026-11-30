@@ -1,4 +1,4 @@
-"""Generate the two history directories and navigation from the reviewed catalog.
+"""Generate the two history directories and single-tab navigation from the reviewed catalog.
 
 Run with --check to detect stale directory/navigation output and missing profiles.
 The checks cover publishing structure, not scientific accuracy.
@@ -18,48 +18,48 @@ def directory(kind, records):
     genes = kind == "genes"
     title = "经典基因研究史" if genes else "课题组研究脉络"
     intro = (
-        "这里以基因、家族或协作模块为单位，追踪从表型、身份鉴定到功能与模型修订的过程。"
-        "深化版逐篇展开关键年表、至少两项代表研究的证据推理、模型演进比较、开放问题和原始文献，"
-        "每篇配四道带讲解自测。"
-        "多个基因合并讨论时，目录会明确显示模块名称。"
+        "本系列以基因、蛋白家族或核心功能模块为单位，追踪从遗传表型、分子克隆到结构机制与模型修订的完整证据链。"
+        "每篇包含关键发现年表、代表性原始研究的逻辑拆解、科学问题演进对比及四道折叠自测题。"
         if genes else
-        "这里按研究方向介绍国际与中国研究者的代表性工作。每篇围绕持续问题与关键转折组织，"
-        "深化版逐篇解释至少两项关键研究的问题、实际发现与后续承接，配有原始论文年表、"
-        "研究问题演进表、合作归属和四道带讲解自测。负责人姓名是检索入口；"
-        "历史成果按论文作者和当时单位归属，本文的研究思路是依据公开成果的编辑归纳。"
+        "本系列按研究方向梳理国际与中国代表性课题组的学术脉络，围绕核心科学问题的提出、实验体系突破与模型更新展开。"
+        "每篇包含代表论文年表、阶段性关键突破拆解、合作归属说明及四道折叠自测题。"
     )
-    parts = [f"# {title}：{len(records)}篇专题\n\n{intro}\n",
-             "[研究史导览](../index.md) · [跨主题年表](../timeline.md) · [资料与署名规则](../sources-and-attribution.md)\n"]
+    parts = [f"# {title}（{len(records)} 篇）\n\n{intro}\n",
+             "[科学史总导览](../index.md) · [跨主题发现年表](../timeline.md) · [资料与署名规则](../sources-and-attribution.md)\n"]
     if genes:
-        parts.append("第一次阅读可从[FLS2](FLS2.md)、[RIN4](RIN4.md)、[ZAR1](ZAR1.md)与[NPR1](NPR1.md)开始。想练习判断模型修订，读[Pi-ta](Pi-ta.md)、[XA21](XA21.md)和[MPK3/MPK6](MPK3-MPK6.md)。\n")
+        parts.append("初次阅读建议从 [FLS2](FLS2.md)、[RIN4](RIN4.md)、[ZAR1](ZAR1.md) 与 [NPR1](NPR1.md) 开始；希望体会科学模型自我修正的过程，推荐阅读 [水稻 Pi-ta](Pi-ta.md)、[水稻 XA21](XA21.md) 与 [MPK3/MPK6](MPK3-MPK6.md)。\n")
     else:
-        parts.append("希望理解领域起点，可读[Boller](Boller.md)、[Baker](Baker.md)、[Dangl](Dangl.md)和[Staskawicz](Staskawicz.md)；希望追踪研究对象的持续深化，可读[董欣年](Dong-Xinnian.md)、[Parker](Parker.md)、[周俭民](Zhou-Jianmin.md)和[柴继杰](Chai-Jijie.md)。分类仅用于导航，不表示团队只研究该方向。\n")
+        parts.append("希望理解学科奠基脉络，可读 [Boller](Boller.md)、[Baker](Baker.md)、[Dangl](Dangl.md) 与 [Staskawicz](Staskawicz.md)；希望追踪长期问题的持续攻坚，可读 [董欣年](Dong-Xinnian.md)、[Parker](Parker.md)、[周俭民](Zhou-Jianmin.md) 与 [柴继杰](Chai-Jijie.md)。\n")
     parts.append('<div class="history-tools" hidden>\n<label for="history-filter">筛选本系列目录</label>\n<input id="history-filter" type="search" placeholder="输入名称、基因或研究方向" autocomplete="off">\n<p id="history-filter-status" role="status" aria-live="polite"></p>\n</div>\n')
     groups = defaultdict(list)
     for record in records:
         groups[record[2]].append(record)
     for category, group in groups.items():
-        table = f"## {category}\n\n| {'基因或模块' if genes else '研究脉络'} | 阅读焦点 |\n|---|---|\n"
+        table = f"## {category}\n\n| {'基因或模块' if genes else '课题组脉络'} | 核心阅读焦点 |\n|---|---|\n"
         table += "".join(f"| [{name}]({slug}.md) | {focus} |\n" for slug, name, _, focus in group)
         parts.append(table)
-    other = "[课题组系列](../labs/index.md)" if genes else "[经典基因系列](../genes/index.md)"
-    parts.append(f"## 怎样继续阅读\n\n读完一篇后，用“问题—证据—认识变化—适用范围”写四句话，再沿文末主题链接进入{other}。"
-                 "不同篇章可能引用同一篇合作论文，不能将这些重复引用计作独立验证。"
-                 "本批次为代表性教学选编，未覆盖所有基因或所有团队；未收录不表示科学贡献较少。\n")
+    other = "[课题组研究脉络](../labs/index.md)" if genes else "[经典基因研究史](../genes/index.md)"
+    parts.append(f"## 延伸阅读建议\n\n读完单篇后，可尝试用“核心问题—关键对照—认知转折—适用范围”四句话做读书小结，并沿文末配对链接对照阅读{other}。\n")
     return "\n".join(parts)
 
 
 def navblock(data):
-    lines = [START.rstrip("\n")]
-    for kind, label in (("genes", "经典基因研究史"), ("labs", "课题组研究脉络")):
-        lines += [f"  - {label}:", f"      - 系列目录: history/{kind}/index.md"]
+    lines = [
+        START.rstrip("\n"),
+        "  - 科学史附册:",
+        "      - 导览与配对阅读: history/index.md",
+        "      - 跨主题发现年表: history/timeline.md",
+        "      - 资料与署名规则: history/sources-and-attribution.md",
+    ]
+    for kind, label in (("genes", "经典基因研究史 (32篇)"), ("labs", "课题组研究脉络 (28篇)")):
+        lines += [f"      - {label}:", f"          - 系列目录: history/{kind}/index.md"]
         groups = defaultdict(list)
         for record in data[kind]:
             groups[record[2]].append(record)
         for category, records in groups.items():
-            lines.append(f"      - {category}:")
+            lines.append(f"          - {category}:")
             for slug, name, _, _ in records:
-                lines.append(f"          - {name}: history/{kind}/{slug}.md")
+                lines.append(f"              - {name}: history/{kind}/{slug}.md")
     lines.append(END.rstrip("\n"))
     return "\n".join(lines) + "\n"
 

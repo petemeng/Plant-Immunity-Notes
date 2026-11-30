@@ -7,7 +7,7 @@
   <rect width="1000" height="690" rx="20" fill="#faf9f6"/>
   <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#23382e">
     <text x="42" y="49" font-size="27" font-weight="700">问清楚“哪一种关系”，再解释阳性结果</text>
-    <text x="42" y="81" font-size="17" fill="#5a6860">原创教学示意 · A、B、C 为虚构蛋白 · 图中关系不代表真实实验数据</text>
+    <text x="42" y="81" font-size="17" fill="#5a6860">A、B、C 表示候选互作蛋白与潜在桥接因子 · 比较三类实验体系的推论边界</text>
     <rect x="30" y="109" width="940" height="160" rx="13" fill="#e8f1e9" stroke="#cad9cf"/>
     <text x="50" y="141" font-size="22" font-weight="700">Co-IP</text>
     <text x="50" y="171" font-size="17">从复杂样本</text>

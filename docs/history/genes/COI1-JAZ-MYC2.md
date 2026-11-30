@@ -113,35 +113,30 @@ COI1的经典工作涉及Xie、Feys、Turner等；MYC2和JAZ研究涉及Lorenzo�
 
 今天更合适的模型是一个有多种抑制蛋白、转录因子和反馈环的网络。SA与JA之间的关系也依赖组织、时间及信号组合，不能由此推出永远固定的相互拮抗。尚待理解的是，不同JAZ–转录因子组合怎样决定响应选择性，以及植物怎样恢复到适当的基础状态。
 
-## 自测
+## 自测与复习
 
-**1. COI1使JAZ进入降解过程，所以COI1就是降解JAZ的蛋白酶吗？**
+??? question "1. COI1使JAZ进入降解过程，所以COI1就是降解JAZ的蛋白酶吗？"
+    **参考答案：**不是。COI1参与底物识别与泛素化复合体功能，实际降解由后续蛋白周转系统完成。
 
-解析：不是。COI1参与底物识别与泛素化复合体功能，实际降解由后续蛋白周转系统完成。
+??? question "2. myc2中的某个JA标志基因表达下降，能否认定所有JA响应都消失？"
+    **参考答案：**不能。MYC2只代表网络中的一个节点，MYC3/MYC4等以及其他转录分支可影响不同输出。需要分别定义所讨论的响应。
 
-**2. myc2中的某个JA标志基因表达下降，能否认定所有JA响应都消失？**
+??? question "3. 一个JA相关分子能引发生理反应，是否证明它直接结合COI1–JAZ？"
+    **参考答案：**不一定。植物可能先把它代谢为另一种活性形式。JAR1与JA-Ile研究说明，生理响应、化学转化和直接感知必须分别建立联系。
 
-解析：不能。MYC2只代表网络中的一个节点，MYC3/MYC4等以及其他转录分支可影响不同输出。需要分别定义所讨论的响应。
+??? question "4. JAZ既是抑制蛋白又是共受体组分，为什么不矛盾？"
+    **参考答案：**同一蛋白在不同复合体和阶段中承担不同任务。JAZ在转录端组织抑制关系，在感知端参与有效识别，随后被选择性清除，将这两端的状态变化接起来。
 
-**3. 一个JA相关分子能引发生理反应，是否证明它直接结合COI1–JAZ？**
+## 参考文献
 
-解析：不一定。植物可能先把它代谢为另一种活性形式。JAR1与JA-Ile研究说明，生理响应、化学转化和直接感知必须分别建立联系。
-
-**4. JAZ既是抑制蛋白又是共受体组分，为什么不矛盾？**
-
-解析：同一蛋白在不同复合体和阶段中承担不同任务。JAZ在转录端组织抑制关系，在感知端参与有效识别，随后被选择性清除，将这两端的状态变化接起来。
-
-## 原始论文
-
-- Chini A, et al. **The JAZ family of repressors is the missing link in jasmonate signalling.** *Nature*, 2007;448:666–671. [DOI](https://doi.org/10.1038/nature06006)
-- Fernández-Calvo P, et al. **The Arabidopsis bHLH transcription factors MYC3 and MYC4 are targets of JAZ repressors and act additively with MYC2 in the activation of jasmonate responses.** *The Plant Cell*, 2011;23:701–715. [DOI](https://doi.org/10.1105/tpc.110.080788)
-- Lorenzo O, Chico JM, Sánchez-Serrano JJ, Solano R. **JASMONATE-INSENSITIVE1 encodes a MYC transcription factor essential to discriminate between different jasmonate-regulated defense responses in Arabidopsis.** *The Plant Cell*, 2004;16:1938–1950. [DOI](https://doi.org/10.1105/tpc.022319)
-- Sheard LB, et al. **Jasmonate perception by inositol-phosphate-potentiated COI1–JAZ co-receptor.** *Nature*, 2010;468:400–405. [DOI](https://doi.org/10.1038/nature09430)
-- Thines B, et al. **JAZ repressor proteins are targets of the SCFCOI1 complex during jasmonate signalling.** *Nature*, 2007;448:661–665. [DOI](https://doi.org/10.1038/nature05960)
-- Xie DX, Feys BF, James S, Nieto-Rostro M, Turner JG. **COI1: an Arabidopsis gene required for jasmonate-regulated defense and fertility.** *Science*, 1998;280:1091–1094. [DOI](https://doi.org/10.1126/science.280.5366.1091)
-
-- Staswick PE, Tiryaki I. **The oxylipin signal jasmonic acid is activated by an enzyme that conjugates it to isoleucine in Arabidopsis.** *The Plant Cell*, 2004;16:2117–2127. [DOI](https://doi.org/10.1105/tpc.104.023549)
-- Pauwels L, Barbero GF, Geerinck J et al. **NINJA connects the co-repressor TOPLESS to jasmonate signalling.** *Nature*, 2010;464:788–791. [DOI](https://doi.org/10.1038/nature08854)
+1. Xie DX, Feys BF, James S, Nieto-Rostro M, Turner JG. **COI1: an Arabidopsis gene required for jasmonate-regulated defense and fertility.** *Science*, 1998;280:1091–1094. [DOI](https://doi.org/10.1126/science.280.5366.1091)
+2. Lorenzo O, Chico JM, Sánchez-Serrano JJ, Solano R. **JASMONATE-INSENSITIVE1 encodes a MYC transcription factor essential to discriminate between different jasmonate-regulated defense responses in Arabidopsis.** *The Plant Cell*, 2004;16:1938–1950. [DOI](https://doi.org/10.1105/tpc.022319)
+3. Staswick PE, Tiryaki I. **The oxylipin signal jasmonic acid is activated by an enzyme that conjugates it to isoleucine in Arabidopsis.** *The Plant Cell*, 2004;16:2117–2127. [DOI](https://doi.org/10.1105/tpc.104.023549)
+4. Chini A, et al. **The JAZ family of repressors is the missing link in jasmonate signalling.** *Nature*, 2007;448:666–671. [DOI](https://doi.org/10.1038/nature06006)
+5. Thines B, et al. **JAZ repressor proteins are targets of the SCFCOI1 complex during jasmonate signalling.** *Nature*, 2007;448:661–665. [DOI](https://doi.org/10.1038/nature05960)
+6. Pauwels L, Barbero GF, Geerinck J et al. **NINJA connects the co-repressor TOPLESS to jasmonate signalling.** *Nature*, 2010;464:788–791. [DOI](https://doi.org/10.1038/nature08854)
+7. Sheard LB, et al. **Jasmonate perception by inositol-phosphate-potentiated COI1–JAZ co-receptor.** *Nature*, 2010;468:400–405. [DOI](https://doi.org/10.1038/nature09430)
+8. Fernández-Calvo P, et al. **The Arabidopsis bHLH transcription factors MYC3 and MYC4 are targets of JAZ repressors and act additively with MYC2 in the activation of jasmonate responses.** *The Plant Cell*, 2011;23:701–715. [DOI](https://doi.org/10.1105/tpc.110.080788)
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

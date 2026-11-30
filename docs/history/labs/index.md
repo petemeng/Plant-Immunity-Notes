@@ -1,10 +1,10 @@
-# 课题组研究脉络：28篇专题
+# 课题组研究脉络（28 篇）
 
-这里按研究方向介绍国际与中国研究者的代表性工作。每篇围绕持续问题与关键转折组织，深化版逐篇解释至少两项关键研究的问题、实际发现与后续承接，配有原始论文年表、研究问题演进表、合作归属和四道带讲解自测。负责人姓名是检索入口；历史成果按论文作者和当时单位归属，本文的研究思路是依据公开成果的编辑归纳。
+本系列按研究方向梳理国际与中国代表性课题组的学术脉络，围绕核心科学问题的提出、实验体系突破与模型更新展开。每篇包含代表论文年表、阶段性关键突破拆解、合作归属说明及四道折叠自测题。
 
-[研究史导览](../index.md) · [跨主题年表](../timeline.md) · [资料与署名规则](../sources-and-attribution.md)
+[科学史总导览](../index.md) · [跨主题发现年表](../timeline.md) · [资料与署名规则](../sources-and-attribution.md)
 
-希望理解领域起点，可读[Boller](Boller.md)、[Baker](Baker.md)、[Dangl](Dangl.md)和[Staskawicz](Staskawicz.md)；希望追踪研究对象的持续深化，可读[董欣年](Dong-Xinnian.md)、[Parker](Parker.md)、[周俭民](Zhou-Jianmin.md)和[柴继杰](Chai-Jijie.md)。分类仅用于导航，不表示团队只研究该方向。
+希望理解学科奠基脉络，可读 [Boller](Boller.md)、[Baker](Baker.md)、[Dangl](Dangl.md) 与 [Staskawicz](Staskawicz.md)；希望追踪长期问题的持续攻坚，可读 [董欣年](Dong-Xinnian.md)、[Parker](Parker.md)、[周俭民](Zhou-Jianmin.md) 与 [柴继杰](Chai-Jijie.md)。
 
 <div class="history-tools" hidden>
 <label for="history-filter">筛选本系列目录</label>
@@ -14,7 +14,7 @@
 
 ## 模式识别与信号网络
 
-| 研究脉络 | 阅读焦点 |
+| 课题组脉络 | 核心阅读焦点 |
 |---|---|
 | [Thomas Boller](Boller.md) | 微生物模式与免疫感知的建立 |
 | [Georg Felix](Felix.md) | 从生化活性线索到配体与受体 |
@@ -26,7 +26,7 @@
 
 ## 细胞内免疫与结构机制
 
-| 研究脉络 | 阅读焦点 |
+| 课题组脉络 | 核心阅读焦点 |
 |---|---|
 | [Jeffery L. Dangl](Dangl.md) | 遗传识别、宿主监视与免疫稳态 |
 | [Jonathan D. G. Jones](Jones.md) | 抗性基因、NLR与PTI/ETI协同 |
@@ -38,7 +38,7 @@
 
 ## 系统免疫、代谢与生态
 
-| 研究脉络 | 阅读焦点 |
+| 课题组脉络 | 核心阅读焦点 |
 |---|---|
 | [董欣年 / Xinnian Dong](Dong-Xinnian.md) | NPR1、转录控制与蛋白稳态 |
 | [李昕 / Xin Li](Li-Xin.md) | 免疫稳态、TIR信号与遗传网络 |
@@ -50,7 +50,7 @@
 
 ## 作物互作与抗性
 
-| 研究脉络 | 阅读焦点 |
+| 课题组脉络 | 核心阅读焦点 |
 |---|---|
 | [Pamela C. Ronald](Ronald.md) | 水稻XA21与细胞表面免疫 |
 | [Brian J. Staskawicz](Staskawicz.md) | 抗性基因与宿主—微生物遗传学 |
@@ -59,12 +59,12 @@
 
 ## RNA与跨界相互作用
 
-| 研究脉络 | 阅读焦点 |
+| 课题组脉络 | 核心阅读焦点 |
 |---|---|
 | [马文勃 / Wenbo Ma](Ma-Wenbo.md) | 从效应子研究理解宿主细胞机制 |
 | [金海翎 / Hailing Jin](Jin-Hailing.md) | 小RNA与跨界通信 |
 | [戚益军 / Yijun Qi](Qi-Yijun.md) | RNA沉默、小RNA与免疫调控 |
 
-## 怎样继续阅读
+## 延伸阅读建议
 
-读完一篇后，用“问题—证据—认识变化—适用范围”写四句话，再沿文末主题链接进入[经典基因系列](../genes/index.md)。不同篇章可能引用同一篇合作论文，不能将这些重复引用计作独立验证。本批次为代表性教学选编，未覆盖所有基因或所有团队；未收录不表示科学贡献较少。
+读完单篇后，可尝试用“核心问题—关键对照—认知转折—适用范围”四句话做读书小结，并沿文末配对链接对照阅读[经典基因研究史](../genes/index.md)。

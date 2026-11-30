@@ -48,7 +48,7 @@
 
 以2006年工作为例，如果某些自然组合在植物中产生识别，同时在蛋白互作分析中呈现相应关系，这比孤立的一次互作阳性更有解释力。它使“某种物理联系参与识别”的模型得到跨层次一致性支持。
 
-但仍需要排除另一类解释：信号较弱是否因为蛋白根本没有积累，或整体结构发生损坏？表达与稳定性信息之所以重要，是因为它们决定阴性结果能否被解释为特异性不同。第21章关于Y2H、直接互作和植物功能的区别，可以帮助读者把这段历史拆成严谨的证据链。
+但仍需要排除另一类解释：信号较弱是否因为蛋白根本没有积累，或整体结构发生损坏？表达与稳定性信息之所以重要，是因为它们决定阴性结果能否被解释为特异性不同。[第21章蛋白质相互作用研究技术](../../part7-实验逻辑与研究技术/ch21-蛋白质相互作用研究技术.md)关于Y2H、直接互作和植物功能的区别，可以帮助读者把这段历史拆成严谨的证据链。
 
 ## 先把“基因对基因”读成一张遗传关系表
 
@@ -76,7 +76,7 @@ Wang等解析的AvrL567成员具有相似的β夹层整体折叠，而自然差�
 
 ## 第三项证据深读：L6的TIR研究怎样把识别与执行拆开？
 
-Bernoux等2011年的合作工作分析亚麻L6的TIR结构域，将自相互作用、信号活动和受体自身调控联系起来[6]。研究支持TIR对L6信号输出重要，而识别本身与这一输出区域的作用可以在功能上区分。于是，一个受体内部也出现了层级：决定对什么作出反应，与把反应传出去，并不是同一任务。
+Bernoux等2011年的合作工作分析亚麻L6的TIR结构域，将自相互作用、信号活动和受体自身调控联系起来[4]。研究支持TIR对L6信号输出重要，而识别本身与这一输出区域的作用可以在功能上区分。于是，一个受体内部也出现了层级：决定对什么作出反应，与把反应传出去，并不是同一任务。
 
 结构和功能分析显示TIR区域之间的相互作用与输出相关，为“受体激活后通过组装改变活动”提供了早期证据。但2011年的结构域研究不能被倒写为已经解析完整活化抗病小体，也没有在当时确定后来发现的全部酶促反应。它提供的是组装与信号之间的联系，为后续化学解释准备问题。
 
@@ -84,7 +84,7 @@ Bernoux等2011年的合作工作分析亚麻L6的TIR结构域，将自相互作�
 
 ## 2019年酶活转折：一个结构域为何能生成信息？
 
-Horsefield等多团队工作把部分植物TIR与NAD裂解活性联系起来，使“信号域”获得更具体的化学含义[5]。过去可以把它想成招募其他蛋白的平台，后来必须考虑它还可以通过催化改变小分子状态。蛋白组装与酶活因而成为可以互相解释的两个层级。
+Horsefield等多团队工作把部分植物TIR与NAD裂解活性联系起来，使“信号域”获得更具体的化学含义[6]。过去可以把它想成招募其他蛋白的平台，后来必须考虑它还可以通过催化改变小分子状态。蛋白组装与酶活因而成为可以互相解释的两个层级。
 
 NAD是细胞中重要的代谢分子，但“涉及NAD”并不自动意味着防御只是耗尽能量或造成普遍损伤。一个催化过程也可以产生被下游读取的信号；底物减少、产物身份与生理输出需要分别研究。2019年的发现提出这一方向，后来由其他团队及合作研究继续解释TIR相关小分子与EDS1、辅助NLR之间的关系。
 
@@ -92,7 +92,7 @@ NAD是细胞中重要的代谢分子，但“涉及NAD”并不自动意味着�
 
 ## Sr50：同一研究逻辑怎样面对复杂谷类资源？
 
-Sr50研究处理的对象与亚麻不同。它涉及黑麦来源、用于小麦抗茎锈病的遗传资源，以及复杂的谷类抗病位点。Mago等2015年结合物理定位、遗传变化和功能证据，将Sr50确定为与大麦Mla相关的CNL[4]。相似家族和相近染色体区域中的成员，仍可以具有不同抗性特异性。
+Sr50研究处理的对象与亚麻不同。它涉及黑麦来源、用于小麦抗茎锈病的遗传资源，以及复杂的谷类抗病位点。Mago等2015年结合物理定位、遗传变化和功能证据，将Sr50确定为与大麦Mla相关的CNL[5]。相似家族和相近染色体区域中的成员，仍可以具有不同抗性特异性。
 
 这一成果连接的是资源身份与受体类别，不是宣布亚麻L受体的TIR机制可以原样用于Sr50。Sr50是CNL，而L6属于TNL；两者同为NLR，却可能采用不同的直接输出方式。把作物研究放进这段历史，重点是看到研究逻辑的迁移：可靠确定分子对象，再逐步分析识别和执行，而非把一个模型植物的答案直接套用到全部谷物。
 
@@ -113,34 +113,30 @@ Sr50研究处理的对象与亚麻不同。它涉及黑麦来源、用于小麦�
 
 仍值得追踪的问题是：直接与间接识别在不同生态条件下怎样演化，识别强度如何与执行阈值联系，以及作物中NLR多样性怎样影响稳定防御。学习重点是让遗传、互作和结构互相约束，而不是用一种技术替代全部解释。
 
-## 自测与解释
+## 自测与复习
 
-**1. 基因对基因关系成立，是否逻辑上要求两个蛋白直接结合？**
+??? question "1. 基因对基因关系成立，是否逻辑上要求两个蛋白直接结合？"
+    **参考答案：**不要求。遗传对应既可由直接识别实现，也可通过宿主中间节点等机制实现。
 
-不要求。遗传对应既可由直接识别实现，也可通过宿主中间节点等机制实现。
+??? question "2. 一个蛋白互作检测为阴性，为什么必须关心蛋白表达与稳定性？"
+    **参考答案：**因为蛋白不存在或状态异常也会造成阴性，不能将所有阴性都解释为缺少特异结合。
 
-**2. 一个蛋白互作检测为阴性，为什么必须关心蛋白表达与稳定性？**
+??? question "3. 两个AvrL567成员整体折叠相似，为什么仍可能被不同受体区别识别？"
+    **参考答案：**整体骨架相似不代表表面化学性质和接触关系完全相同。受体识别取决于具体组合，不能仅凭序列或整体结构相似度预先宣布功能一致。
 
-因为蛋白不存在或状态异常也会造成阴性，不能将所有阴性都解释为缺少特异结合。
+??? question "4. L6的TIR参与信号，能否将其2019年的化学解释直接用于Sr50？"
+    **参考答案：**不能。L6属于TNL，Sr50属于CNL。它们共享NLR类别的一些概念，但N端类型和执行机制不能不经证据就互换；作物应用中的共同研究逻辑也不等于所有分子步骤相同。
 
-**3. 两个AvrL567成员整体折叠相似，为什么仍可能被不同受体区别识别？**
-
-整体骨架相似不代表表面化学性质和接触关系完全相同。受体识别取决于具体组合，不能仅凭序列或整体结构相似度预先宣布功能一致。
-
-**4. L6的TIR参与信号，能否将其2019年的化学解释直接用于Sr50？**
-
-不能。L6属于TNL，Sr50属于CNL。它们共享NLR类别的一些概念，但N端类型和执行机制不能不经证据就互换；作物应用中的共同研究逻辑也不等于所有分子步骤相同。
-
-## 核验与原始阅读
+## 参考文献
 
 按2026年9月核验，覆盖2004—2019年五个节点；各阶段分别依据其原始遗传、互作、结构或生化证据表述。
 
 1. Dodds PN et al. *The Melampsora lini AvrL567 avirulence genes are expressed in haustoria and their products are recognized inside plant cells.* The Plant Cell, 2004. [DOI](https://doi.org/10.1105/tpc.020040)
 2. Dodds PN et al. *Direct protein interaction underlies gene-for-gene specificity and coevolution of the flax resistance genes and flax rust avirulence genes.* PNAS, 2006. [DOI](https://doi.org/10.1073/pnas.0602577103)
 3. Wang CIA et al. *Crystal structures of flax rust avirulence proteins AvrL567-A and -D reveal details of the structural basis for flax disease resistance specificity.* The Plant Cell, 2007. [论文记录](https://pubmed.ncbi.nlm.nih.gov/17873095/)
-4. Mago R et al. *The wheat Sr50 gene reveals rich diversity at a cereal disease resistance locus.* Nature Plants, 2015. [DOI](https://doi.org/10.1038/nplants.2015.186)
-5. Horsefield S et al. *NAD+ cleavage activity by animal and plant TIR domains in cell death pathways.* Science, 2019. [论文记录](https://pubmed.ncbi.nlm.nih.gov/31439792/)
-6. Bernoux M et al. *Structural and functional analysis of a plant resistance protein TIR domain reveals interfaces for self-association, signaling, and autoregulation.* Cell Host & Microbe, 2011. [DOI](https://doi.org/10.1016/j.chom.2011.02.009)。
+4. Bernoux M et al. *Structural and functional analysis of a plant resistance protein TIR domain reveals interfaces for self-association, signaling, and autoregulation.* Cell Host & Microbe, 2011. [DOI](https://doi.org/10.1016/j.chom.2011.02.009)。
+5. Mago R et al. *The wheat Sr50 gene reveals rich diversity at a cereal disease resistance locus.* Nature Plants, 2015. [DOI](https://doi.org/10.1038/nplants.2015.186)
+6. Horsefield S et al. *NAD+ cleavage activity by animal and plant TIR domains in cell death pathways.* Science, 2019. [论文记录](https://pubmed.ncbi.nlm.nih.gov/31439792/)
 
 [返回课题组研究脉络总览](index.md)
 

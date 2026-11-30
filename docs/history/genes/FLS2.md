@@ -4,7 +4,7 @@
 
 **物种与名称**：以拟南芥为主。FLS2指单个受体激酶基因及其蛋白，常译为鞭毛蛋白感知受体2；flg22是细菌鞭毛蛋白中的免疫活性片段，既不是FLS2的别名，也不是植物基因。**核心问题**：植物如何在细胞表面把微生物分子的存在转换成胞内信号？**覆盖范围**：2000—2013年确立受体身份、共同受体与结构机制的关键阶段，联系后续免疫网络认识。
 
-阅读前先区分“识别分子”“传递信号”“产生抗性”三个层次。本文的目标是看清：一个基因从遗传学候选到真正受体，为什么需要不同类型的证据。可先读[第21章蛋白质相互作用技术](../../part7-研究技术与实验逻辑/ch21-蛋白质相互作用研究技术.md)。
+阅读前先区分“识别分子”“传递信号”“产生抗性”三个层次。本文的目标是看清：一个基因从遗传学候选到真正受体，为什么需要不同类型的证据。可先读[第21章蛋白质相互作用技术](../../part7-实验逻辑与研究技术/ch21-蛋白质相互作用研究技术.md)。
 
 ## 里程碑时间轴
 
@@ -121,35 +121,30 @@ Lu等（2011）提供了另一个调节入口：PUB12与PUB13这两种E3泛素�
 
 这张表的箭头不代表历史模型全部被废弃。遗传必要性、直接结合和共同受体组装是能够同时成立的不同层次。后来的复杂性并不是把“FLS2是受体”变得含糊，而是使这句话有了更具体的内容：它在一个会组装、传信号并更新自身的系统中承担选择性识别。
 
-## 自测
+## 自测与复习
 
-**1. fls2突变体不响应flg22，为什么仍不能单独证明FLS2直接结合flg22？**
+??? question "1. fls2突变体不响应flg22，为什么仍不能单独证明FLS2直接结合flg22？"
+    **参考答案：**突变可能破坏识别、运输、稳定性或信号传递。直接受体身份需要配体结合及识别特异性等独立证据。必要性是重要起点，但不是完整机制。
 
-解析：突变可能破坏识别、运输、稳定性或信号传递。直接受体身份需要配体结合及识别特异性等独立证据。必要性是重要起点，但不是完整机制。
+??? question "2. 2013年发现BAK1接触受体结合的flg22，是否推翻2006年FLS2决定识别特异性的结论？"
+    **参考答案：**没有。决定主要选择性的受体与协助组装和激活的共同受体可以共同接触配体。后来的结构是在补全识别单元，不能把“单个基因决定关键差异”误解为“整个过程只需一个蛋白”。
 
-**2. 2013年发现BAK1接触受体结合的flg22，是否推翻2006年FLS2决定识别特异性的结论？**
+??? question "3. 为什么2004年的疾病研究与2006年的配体结合研究不能互相替代？"
+    **参考答案：**前者把FLS2与整株防御意义联系起来，后者说明它怎样承担识别。一个基因可以影响抗性而不直接感知配体；一个蛋白可以结合配体，却尚未证明这种结合在特定疾病环境中有多大作用。FLS2的经典地位来自这些尺度相互补全。
 
-解析：没有。决定主要选择性的受体与协助组装和激活的共同受体可以共同接触配体。后来的结构是在补全识别单元，不能把“单个基因决定关键差异”误解为“整个过程只需一个蛋白”。
+??? question "4. BAK1同时联系信号启动和PUB12/13介导的受体周转，是否自相矛盾？"
+    **参考答案：**不矛盾。防御需要启动，也需要调节强度和持续时间。不同底物、复合体状态及时间阶段可以使同一激酶参与不同环节。将一个蛋白永久贴上“促进”或“抑制”标签，会丢失这种调控结构。
 
-**3. 为什么2004年的疾病研究与2006年的配体结合研究不能互相替代？**
+## 参考文献
 
-解析：前者把FLS2与整株防御意义联系起来，后者说明它怎样承担识别。一个基因可以影响抗性而不直接感知配体；一个蛋白可以结合配体，却尚未证明这种结合在特定疾病环境中有多大作用。FLS2的经典地位来自这些尺度相互补全。
-
-**4. BAK1同时联系信号启动和PUB12/13介导的受体周转，是否自相矛盾？**
-
-解析：不矛盾。防御需要启动，也需要调节强度和持续时间。不同底物、复合体状态及时间阶段可以使同一激酶参与不同环节。将一个蛋白永久贴上“促进”或“抑制”标签，会丢失这种调控结构。
-
-## 原始论文与推荐阅读
-
-- Gómez-Gómez L, Boller T. *FLS2: an LRR receptor-like kinase involved in the perception of the bacterial elicitor flagellin in Arabidopsis.* Molecular Cell, 2000;5:1003–1011. [DOI](https://doi.org/10.1016/S1097-2765(00)80265-8)。必读：遗传学发现。
-- Chinchilla D, Bauer Z, Regenass M, Boller T, Felix G. *The Arabidopsis receptor kinase FLS2 binds flg22 and determines the specificity of flagellin perception.* The Plant Cell, 2006;18:465–476. [DOI](https://doi.org/10.1105/tpc.105.036574)。必读：受体身份的证据链。
-- Chinchilla D et al. *A flagellin-induced complex of the receptor FLS2 and BAK1 initiates plant defence.* Nature, 2007;448:497–500. [DOI](https://doi.org/10.1038/nature05999)。重要：配体诱导组装。
-- Sun Y et al. *Structural basis for flg22-induced activation of the Arabidopsis FLS2–BAK1 immune complex.* Science, 2013;342:624–628. [DOI](https://doi.org/10.1126/science.1243825)。进阶：结构与功能如何互证。
-
-- Zipfel C, Robatzek S, Navarro L, Oakeley EJ, Jones JDG, Felix G, Boller T. *Bacterial disease resistance in Arabidopsis through flagellin perception.* Nature, 2004;428:764–767. [DOI](https://doi.org/10.1038/nature02485)。连接受体研究与疾病防御。
-- Robatzek S, Chinchilla D, Boller T. *Ligand-induced endocytosis of the pattern recognition receptor FLS2 in Arabidopsis.* Genes & Development, 2006;20:537–542. [DOI](https://doi.org/10.1101/gad.366506)。受体位置与动态。
-- Lu D, Wu S, Gao X, Zhang Y, Shan L, He P. *A receptor-like cytoplasmic kinase, BIK1, associates with a flagellin receptor complex to initiate plant innate immunity.* PNAS, 2010;107:496–501. [DOI](https://doi.org/10.1073/pnas.0909705107)。受体与胞内连接层。
-- Lu D, Lin W, Gao X, et al. *Direct ubiquitination of pattern recognition receptor FLS2 attenuates plant innate immunity.* Science, 2011;332:1439–1442. [DOI](https://doi.org/10.1126/science.1204903)。受体周转与信号限制。
+1. Gómez-Gómez L, Boller T. *FLS2: an LRR receptor-like kinase involved in the perception of the bacterial elicitor flagellin in Arabidopsis.* Molecular Cell, 2000;5:1003–1011. [DOI](https://doi.org/10.1016/S1097-2765(00)80265-8)。必读：遗传学发现。
+2. Zipfel C, Robatzek S, Navarro L, Oakeley EJ, Jones JDG, Felix G, Boller T. *Bacterial disease resistance in Arabidopsis through flagellin perception.* Nature, 2004;428:764–767. [DOI](https://doi.org/10.1038/nature02485)。连接受体研究与疾病防御。
+3. Chinchilla D, Bauer Z, Regenass M, Boller T, Felix G. *The Arabidopsis receptor kinase FLS2 binds flg22 and determines the specificity of flagellin perception.* The Plant Cell, 2006;18:465–476. [DOI](https://doi.org/10.1105/tpc.105.036574)。必读：受体身份的证据链。
+4. Robatzek S, Chinchilla D, Boller T. *Ligand-induced endocytosis of the pattern recognition receptor FLS2 in Arabidopsis.* Genes & Development, 2006;20:537–542. [DOI](https://doi.org/10.1101/gad.366506)。受体位置与动态。
+5. Chinchilla D et al. *A flagellin-induced complex of the receptor FLS2 and BAK1 initiates plant defence.* Nature, 2007;448:497–500. [DOI](https://doi.org/10.1038/nature05999)。重要：配体诱导组装。
+6. Lu D, Wu S, Gao X, Zhang Y, Shan L, He P. *A receptor-like cytoplasmic kinase, BIK1, associates with a flagellin receptor complex to initiate plant innate immunity.* PNAS, 2010;107:496–501. [DOI](https://doi.org/10.1073/pnas.0909705107)。受体与胞内连接层。
+7. Lu D, Lin W, Gao X, et al. *Direct ubiquitination of pattern recognition receptor FLS2 attenuates plant innate immunity.* Science, 2011;332:1439–1442. [DOI](https://doi.org/10.1126/science.1204903)。受体周转与信号限制。
+8. Sun Y et al. *Structural basis for flg22-induced activation of the Arabidopsis FLS2–BAK1 immune complex.* Science, 2013;342:624–628. [DOI](https://doi.org/10.1126/science.1243825)。进阶：结构与功能如何互证。
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

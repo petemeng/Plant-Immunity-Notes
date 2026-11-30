@@ -60,7 +60,7 @@ Cf-9属于受体样蛋白，其短胞内部分不具有典型受体激酶那样�
 
 ## 第一项证据深读：RRS1与RPS4为何需要成对理解？
 
-如果把每一个R基因都理解为独自感知、独自输出的完整开关，就很难解释RRS1与RPS4的共同需要。Williams等2014年的合作研究发现两者能够形成复合体，并分析其TIR结构域之间的关系[6]。该工作包含Jones、Parker、Dodds、Kobe等团队，不能被归为某一组独占的发现。
+如果把每一个R基因都理解为独自感知、独自输出的完整开关，就很难解释RRS1与RPS4的共同需要。Williams等2014年的合作研究发现两者能够形成复合体，并分析其TIR结构域之间的关系[3]。该工作包含Jones、Parker、Dodds、Kobe等团队，不能被归为某一组独占的发现。
 
 模型中的两个成员并不只是重复备份。RPS4的TIR具有激活防御的能力，而RRS1的TIR能够通过相互作用限制这种活动；相应异二聚关系又对有效受体识别复合体重要。也就是说，伙伴关系既帮助维持静息，又参与建立可被激活的系统。缺少某个成员导致功能异常，并不必然意味着它只是位于另一成员之后的一步。
 
@@ -70,7 +70,7 @@ Cf-9属于受体样蛋白，其短胞内部分不具有典型受体激酶那样�
 
 ## 第二项证据深读：整合WRKY结构域究竟解决了什么识别问题？
 
-WRKY通常使人想到调控植物表达的转录因子。RRS1却把WRKY相关结构域包含在一个NLR蛋白中，这使它既具有受体框架，又携带与宿主调控靶标相似的部分。Sarris等2015年的研究显示，RRS1–RPS4识别的两个不同细菌蛋白都能与这一WRKY区域建立联系，并将该受体结构域与其他宿主WRKY蛋白的相关作用放到一起分析[3]。
+WRKY通常使人想到调控植物表达的转录因子。RRS1却把WRKY相关结构域包含在一个NLR蛋白中，这使它既具有受体框架，又携带与宿主调控靶标相似的部分。Sarris等2015年的研究显示，RRS1–RPS4识别的两个不同细菌蛋白都能与这一WRKY区域建立联系，并将该受体结构域与其他宿主WRKY蛋白的相关作用放到一起分析[5]。
 
 模型的关键不是“受体必须直接识别所有外来蛋白的所有差异”，而是它保留了一个与宿主靶标相似的界面，从而能够感知围绕这类宿主功能发生的活动。这给“整合诱饵”提供了具体含义：一个原本与宿主功能有关的结构特征，被纳入免疫受体的识别框架。它与监视一个独立宿主蛋白的guard模型有联系，但空间组织不同。
 
@@ -82,13 +82,13 @@ WRKY通常使人想到调控植物表达的转录因子。RRS1却把WRKY相关�
 
 经典抗病基因克隆往往面对一个位点、一个候选及其附近的遗传背景。随着研究对象扩展到多样的野生植物材料，困难发生变化：NLR常以高度相似的家族成员出现，附近又可能存在重复和结构差异。短片段信息可能告诉我们“这里有NLR相关序列”，却难以确定完整成员及其排列。
 
-Witek等2016年将抗病基因富集与长读长测序结合，推进野生马铃薯来源抗病基因的解析[4]。这里富集缩小的是需要重点阅读的序列范围，长读长增加的是连接相似片段和复杂结构的能力，两者处理不同问题。因此，这不是简单把早期克隆做得更快，而是使以往不易清楚表示的受体资源更容易被准确描述。
+Witek等2016年将抗病基因富集与长读长测序结合，推进野生马铃薯来源抗病基因的解析[6]。这里富集缩小的是需要重点阅读的序列范围，长读长增加的是连接相似片段和复杂结构的能力，两者处理不同问题。因此，这不是简单把早期克隆做得更快，而是使以往不易清楚表示的受体资源更容易被准确描述。
 
 这条技术线与RRS1研究的概念联系在于：只有可靠知道受体的完整结构，才可能判断是否存在额外结构域、成对成员和不同组合。序列资源仍然只是机制研究的起点。一个候选具有NLR特征，不等于已知它识别什么；一个抗性位点被确认，也不等于已经解决长期保护和不同遗传背景的表现。
 
 ## 第三项证据深读：2021年怎样把PTI与ETI的协同说具体？
 
-传统两层图示帮助区分表面模式识别与胞内受体识别，却容易使人误以为二者是各自拥有全部执行机器的独立系统。Ngou等研究提出一个更具体的问题：NLR激活能否增加表面免疫相关组件的供给，而表面输入又帮助这些组件进入有效激活状态[5]？这样一来，组合反应可能超出任一输入单独作用的结果。
+传统两层图示帮助区分表面模式识别与胞内受体识别，却容易使人误以为二者是各自拥有全部执行机器的独立系统。Ngou等研究提出一个更具体的问题：NLR激活能否增加表面免疫相关组件的供给，而表面输入又帮助这些组件进入有效激活状态[7]？这样一来，组合反应可能超出任一输入单独作用的结果。
 
 论文把相对可区分的两类输入及其组合加以比较，支持胞内受体信号增强多种免疫组件的丰度，并与表面受体相关的激活过程共同促进充分输出。BIK1、RBOHD及MAPK相关读出，使“相互增强”具有分子含义：既涉及系统准备了多少元件，也涉及已有元件是否进入活跃状态，而不只是比较终点症状大小。
 
@@ -122,35 +122,31 @@ Jones与Dangl提出的免疫框架具有广泛影响，但概念性综述不是�
 
 开放问题包括细胞类型怎样影响协同，受体家族差异如何改变执行方式，以及作物中的复杂遗传背景怎样修正模式植物结论。学习这条路线，要把基因资源、受体机制和系统整合三个层次彼此联系，同时保持证据层次清楚。
 
-## 自测与解释
+## 自测与复习
 
-**1. Cf-9克隆后显示受体样结构，是否已经完成了配体直接结合的证明？**
+??? question "1. Cf-9克隆后显示受体样结构，是否已经完成了配体直接结合的证明？"
+    **参考答案：**没有。结构提示功能方向，直接结合及信号传递仍需要独立证据。
 
-没有。结构提示功能方向，直接结合及信号传递仍需要独立证据。
+??? question "2. PTI与ETI相互增强，是否意味着二者可以在任何图中当作同义词？"
+    **参考答案：**不能。它们的启动位置与识别输入仍有区别；协同描述的是关系，而非名称可互换。
 
-**2. PTI与ETI相互增强，是否意味着二者可以在任何图中当作同义词？**
+??? question "3. RRS1限制RPS4相关活动，为什么仍是有效识别所需的正面组成？"
+    **参考答案：**维持静息和支持正确激活可以由同一复合体完成。限制无信号状态下的活动，有助于建立可被适当输入调节的系统；不能仅凭一种背景中的抑制作用，把RRS1定义成与抗性无关的负因子。
 
-不能。它们的启动位置与识别输入仍有区别；协同描述的是关系，而非名称可互换。
+??? question "4. NLR信号提高免疫组件丰度后，为什么还需要讨论表面受体激活？"
+    **参考答案：**丰度描述可调用的组件，活化描述它们是否实际进入有效状态。两者是不同维度，2021年研究正把组件供给与激活协同联系起来，不能用“蛋白更多”代替完整机制。
 
-**3. RRS1限制RPS4相关活动，为什么仍是有效识别所需的正面组成？**
-
-维持静息和支持正确激活可以由同一复合体完成。限制无信号状态下的活动，有助于建立可被适当输入调节的系统；不能仅凭一种背景中的抑制作用，把RRS1定义成与抗性无关的负因子。
-
-**4. NLR信号提高免疫组件丰度后，为什么还需要讨论表面受体激活？**
-
-丰度描述可调用的组件，活化描述它们是否实际进入有效状态。两者是不同维度，2021年研究正把组件供给与激活协同联系起来，不能用“蛋白更多”代替完整机制。
-
-## 核验与原始阅读
+## 参考文献
 
 按2026年9月核验；精选1994—2021年五个阶段，未将其他团队的N基因或RPS2克隆论文误归入本篇。
 
 1. Jones DA et al. *Isolation of the tomato Cf-9 gene for resistance to Cladosporium fulvum by transposon tagging.* Science, 1994. [论文记录](https://pubmed.ncbi.nlm.nih.gov/7973631/)
 2. Zipfel C et al. *Bacterial disease resistance in Arabidopsis through flagellin perception.* Nature, 2004. [DOI](https://doi.org/10.1038/nature02485)
-3. Sarris PF et al. *A Plant Immune Receptor Detects Pathogen Effectors that Target WRKY Transcription Factors.* Cell, 2015. [DOI](https://doi.org/10.1016/j.cell.2015.04.024)
-4. Witek K et al. *Accelerated cloning of a potato late blight-resistance gene using RenSeq and SMRT sequencing.* Nature Biotechnology, 2016. [DOI](https://doi.org/10.1038/nbt.3540)
-5. Ngou BPM et al. *Mutual potentiation of plant immunity by cell-surface and intracellular receptors.* Nature, 2021. [DOI](https://doi.org/10.1038/s41586-021-03315-7)
-6. Williams SJ et al. *Structural basis for assembly and function of a heterodimeric plant immune receptor.* Science, 2014. [DOI](https://doi.org/10.1126/science.1247357)。由多团队共同完成的RRS1–RPS4结构与功能研究。
-7. Le Roux C et al. *A receptor pair with an integrated decoy converts pathogen disabling of transcription factors to immunity.* Cell, 2015. [同期平行研究](https://doi.org/10.1016/j.cell.2015.04.025)。作为概念汇合的阅读对象，不归为Jones团队论文。
+3. Williams SJ et al. *Structural basis for assembly and function of a heterodimeric plant immune receptor.* Science, 2014. [DOI](https://doi.org/10.1126/science.1247357)。由多团队共同完成的RRS1–RPS4结构与功能研究。
+4. Le Roux C et al. *A receptor pair with an integrated decoy converts pathogen disabling of transcription factors to immunity.* Cell, 2015. [同期平行研究](https://doi.org/10.1016/j.cell.2015.04.025)。作为概念汇合的阅读对象，不归为Jones团队论文。
+5. Sarris PF et al. *A Plant Immune Receptor Detects Pathogen Effectors that Target WRKY Transcription Factors.* Cell, 2015. [DOI](https://doi.org/10.1016/j.cell.2015.04.024)
+6. Witek K et al. *Accelerated cloning of a potato late blight-resistance gene using RenSeq and SMRT sequencing.* Nature Biotechnology, 2016. [DOI](https://doi.org/10.1038/nbt.3540)
+7. Ngou BPM et al. *Mutual potentiation of plant immunity by cell-surface and intracellular receptors.* Nature, 2021. [DOI](https://doi.org/10.1038/s41586-021-03315-7)
 
 [返回课题组研究脉络总览](index.md)
 

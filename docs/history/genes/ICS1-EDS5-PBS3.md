@@ -105,34 +105,29 @@ Wildermuth、Dewdney、Ausubel等奠定ICS1入口；Nawrath、Métraux等推进E
 
 读代谢研究时，可以为每根箭头标注它是酶促反应、物质转运还是后续分解。三者都能影响终产物，却需要不同证据。某突变体水杨酸减少只说明它对积累重要；只有把中间产物、亚细胞位置和反应性质连起来，才能解释减少发生在何处。
 
-## 自测
+## 自测与复习
 
-**1. ics1、eds5、pbs3都降低SA，为什么它们不都是“SA合酶”？**
+??? question "1. ics1、eds5、pbs3都降低SA，为什么它们不都是“SA合酶”？"
+    **参考答案：**共同表型可以来自不同步骤。ICS1是前体合成酶，EDS5是转运相关蛋白，PBS3催化后续中间体反应。必须区分系统效果与直接分子功能。
 
-解析：共同表型可以来自不同步骤。ICS1是前体合成酶，EDS5是转运相关蛋白，PBS3催化后续中间体反应。必须区分系统效果与直接分子功能。
+??? question "2. 为什么2019年的工作需要考虑叶绿体和胞质，而不只是验证几种蛋白的酶活？"
+    **参考答案：**天然反应取决于底物能否接触酶。区室和运输决定通量方向，是解释活体路径所必需的信息。
 
-**2. 为什么2019年的工作需要考虑叶绿体和胞质，而不只是验证几种蛋白的酶活？**
+??? question "3. PBS3缺失时异分支酸积累，比只看到SA下降多提供了什么信息？"
+    **参考答案：**它提示上游入口仍可供给原料，而后续消耗环节受阻，因而帮助把PBS3放在异分支酸之后。还需要酶学与产物鉴定，才能指定它催化哪一种结合反应。
 
-解析：天然反应取决于底物能否接触酶。区室和运输决定通量方向，是解释活体路径所必需的信息。
+??? question "4. 中间体可以自发形成SA，为什么EPS1仍值得单独研究？"
+    **参考答案：**自然化学可行不等于反应速率足以满足生理需求。EPS1提供加速作用，其谱系分布还帮助解释不同植物可能采用不同代谢组合。
 
-**3. PBS3缺失时异分支酸积累，比只看到SA下降多提供了什么信息？**
+## 参考文献
 
-解析：它提示上游入口仍可供给原料，而后续消耗环节受阻，因而帮助把PBS3放在异分支酸之后。还需要酶学与产物鉴定，才能指定它催化哪一种结合反应。
-
-**4. 中间体可以自发形成SA，为什么EPS1仍值得单独研究？**
-
-解析：自然化学可行不等于反应速率足以满足生理需求。EPS1提供加速作用，其谱系分布还帮助解释不同植物可能采用不同代谢组合。
-
-## 原始论文与推荐阅读
-
-- Nawrath C, Heck S, Parinthawong N, Métraux JP. *EDS5, an essential component of salicylic acid-dependent signaling for disease resistance in Arabidopsis, is a member of the MATE transporter family.* The Plant Cell, 2002;14:275–286. [DOI](https://doi.org/10.1105/tpc.010376)。
-- Nobuta K et al. *The GH3 acyl adenylase family member PBS3 regulates salicylic acid-dependent defense responses in Arabidopsis.* Plant Physiology, 2007;144:1144–1156. [DOI](https://doi.org/10.1104/pp.107.097691)。
-- Rekhter D et al. *Isochorismate-derived biosynthesis of the plant stress hormone salicylic acid.* Science, 2019;365:498–502. [DOI](https://doi.org/10.1126/science.aaw1720)。
-- Torrens-Spence MP et al. *PBS3 and EPS1 complete salicylic acid biosynthesis from isochorismate in Arabidopsis.* Molecular Plant, 2019;12:1577–1586. [DOI](https://doi.org/10.1016/j.molp.2019.11.005)。
-- Wildermuth MC, Dewdney J, Wu G, Ausubel FM. *Isochorismate synthase is required to synthesize salicylic acid for plant defence.* Nature, 2001;414:562–565. [DOI](https://doi.org/10.1038/35107108)。
-
-- Serrano M, Wang B, Aryal B et al. *Export of salicylic acid from the chloroplast requires the multidrug and toxin extrusion-like transporter EDS5.* Plant Physiology, 2013;162:1815–1821. [DOI](https://doi.org/10.1104/pp.113.218156)。
-- Hong K, Nakano M, Tang Y et al. *Emergence of isochorismate-based salicylic acid biosynthesis within Brassicales.* PNAS, 2025;122:e2506170122. [DOI](https://doi.org/10.1073/pnas.2506170122)。
+1. Wildermuth MC, Dewdney J, Wu G, Ausubel FM. *Isochorismate synthase is required to synthesize salicylic acid for plant defence.* Nature, 2001;414:562–565. [DOI](https://doi.org/10.1038/35107108)。
+2. Nawrath C, Heck S, Parinthawong N, Métraux JP. *EDS5, an essential component of salicylic acid-dependent signaling for disease resistance in Arabidopsis, is a member of the MATE transporter family.* The Plant Cell, 2002;14:275–286. [DOI](https://doi.org/10.1105/tpc.010376)。
+3. Nobuta K et al. *The GH3 acyl adenylase family member PBS3 regulates salicylic acid-dependent defense responses in Arabidopsis.* Plant Physiology, 2007;144:1144–1156. [DOI](https://doi.org/10.1104/pp.107.097691)。
+4. Serrano M, Wang B, Aryal B et al. *Export of salicylic acid from the chloroplast requires the multidrug and toxin extrusion-like transporter EDS5.* Plant Physiology, 2013;162:1815–1821. [DOI](https://doi.org/10.1104/pp.113.218156)。
+5. Rekhter D et al. *Isochorismate-derived biosynthesis of the plant stress hormone salicylic acid.* Science, 2019;365:498–502. [DOI](https://doi.org/10.1126/science.aaw1720)。
+6. Torrens-Spence MP et al. *PBS3 and EPS1 complete salicylic acid biosynthesis from isochorismate in Arabidopsis.* Molecular Plant, 2019;12:1577–1586. [DOI](https://doi.org/10.1016/j.molp.2019.11.005)。
+7. Hong K, Nakano M, Tang Y et al. *Emergence of isochorismate-based salicylic acid biosynthesis within Brassicales.* PNAS, 2025;122:e2506170122. [DOI](https://doi.org/10.1073/pnas.2506170122)。
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

@@ -105,39 +105,34 @@ BIK1与CPK5的区别可以从输入端理解：BIK1直接关联表面受体近�
 
 ## 当前认识与合作归属
 
-RBOHD是研究胞外ROS的重要分子入口，广泛用于比较受体启动与下游反应。但测到较小的ROS峰，只能首先说明所用指标下降；不能直接推出每个防御分支都弱，更不能直接给出整体抗性排序。阅读技术可回到[第23章遗传学与免疫表型](../../part7-研究技术与实验逻辑/ch23-遗传学与免疫表型研究技术.md)。
+RBOHD是研究胞外ROS的重要分子入口，广泛用于比较受体启动与下游反应。但测到较小的ROS峰，只能首先说明所用指标下降；不能直接推出每个防御分支都弱，更不能直接给出整体抗性排序。阅读技术可回到[第23章遗传学与免疫表型](../../part7-实验逻辑与研究技术/ch23-遗传学与免疫表型研究技术.md)。
 
 Torres、Dangl与Jones的遗传学合作奠定来源和死亡边界问题；Dubiella、Romeis等推进钙依赖激酶与传播联系；Kadota、Zipfel、Shirasu等及Li、周俭民等分别建立BIK1连接。RBOHD的历史是遗传学、活细胞信号和蛋白生化相互约束的结果。
 
 还有一个常见误解需要避免：检测到活性氧增加，不等于知道它来自哪种细胞器或酶。RBOHD的遗传证据帮助确定某些响应中的来源，却不能把全部活性氧都归给它。要比较不同研究，首先应确认观察的组织、时间尺度与活性氧读出是否相同，再讨论结果是否一致。
 
-## 自测
+## 自测与复习
 
-**1. 某材料ROS峰降低，是否能直接判断它对所有病害都更易感？**
+??? question "1. 某材料ROS峰降低，是否能直接判断它对所有病害都更易感？"
+    **参考答案：**不能。ROS只是特定时间与位置的输出，其他防御分支、激素状态和细胞死亡控制都可能改变最终结果。
 
-解析：不能。ROS只是特定时间与位置的输出，其他防御分支、激素状态和细胞死亡控制都可能改变最终结果。
+??? question "2. 为什么发现BIK1与CPK5都调节RBOHD，通常意味着整合，而不是两篇论文互相矛盾？"
+    **参考答案：**一个蛋白可接受多个输入，各输入可以作用于不同状态或层次。应比较刺激、时间、调节性质与功能证据，而不是预设每个执行蛋白只能有一个上游。
 
-**2. 为什么发现BIK1与CPK5都调节RBOHD，通常意味着整合，而不是两篇论文互相矛盾？**
+??? question "3. RBOHD具有EF-hand与CPK5能感知钙，是否是在重复描述同一层调节？"
+    **参考答案：**不是。前者是氧化酶本身的钙结合结构，后者是另一个能够把钙变化转为磷酸化的蛋白。两类调节可以汇合于RBOHD，使输出依赖组合状态。
 
-解析：一个蛋白可接受多个输入，各输入可以作用于不同状态或层次。应比较刺激、时间、调节性质与功能证据，而不是预设每个执行蛋白只能有一个上游。
+??? question "4. 2002年ROS明显下降而死亡未按相同比例消失，为什么是有价值的发现？"
+    **参考答案：**它说明二者并非一对一关系，促使研究区分氧化来源、局部死亡和周边扩展。2005年的工作进一步展示ROS参与限制死亡范围的功能。
 
-**3. RBOHD具有EF-hand与CPK5能感知钙，是否是在重复描述同一层调节？**
+## 参考文献
 
-解析：不是。前者是氧化酶本身的钙结合结构，后者是另一个能够把钙变化转为磷酸化的蛋白。两类调节可以汇合于RBOHD，使输出依赖组合状态。
-
-**4. 2002年ROS明显下降而死亡未按相同比例消失，为什么是有价值的发现？**
-
-解析：它说明二者并非一对一关系，促使研究区分氧化来源、局部死亡和周边扩展。2005年的工作进一步展示ROS参与限制死亡范围的功能。
-
-## 原始论文与推荐阅读
-
-- Dubiella U et al. *Calcium-dependent protein kinase/NADPH oxidase activation circuit is required for rapid defense signal propagation.* PNAS, 2013;110:8744–8749. [DOI](https://doi.org/10.1073/pnas.1221294110)。
-- Kadota Y et al. *Direct regulation of the NADPH oxidase RBOHD by the PRR-associated kinase BIK1 during plant immunity.* Molecular Cell, 2014;54:43–55. [DOI](https://doi.org/10.1016/j.molcel.2014.02.021)。
-- Li L et al. *The FLS2-associated kinase BIK1 directly phosphorylates the NADPH oxidase RbohD to control plant immunity.* Cell Host & Microbe, 2014;15:329–338. [DOI](https://doi.org/10.1016/j.chom.2014.02.009)。
-- Torres MA, Dangl JL, Jones JDG. *Arabidopsis gp91phox homologues AtrbohD and AtrbohF are required for accumulation of reactive oxygen intermediates in the plant defense response.* PNAS, 2002;99:517–522. [DOI](https://doi.org/10.1073/pnas.012452499)。
-- Torres MA, Jones JDG, Dangl JL. *Pathogen-induced, NADPH oxidase-derived reactive oxygen intermediates suppress spread of cell death in Arabidopsis thaliana.* Nature Genetics, 2005;37:1130–1134. [DOI](https://doi.org/10.1038/ng1639)。
-
-- Ogasawara Y, Kaya H, Hiraoka G, et al. *Synergistic activation of the Arabidopsis NADPH oxidase AtrbohD by Ca2+ and phosphorylation.* Journal of Biological Chemistry, 2008;283:8885–8892. [DOI](https://doi.org/10.1074/jbc.M708106200)。
+1. Torres MA, Dangl JL, Jones JDG. *Arabidopsis gp91phox homologues AtrbohD and AtrbohF are required for accumulation of reactive oxygen intermediates in the plant defense response.* PNAS, 2002;99:517–522. [DOI](https://doi.org/10.1073/pnas.012452499)。
+2. Torres MA, Jones JDG, Dangl JL. *Pathogen-induced, NADPH oxidase-derived reactive oxygen intermediates suppress spread of cell death in Arabidopsis thaliana.* Nature Genetics, 2005;37:1130–1134. [DOI](https://doi.org/10.1038/ng1639)。
+3. Ogasawara Y, Kaya H, Hiraoka G, et al. *Synergistic activation of the Arabidopsis NADPH oxidase AtrbohD by Ca2+ and phosphorylation.* Journal of Biological Chemistry, 2008;283:8885–8892. [DOI](https://doi.org/10.1074/jbc.M708106200)。
+4. Dubiella U et al. *Calcium-dependent protein kinase/NADPH oxidase activation circuit is required for rapid defense signal propagation.* PNAS, 2013;110:8744–8749. [DOI](https://doi.org/10.1073/pnas.1221294110)。
+5. Kadota Y et al. *Direct regulation of the NADPH oxidase RBOHD by the PRR-associated kinase BIK1 during plant immunity.* Molecular Cell, 2014;54:43–55. [DOI](https://doi.org/10.1016/j.molcel.2014.02.021)。
+6. Li L et al. *The FLS2-associated kinase BIK1 directly phosphorylates the NADPH oxidase RbohD to control plant immunity.* Cell Host & Microbe, 2014;15:329–338. [DOI](https://doi.org/10.1016/j.chom.2014.02.009)。
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

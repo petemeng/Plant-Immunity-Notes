@@ -120,31 +120,27 @@ Li等（2023）把问题进一步推进到与宿主PP2A磷酸酶相关的复合�
 
 2006年的工作应同时归于Guttman等合作研究者；RNA阶段的重要作者包括Qiao、Hou、Zhai等及多个合作团队。2019年结构研究中的马金标（Jinbiao Ma）与马文勃是不同研究者，不能因姓氏与作者缩写相近而混淆。2023年工作还包括王艳丽、Menke等合作贡献。以首末作者或单个机构取代整条合作链，会损失这段研究史的重要内容。
 
-## 自测
+## 自测与复习
 
-**1. 为什么“发现宿主结合蛋白”还不等于解释了免疫机制？**
+??? question "1. 为什么“发现宿主结合蛋白”还不等于解释了免疫机制？"
+    **参考答案：**结合、宿主功能与防御后果是三个不同命题。只有把它们用相互支持的证据联系起来，才能判断互作是否解释了生理结果，并排除部分间接效应。
 
-解析：结合、宿主功能与防御后果是三个不同命题。只有把它们用相互支持的证据联系起来，才能判断互作是否解释了生理结果，并排除部分间接效应。
+??? question "2. 蛋白的分子模拟是否意味着它复制了宿主蛋白的序列？"
+    **参考答案：**不一定。模拟可以体现为结构、复合体组织或功能关系，即使序列不同也可能实现部分相似作用。结构相似和生理意义仍需分别检验。
 
-**2. 蛋白的分子模拟是否意味着它复制了宿主蛋白的序列？**
+??? question "3. 为什么PINP1涉及正常发育，会影响我们对其防御表型的解释？"
+    **参考答案：**共享基础功能的变化可能同时影响细胞状态、发育和防御。应将RNA加工证据与整株生理结果结合，区分直接机制和间接贡献，不能把所有变化都归为专门免疫通路。
 
-解析：不一定。模拟可以体现为结构、复合体组织或功能关系，即使序列不同也可能实现部分相似作用。结构相似和生理意义仍需分别检验。
+??? question "4. 磷酸化蛋白组发现大量变化，为什么还不能把每个变化蛋白都列为直接底物？"
+    **参考答案：**细胞信号具有级联与反馈，一项直接变化可以带来许多下游变化。直接底物关系还需要相应生化或其他机制证据；组学主要提供变化范围和候选联系，结构帮助解释其中被具体研究的复合体。
 
-**3. 为什么PINP1涉及正常发育，会影响我们对其防御表型的解释？**
-
-解析：共享基础功能的变化可能同时影响细胞状态、发育和防御。应将RNA加工证据与整株生理结果结合，区分直接机制和间接贡献，不能把所有变化都归为专门免疫通路。
-
-**4. 磷酸化蛋白组发现大量变化，为什么还不能把每个变化蛋白都列为直接底物？**
-
-解析：细胞信号具有级联与反馈，一项直接变化可以带来许多下游变化。直接底物关系还需要相应生化或其他机制证据；组学主要提供变化范围和候选联系，结构帮助解释其中被具体研究的复合体。
-
-## 原始文献
+## 参考文献
 
 1. Ma W, Dong FFT, Stavrinides J, Guttman DS. 2006. **Type III Effector Diversification via Both Pathoadaptation and Horizontal Transfer in Response to a Coevolutionary Arms Race.** *PLoS Genetics* 2:e209. [DOI](https://doi.org/10.1371/journal.pgen.0020209)。
 2. Qiao Y, Liu L, Xiong Q, et al. 2013. **Oomycete pathogens encode RNA silencing suppressors.** *Nature Genetics* 45:330–333. [DOI](https://doi.org/10.1038/ng.2525)。
 3. Qiao Y, Shi J, Zhai Y, Hou Y, Ma W. 2015. **Phytophthora effector targets a novel component of small RNA pathway in plants to promote infection.** *PNAS* 112:5850–5855. [DOI](https://doi.org/10.1073/pnas.1421475112)。
-4. Hou Y, Zhai Y, Feng L, et al. 2019. **A Phytophthora Effector Suppresses Trans-Kingdom RNAi to Promote Disease Susceptibility.** *Cell Host & Microbe* 25:153–165.e5. [DOI](https://doi.org/10.1016/j.chom.2018.11.007)。
-5. He J, Ye W, Choi DS, et al. 2019. **Structural analysis of Phytophthora suppressor of RNA silencing 2 (PSR2) reveals a conserved modular fold contributing to virulence.** *PNAS* 116:8054–8059. [DOI](https://doi.org/10.1073/pnas.1819481116)。
+4. He J, Ye W, Choi DS, et al. 2019. **Structural analysis of Phytophthora suppressor of RNA silencing 2 (PSR2) reveals a conserved modular fold contributing to virulence.** *PNAS* 116:8054–8059. [DOI](https://doi.org/10.1073/pnas.1819481116)。
+5. Hou Y, Zhai Y, Feng L, et al. 2019. **A Phytophthora Effector Suppresses Trans-Kingdom RNAi to Promote Disease Susceptibility.** *Cell Host & Microbe* 25:153–165.e5. [DOI](https://doi.org/10.1016/j.chom.2018.11.007)。
 6. Li H, Wang J, Kuan TA, et al. 2023. **Pathogen protein modularity enables elaborate mimicry of a host phosphatase.** *Cell* 186:3196–3207.e17. [DOI](https://doi.org/10.1016/j.cell.2023.05.049)。
 
 <!-- HISTORY READING LINKS -->

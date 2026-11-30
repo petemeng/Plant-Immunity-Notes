@@ -96,32 +96,28 @@ SID2与ICS1相联系后，分支酸经异分支酸进入防御相关水杨酸来
 
 研究史也应保留人才和合作的流动。Glazebrook、Katagiri、Wildermuth等参与的早期工作，是各自科研经历的一部分；他们后来独立团队的成果不能全部回填到Ausubel课题组。PAD4论文还涉及Parker等跨机构合作者，RPS2则存在同时期独立发现。这样的准确归属，比为一个团队列出尽可能长的成果清单更有解释力。
 
-## 自测
+## 自测与复习
 
-**1. 感染后camalexin升高，能否证明它是该抗性反应的必要原因？**
+??? question "1. 感染后camalexin升高，能否证明它是该抗性反应的必要原因？"
+    **参考答案：**不能。升高只是关联，需要结合相应遗传缺陷与具体抗性结果判断必要性。即使在一种情境中不必需，也不能推断在所有植物与互作中都没有作用。
 
-不能。升高只是关联，需要结合相应遗传缺陷与具体抗性结果判断必要性。即使在一种情境中不必需，也不能推断在所有植物与互作中都没有作用。
+??? question "2. PAD4名称含有“植保素缺陷”，为什么后来可以成为免疫信号研究的核心节点？"
+    **参考答案：**基因名称常记录发现表型，不限定全部功能。后续研究显示它影响更广的激素与防御调节，因此最初的代谢读数成为通向调控网络的入口。
 
-**2. PAD4名称含有“植保素缺陷”，为什么后来可以成为免疫信号研究的核心节点？**
+??? question "3. ICS1对水杨酸积累重要，为什么不等于它单独完成水杨酸的全部合成？"
+    **参考答案：**遗传必要性说明该步骤对相应来源重要，酶的具体反应则界定它直接完成哪一步。ICS1生成的异分支酸仍处在代谢链中，后续转化和区室衔接需要其他研究解释。
 
-基因名称常记录发现表型，不限定全部功能。后续研究显示它影响更广的激素与防御调节，因此最初的代谢读数成为通向调控网络的入口。
+??? question "4. 为什么本篇会引用没有Ausubel署名的1999年PAD3论文？"
+    **参考答案：**它为PAD4研究提供同一代谢表型背后不同原因的历史对照，帮助理解问题如何分叉。比较相关科学问题不等于把独立团队的成果归入Ausubel课题组，研究史必须同时保留思想联系和作者归属。
 
-**3. ICS1对水杨酸积累重要，为什么不等于它单独完成水杨酸的全部合成？**
+## 参考文献
 
-解析：遗传必要性说明该步骤对相应来源重要，酶的具体反应则界定它直接完成哪一步。ICS1生成的异分支酸仍处在代谢链中，后续转化和区室衔接需要其他研究解释。
-
-**4. 为什么本篇会引用没有Ausubel署名的1999年PAD3论文？**
-
-解析：它为PAD4研究提供同一代谢表型背后不同原因的历史对照，帮助理解问题如何分叉。比较相关科学问题不等于把独立团队的成果归入Ausubel课题组，研究史必须同时保留思想联系和作者归属。
-
-## 原始论文与身份来源
-
-1. Mindrinos M, Katagiri F, Yu GL, Ausubel FM. 1994. **The A. thaliana disease resistance gene RPS2 encodes a protein containing a nucleotide-binding site and leucine-rich repeats.** *Cell*. [DOI: 10.1016/0092-8674(94)90282-8](https://doi.org/10.1016/0092-8674(94)90282-8).
-2. Glazebrook J, Ausubel FM. 1994. **Isolation of phytoalexin-deficient mutants of Arabidopsis thaliana and characterization of their interactions with bacterial pathogens.** *PNAS*. [DOI: 10.1073/pnas.91.19.8955](https://doi.org/10.1073/pnas.91.19.8955).
-3. Jirage D, Tootle TL, Reuber TL, Frost LN, Feys BJ, Parker JE, Ausubel FM, Glazebrook J. 1999. **Arabidopsis thaliana PAD4 encodes a lipase-like gene that is important for salicylic acid signaling.** *PNAS*. [DOI: 10.1073/pnas.96.23.13583](https://doi.org/10.1073/pnas.96.23.13583).
-4. Wildermuth MC, Dewdney J, Wu G, Ausubel FM. 2001. **Isochorismate synthase is required to synthesize salicylic acid for plant defence.** *Nature*. [DOI: 10.1038/35107108](https://doi.org/10.1038/35107108)。该文另有[2002年更正记录](https://doi.org/10.1038/417571a)，精读时应一并查看。
-5. Glazebrook J, Zook M, Mert F, Kagan I, Rogers EE, Crute IR, Holub EB, Hammerschmidt R, Ausubel FM. 1997. **Phytoalexin-deficient mutants of Arabidopsis reveal that PAD4 encodes a regulatory factor and that four PAD genes contribute to downy mildew resistance.** *Genetics* 146:381–392. [DOI](https://doi.org/10.1093/genetics/146.1.381)。
-6. Zhou N, Tootle TL, Glazebrook J. 1999. **Arabidopsis PAD3, a gene required for camalexin biosynthesis, encodes a putative cytochrome P450 monooxygenase.** *The Plant Cell* 11:2419–2428. [DOI](https://doi.org/10.1105/tpc.11.12.2419)。这是用于历史比较的独立团队工作。
+1. Glazebrook J, Ausubel FM. 1994. **Isolation of phytoalexin-deficient mutants of Arabidopsis thaliana and characterization of their interactions with bacterial pathogens.** *PNAS*. [DOI: 10.1073/pnas.91.19.8955](https://doi.org/10.1073/pnas.91.19.8955).
+2. Mindrinos M, Katagiri F, Yu GL, Ausubel FM. 1994. **The A. thaliana disease resistance gene RPS2 encodes a protein containing a nucleotide-binding site and leucine-rich repeats.** *Cell*. [DOI: 10.1016/0092-8674(94)90282-8](https://doi.org/10.1016/0092-8674(94)90282-8).
+3. Glazebrook J, Zook M, Mert F, Kagan I, Rogers EE, Crute IR, Holub EB, Hammerschmidt R, Ausubel FM. 1997. **Phytoalexin-deficient mutants of Arabidopsis reveal that PAD4 encodes a regulatory factor and that four PAD genes contribute to downy mildew resistance.** *Genetics* 146:381–392. [DOI](https://doi.org/10.1093/genetics/146.1.381)。
+4. Jirage D, Tootle TL, Reuber TL, Frost LN, Feys BJ, Parker JE, Ausubel FM, Glazebrook J. 1999. **Arabidopsis thaliana PAD4 encodes a lipase-like gene that is important for salicylic acid signaling.** *PNAS*. [DOI: 10.1073/pnas.96.23.13583](https://doi.org/10.1073/pnas.96.23.13583).
+5. Zhou N, Tootle TL, Glazebrook J. 1999. **Arabidopsis PAD3, a gene required for camalexin biosynthesis, encodes a putative cytochrome P450 monooxygenase.** *The Plant Cell* 11:2419–2428. [DOI](https://doi.org/10.1105/tpc.11.12.2419)。这是用于历史比较的独立团队工作。
+6. Wildermuth MC, Dewdney J, Wu G, Ausubel FM. 2001. **Isochorismate synthase is required to synthesize salicylic acid for plant defence.** *Nature*. [DOI: 10.1038/35107108](https://doi.org/10.1038/35107108)。该文另有[2002年更正记录](https://doi.org/10.1038/417571a)，精读时应一并查看。
 
 官方身份与研究领域：[Massachusetts General Hospital, Department of Molecular Biology](https://molbio.mgh.harvard.edu/faculty/16)。
 

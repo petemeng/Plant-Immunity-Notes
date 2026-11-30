@@ -1,116 +1,12 @@
-Paper figure sources
+Paper figure sources (CC BY / CC BY 4.0 only — 60 verified original figures)
 
-This directory contains unmodified paper figures used in the book. Files are
-included only where the article page lists a reuse license that permits local
-redistribution. Unless a later license check says otherwise, do not crop,
-recolor, annotate, or otherwise adapt these images.
+This directory contains unmodified published paper figures redistributed under
+Creative Commons Attribution (CC BY / CC BY 4.0) licenses. Machine-verified
+SHA-256 checksums, DOIs, license evidence URLs, and chapter assignments are
+stored in:
+  - chapters-sources.json   (44 CC BY 4.0 pioneer & frontier figures in main chapters)
+  - framework-sources.json  (2 CC BY 4.0 figures in Ch07 & Ch12)
+  - methods-sources.json    (14 CC BY / CC BY 4.0 figures in Ch21–Ch23)
 
-Creative Commons Attribution 4.0 International (CC BY 4.0)
-https://creativecommons.org/licenses/by/4.0/
-
-File: natbiotech-2025-engineered-prr-fig1.png
-Source: Fig. 1
-Article: Yang Y, Steidele CE, Huang X, et al. Engineered pattern recognition
-receptors enhance broad-spectrum plant resistance. Nature Biotechnology, 2025.
-DOI: 10.1038/s41587-025-02858-8
-
-File: natbiotech-2025-engineered-prr-fig5.png
-Source: Fig. 5
-Article: Yang Y, Steidele CE, Huang X, et al. Engineered pattern recognition
-receptors enhance broad-spectrum plant resistance. Nature Biotechnology, 2025.
-DOI: 10.1038/s41587-025-02858-8
-
-File: natplants-2026-ja-systemic-fig6.png
-Source: Fig. 6
-Article: Gaikwad T, Breen S, Breeze E, et al. Rapid local and systemic
-jasmonate signalling drives the initiation and establishment of plant systemic
-immunity. Nature Plants, 2026.
-DOI: 10.1038/s41477-025-02178-4
-
-File: plos-2025-defense-budget-fig1.png
-Source: Fig. 1
-Article: Bass E. Cutting the defense budget: How allocation costs shape
-induced resistance in plants. PLOS Biology, 2025.
-DOI: 10.1371/journal.pbio.3003317
-
-File: commbio-2025-abiotic-stress-integration-fig1.png
-Source: Fig. 1
-Article: Jiang Z, van Zanten M, Sasidharan R. Mechanisms of plant acclimation
-to multiple abiotic stresses. Communications Biology, 2025.
-DOI: 10.1038/s42003-025-08077-w
-
-File: natplants-2026-ja-systemic-fig1.png
-Source: Fig. 1
-Article: Rapid local and systemic jasmonate signalling drives the initiation
-and establishment of plant systemic immunity. Nature Plants, 2026.
-DOI: 10.1038/s41477-025-02178-4
-
-File: natplants-2026-bik1-substrate-map-fig1.png
-Source: Fig. 1
-Article: Motif-based substrate mapping of the receptor-like cytoplasmic kinase
-BIK1 reveals novel components and regulatory nodes of plant immunity. Nature
-Plants, 2026.
-DOI: 10.1038/s41477-025-02218-z
-
-File: phytopathres-2025-nlr-deployment-fig1.png
-Source: Fig. 1
-Article: Peng YL. Engineering plant immunity: from nucleotide-binding
-leucine-rich repeat receptor functional mechanisms to practical applications.
-Phytopathology Research, 2025.
-DOI: 10.1186/s42483-025-00387-5
-
-Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International
-(CC BY-NC-ND 4.0)
-https://creativecommons.org/licenses/by-nc-nd/4.0/
-
-File: nature-2026-helper-nlr-clusters-fig1.png
-Source: Fig. 1
-Article: Ge D, Ortiz-Morea FA, Xie Y, et al. Assembly of helper NLR
-resistosome clusters upon activation of a coiled-coil NLR. Nature, 2026.
-DOI: 10.1038/s41586-026-10215-1
-
-File: nature-2026-helper-nlr-clusters-fig4.png
-Source: Fig. 4
-Article: Ge D, Ortiz-Morea FA, Xie Y, et al. Assembly of helper NLR
-resistosome clusters upon activation of a coiled-coil NLR. Nature, 2026.
-DOI: 10.1038/s41586-026-10215-1
-
-File: wu-2025-microbiome-fig7.png
-Source: Fig. 7
-Article: Wu J, Hu S, Chen J, et al. Soil microbial legacy mediated by buckwheat
-flavonoids enhances cabbage resistance to clubroot disease. Microbiome, 2025,
-13: 176.
-DOI: 10.1186/s40168-025-02166-y
-
-File: liu-2025-microbiome-fig7.png
-Source: Fig. 7
-Article: Liu S, Li HY, Zhang T, et al. Organic fertilizer enhances the secretion
-of microRNAs from tomato roots to facilitate beneficial rhizosphere microorganism
-expansion and suppress Ralstonia solanacearum proliferation. Microbiome, 2025,
-13: 159.
-DOI: 10.1186/s40168-025-02137-3
-
-File: ni-2026-natcomm-fig1.png
-Source: Fig. 1
-Article: Ni J, Mao W, Shi T, et al. A rice ceRNA module suppresses Rhizoctonia
-solani-induced cross-kingdom RNAi to reduce fungal pathogenicity. Nature
-Communications, 2026.
-DOI: 10.1038/s41467-026-72158-5
-
-Creative Commons Attribution-NonCommercial-NoDerivatives 3.0 Unported
-(CC BY-NC-ND 3.0)
-https://creativecommons.org/licenses/by-nc-nd/3.0/
-
-File: natcomm-2013-rice-blast-secretion-fig1.jpg
-Source: Fig. 1
-Article: Giraldo MC, Dagdas YF, Gupta YK, et al. Two distinct secretion
-systems facilitate tissue invasion by the rice blast fungus Magnaporthe
-oryzae. Nature Communications, 2013.
-DOI: 10.1038/ncomms2996
-
-File: natcomm-2013-rice-blast-secretion-fig8.jpg
-Source: Fig. 8
-Article: Giraldo MC, Dagdas YF, Gupta YK, et al. Two distinct secretion
-systems facilitate tissue invasion by the rice blast fungus Magnaporthe
-oryzae. Nature Communications, 2013.
-DOI: 10.1038/ncomms2996
+Do not crop, recolor, annotate, or otherwise modify original image bytes; run
+`python -X utf8 scripts/check_paper_figures.py` to verify integrity.

@@ -6,6 +6,13 @@ RLP23是拟南芥的富亮氨酸重复受体样蛋白，属于LRR-RLP。它读�
 
 这段历史有两个教学重点：微生物蛋白的毒性与免疫原性怎样被区分，以及表面受体信号为什么会与过去常被归入胞内免疫的EDS1-PAD4-ADR1节点汇合。阅读路线是先认识模式，再认识受体，最后看共享信号网络。
 
+!!! info "阅读前先分清：概念与证据坐标"
+    **毒性、免疫原性和模式保守性分别是什么意思。** 毒性指分子能否直接损害细胞，免疫原性指它能否引发受体相关防御响应，保守性则指不同生物中的相关分子保留相似特征。这三个维度可以相关，却不是同一个概念。一个NLP家族成员没有强烈坏死作用，并不排除植物读取其中的模式；一个完整蛋白造成损伤，也不自动证明损伤来自RLP23。
+
+    nlp20是本研究线中对保守识别片段的命名。它帮助将外来分子的识别信息同整个蛋白的其他生物活动分开。这里的教学重点是“可分离的信息单元”，不是将肽片段视为完整病程的缩影。受体对一个片段有反应，首先回答感知能力；该能力在自然相互作用中的贡献，需要另行回到植物功能研究。
+
+    RLP、RLK与RLCK也应区分：RLP23是没有典型胞内激酶的受体样蛋白；SOBIR1和BAK1是具有跨膜及胞内激酶部分的受体样激酶；胞质激酶则不等于表面识别器。几个蛋白共同组成系统，不代表它们的结构类别或任务相同。
+
 ## 关键年表
 
 | 年份 | 当时的问题 | 原始研究 |
@@ -48,14 +55,6 @@ Pruitt等2021年发现RLP23相关模式免疫需要有功能的EDS1-PAD4模块�
 这段历史也反映研究问题的扩展。2015年重点是细胞膜上的受体复合体，2021年进一步问复合体怎样接入胞内网络。前一项工作没有因后一项出现而过时，而是成为追踪信号出口的基础。
 
 ## 两组论文怎样连起来读
-
-### 先修：毒性、免疫原性和模式保守性分别是什么意思
-
-毒性指分子能否直接损害细胞，免疫原性指它能否引发受体相关防御响应，保守性则指不同生物中的相关分子保留相似特征。这三个维度可以相关，却不是同一个概念。一个NLP家族成员没有强烈坏死作用，并不排除植物读取其中的模式；一个完整蛋白造成损伤，也不自动证明损伤来自RLP23。
-
-nlp20是本研究线中对保守识别片段的命名。它帮助将外来分子的识别信息同整个蛋白的其他生物活动分开。这里的教学重点是“可分离的信息单元”，不是将肽片段视为完整病程的缩影。受体对一个片段有反应，首先回答感知能力；该能力在自然相互作用中的贡献，需要另行回到植物功能研究。
-
-RLP、RLK与RLCK也应区分：RLP23是没有典型胞内激酶的受体样蛋白；SOBIR1和BAK1是具有跨膜及胞内激酶部分的受体样激酶；胞质激酶则不等于表面识别器。几个蛋白共同组成系统，不代表它们的结构类别或任务相同。
 
 ### 深读一：2014年两条模式研究如何排除“全是损伤后果”
 
@@ -124,32 +123,28 @@ Pruitt等发现，RLP23相关模式响应与EDS1—PAD4及ADR1家族功能联系
 
 复习时可把模式鉴定、受体身份和共享信号分别列成三个问题，并写下每一阶段仍然缺少的证据。这样能理解一条看似简单的受体箭头，实际上由多组研究逐步连接而成，也能在阅读新受体论文时避免重复同样的推理跳跃。
 
-## 自测
+## 自测与复习
 
-**1. 一个NLP引起坏死，是否足以证明植物特异识别它？**
+??? question "1. 一个NLP引起坏死，是否足以证明植物特异识别它？"
+    **参考答案：**不是。坏死可能来自直接损伤；特异识别需要模式、受体依赖及其他免疫证据来区分。
 
-不是。坏死可能来自直接损伤；特异识别需要模式、受体依赖及其他免疫证据来区分。
+??? question "2. RLP23使用EDS1-PAD4-ADR1，是否证明所有PTI都如此？"
+    **参考答案：**不能。它支持该系统及所检验条件中的汇合关系，其他受体、物种和输出需要独立证据。
 
-**2. RLP23使用EDS1-PAD4-ADR1，是否证明所有PTI都如此？**
+??? question "3. 2019年论文标题有“结构—功能”，能否据此称它解析了整个复合体原子结构？"
+    **参考答案：**不能。区域功能分析与高分辨率结构解析是不同证据。前者说明某些区域对功能重要，不直接提供全部分子接触的原子坐标。
 
-不能。它支持该系统及所检验条件中的汇合关系，其他受体、物种和输出需要独立证据。
+??? question "4. RLP23需要SOBIR1，而蛋白数量没有下降，说明什么？"
+    **参考答案：**它使“响应缺陷只是因为受体不稳定”这一解释不够充分，更支持独立的信号协作作用。但仍需在具体物种和材料范围内表述，不能概括所有RLP。
 
-**3. 2019年论文标题有“结构—功能”，能否据此称它解析了整个复合体原子结构？**
-
-不能。区域功能分析与高分辨率结构解析是不同证据。前者说明某些区域对功能重要，不直接提供全部分子接触的原子坐标。
-
-**4. RLP23需要SOBIR1，而蛋白数量没有下降，说明什么？**
-
-它使“响应缺陷只是因为受体不稳定”这一解释不够充分，更支持独立的信号协作作用。但仍需在具体物种和材料范围内表述，不能概括所有RLP。
-
-## 原始论文
+## 参考文献
 
 1. Böhm H, Albert I, Oome S, Raaymakers TM, Van den Ackerveken G, Nürnberger T. *A Conserved Peptide Pattern from a Widespread Microbial Virulence Factor Triggers Pattern-Induced Immunity in Arabidopsis.* PLoS Pathogens, 2014. [DOI](https://doi.org/10.1371/journal.ppat.1004491)。
 2. Oome S, Raaymakers TM, Cabral A, et al. *Nep1-like proteins from three kingdoms of life act as a microbe-associated molecular pattern in Arabidopsis.* PNAS, 2014. [DOI](https://doi.org/10.1073/pnas.1410031111)。
 3. Albert I, Böhm H, Albert M, et al. *An RLP23–SOBIR1–BAK1 complex mediates NLP-triggered immunity.* Nature Plants, 2015. [DOI](https://doi.org/10.1038/nplants.2015.140)。
-4. Pruitt RN, Locci F, Wanke F, et al. *The EDS1–PAD4–ADR1 node mediates Arabidopsis pattern-triggered immunity.* Nature, 2021. [DOI](https://doi.org/10.1038/s41586-021-03829-0)。
-5. Albert I, Zhang L, Bemm H, Nürnberger T. *Structure-Function Analysis of Immune Receptor AtRLP23 with Its Ligand nlp20 and Coreceptors AtSOBIR1 and AtBAK1.* Molecular Plant-Microbe Interactions, 2019. [DOI](https://doi.org/10.1094/MPMI-09-18-0263-R)。
-6. Ono E, Mise K, Takano Y. *RLP23 is required for Arabidopsis immunity against the grey mould pathogen Botrytis cinerea.* Scientific Reports, 2020. [DOI](https://doi.org/10.1038/s41598-020-70485-1)。
+4. Albert I, Zhang L, Bemm H, Nürnberger T. *Structure-Function Analysis of Immune Receptor AtRLP23 with Its Ligand nlp20 and Coreceptors AtSOBIR1 and AtBAK1.* Molecular Plant-Microbe Interactions, 2019. [DOI](https://doi.org/10.1094/MPMI-09-18-0263-R)。
+5. Ono E, Mise K, Takano Y. *RLP23 is required for Arabidopsis immunity against the grey mould pathogen Botrytis cinerea.* Scientific Reports, 2020. [DOI](https://doi.org/10.1038/s41598-020-70485-1)。
+6. Pruitt RN, Locci F, Wanke F, et al. *The EDS1–PAD4–ADR1 node mediates Arabidopsis pattern-triggered immunity.* Nature, 2021. [DOI](https://doi.org/10.1038/s41586-021-03829-0)。
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

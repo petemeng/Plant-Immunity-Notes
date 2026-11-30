@@ -106,34 +106,29 @@ BAK1的经典贡献是帮助建立了共同受体思想：主要配体结合受�
 
 2002年发现应同时保留Nam与Jianming Li路线，以及Jia Li、Walker、Tax等合作路线；Jianming Li与Jia Li是不同研究者。2007年免疫研究包含Chinchilla、Boller、Felix等与Heese、Rathjen等合作成果；2013年结构工作又连接柴继杰、周俭民、Zipfel等团队。对共同受体的认识来自多个领域汇合，而非一个实验室一次性完成。
 
-## 自测
+## 自测与复习
 
-**1. BAK1和SERK3可以在拟南芥文献中互换，是否意味着BAK1与BKK1也可以互换？**
+??? question "1. BAK1和SERK3可以在拟南芥文献中互换，是否意味着BAK1与BKK1也可以互换？"
+    **参考答案：**不能。前一对是同一基因的别名，BKK1/SERK4则是另一个家族成员。名称混用会把冗余关系误写成同一蛋白的不同实验。
 
-解析：不能。前一对是同一基因的别名，BKK1/SERK4则是另一个家族成员。名称混用会把冗余关系误写成同一蛋白的不同实验。
+??? question "2. BAK1既参与生长又参与免疫，是否足以证明生长促进会通过“抢走BAK1”抑制所有免疫？"
+    **参考答案：**不足。共享组分只提出可能的联系，特定竞争机制需要独立证据，且不能外推到所有受体、组织和环境。
 
-**2. BAK1既参与生长又参与免疫，是否足以证明生长促进会通过“抢走BAK1”抑制所有免疫？**
+??? question "3. 为什么BAK1的某个等位基因可以帮助区分生长与免疫功能，而完全缺失未必做到？"
+    **参考答案：**完全缺失可能同时破坏多个过程，导致混合表型。保留部分功能的等位基因有时能够显示不同通路对同一蛋白的要求并不相同；2011年的研究以此检验了“统一总开关”的解释。
 
-解析：不足。共享组分只提出可能的联系，特定竞争机制需要独立证据，且不能外推到所有受体、组织和环境。
+??? question "4. BAK1缺失背景中细胞死亡增加，能否据此说它在所有免疫过程中都是抑制因子？"
+    **参考答案：**不能。限制过度细胞死亡与促进早期受体信号是不同功能，能够并存。必须说明观察的是哪个过程、什么伙伴背景及哪类生物学结果。
 
-**3. 为什么BAK1的某个等位基因可以帮助区分生长与免疫功能，而完全缺失未必做到？**
+## 参考文献
 
-解析：完全缺失可能同时破坏多个过程，导致混合表型。保留部分功能的等位基因有时能够显示不同通路对同一蛋白的要求并不相同；2011年的研究以此检验了“统一总开关”的解释。
-
-**4. BAK1缺失背景中细胞死亡增加，能否据此说它在所有免疫过程中都是抑制因子？**
-
-解析：不能。限制过度细胞死亡与促进早期受体信号是不同功能，能够并存。必须说明观察的是哪个过程、什么伙伴背景及哪类生物学结果。
-
-## 原始论文与推荐阅读
-
-- Chinchilla D et al. *A flagellin-induced complex of the receptor FLS2 and BAK1 initiates plant defence.* Nature, 2007;448:497–500. [DOI](https://doi.org/10.1038/nature05999)。
-- Heese A et al. *The receptor-like kinase SERK3/BAK1 is a central regulator of innate immunity in plants.* PNAS, 2007;104:12217–12222. [DOI](https://doi.org/10.1073/pnas.0705306104)。
-- Li J et al. *BAK1, an Arabidopsis LRR receptor-like protein kinase, interacts with BRI1 and modulates brassinosteroid signaling.* Cell, 2002;110:213–222. [DOI](https://doi.org/10.1016/S0092-8674(02)00812-7)。
-- Nam KH, Li J. *BRI1/BAK1, a receptor kinase pair mediating brassinosteroid signaling.* Cell, 2002;110:203–212. [DOI](https://doi.org/10.1016/S0092-8674(02)00814-0)。
-- Sun Y et al. *Structural basis for flg22-induced activation of the Arabidopsis FLS2–BAK1 immune complex.* Science, 2013;342:624–628. [DOI](https://doi.org/10.1126/science.1243825)。
-
-- Kemmerling B, Schwedt A, Rodriguez P, et al. *The BRI1-associated kinase 1, BAK1, has a brassinolide-independent role in plant cell-death control.* Current Biology, 2007;17:1116–1122. [DOI](https://doi.org/10.1016/j.cub.2007.05.046)。
-- Schwessinger B, Roux M, Kadota Y, et al. *Phosphorylation-dependent differential regulation of plant growth, cell death, and innate immunity by the regulatory receptor-like kinase BAK1.* PLoS Genetics, 2011;7:e1002046. [DOI](https://doi.org/10.1371/journal.pgen.1002046)。
+1. Li J et al. *BAK1, an Arabidopsis LRR receptor-like protein kinase, interacts with BRI1 and modulates brassinosteroid signaling.* Cell, 2002;110:213–222. [DOI](https://doi.org/10.1016/S0092-8674(02)00812-7)。
+2. Nam KH, Li J. *BRI1/BAK1, a receptor kinase pair mediating brassinosteroid signaling.* Cell, 2002;110:203–212. [DOI](https://doi.org/10.1016/S0092-8674(02)00814-0)。
+3. Chinchilla D et al. *A flagellin-induced complex of the receptor FLS2 and BAK1 initiates plant defence.* Nature, 2007;448:497–500. [DOI](https://doi.org/10.1038/nature05999)。
+4. Heese A et al. *The receptor-like kinase SERK3/BAK1 is a central regulator of innate immunity in plants.* PNAS, 2007;104:12217–12222. [DOI](https://doi.org/10.1073/pnas.0705306104)。
+5. Kemmerling B, Schwedt A, Rodriguez P, et al. *The BRI1-associated kinase 1, BAK1, has a brassinolide-independent role in plant cell-death control.* Current Biology, 2007;17:1116–1122. [DOI](https://doi.org/10.1016/j.cub.2007.05.046)。
+6. Schwessinger B, Roux M, Kadota Y, et al. *Phosphorylation-dependent differential regulation of plant growth, cell death, and innate immunity by the regulatory receptor-like kinase BAK1.* PLoS Genetics, 2011;7:e1002046. [DOI](https://doi.org/10.1371/journal.pgen.1002046)。
+7. Sun Y et al. *Structural basis for flg22-induced activation of the Arabidopsis FLS2–BAK1 immune complex.* Science, 2013;342:624–628. [DOI](https://doi.org/10.1126/science.1243825)。
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

@@ -70,13 +70,13 @@ Lacombe等发现EFR能够在所测试的其他植物背景中带来EF-Tu响应�
 
 BAK1的发现改变了“一个配体对应一个孤立受体”的图景。FLS2负责重要的识别特征，BAK1参与有效复合体；不同受体可以共享协同组分，同时保留不同输入。可是，仅在膜上看见复合体还没有解释为什么细胞随后产生ROS。受体组织与执行蛋白之间，仍缺少可明确描述的联系。
 
-Kadota等2014年的合作研究将RBOHD与FLS2、EFR相关复合体及胞质激酶BIK1联系起来，支持BIK1对RBOHD的直接磷酸化[6]。由此形成更具体的分工图：受体及共受体组织输入，受体附近的激酶改变执行蛋白状态，RBOHD参与产生氧化输出。ROS不再只是受体激活后一个没有机制的读数。
+Kadota等2014年的合作研究将RBOHD与FLS2、EFR相关复合体及胞质激酶BIK1联系起来，支持BIK1对RBOHD的直接磷酸化[5]。由此形成更具体的分工图：受体及共受体组织输入，受体附近的激酶改变执行蛋白状态，RBOHD参与产生氧化输出。ROS不再只是受体激活后一个没有机制的读数。
 
 这项工作还区分BIK1与钙依赖蛋白激酶对RBOHD的调控，说明同一执行蛋白可以汇合不同输入。某一磷酸化过程不依赖钙，并不表示整个ROS反应与钙无关；它意味着调控并非只有一条单向链。与周俭民团队同年平行工作对读，更能看出不同证据怎样共同建立这条直接联系。
 
 ## 第三项证据深读：FER–RALF模型实际长什么样？
 
-理解2017年的工作，可以先画出两个层次。第一层是免疫受体与BAK1形成有效组合，FER在所研究情境中有助于这种组织；第二层是植物自身的RALF肽信号，经FER相关过程改变这层组织。因此，FER既处于支持受体装配的位置，又处于内源信号的调节之下，不能只用一个固定正号或负号概括[5]。
+理解2017年的工作，可以先画出两个层次。第一层是免疫受体与BAK1形成有效组合，FER在所研究情境中有助于这种组织；第二层是植物自身的RALF肽信号，经FER相关过程改变这层组织。因此，FER既处于支持受体装配的位置，又处于内源信号的调节之下，不能只用一个固定正号或负号概括[6]。
 
 Stegmann等还将内源RALF前体的加工与免疫调节联系起来。由此，“植物自身状态”不再只是抽象背景：内源肽的形成与感知，可以具体地影响外来模式信号如何被处理。细胞表面因此不是只摆放许多互不联系的传感器，而是同时接收微生物信息和内源调控信息的组织层。
 
@@ -106,25 +106,21 @@ Stegmann等还将内源RALF前体的加工与免疫调节联系起来。由此�
 
 下一层问题包括：受体在膜上的分布怎样影响阈值，不同内源肽如何使植物权衡发育与防御，以及不同植物类群的共同信号元件究竟保守到什么程度。初学者可把每篇论文的主要读数按“结合—复合体—信号—抗性”重新分类，观察研究尺度怎样扩展。
 
-## 自测与解释
+## 自测与复习
 
-**1. 两种受体都需要BAK1，是否意味着二者没有功能差异？**
+??? question "1. 两种受体都需要BAK1，是否意味着二者没有功能差异？"
+    **参考答案：**不意味着。它们可以使用共同协同组分，同时保持配体、表达部位、激活阈值和其他连接的差异。
 
-不意味着。它们可以使用共同协同组分，同时保持配体、表达部位、激活阈值和其他连接的差异。
+??? question "2. 跨物种受体产生更强的早期信号，是否足以宣称获得稳定抗病作物？"
+    **参考答案：**不够。还需要植物防御效果、环境适用性、生长代价和稳定性等层面的独立证据。
 
-**2. 跨物种受体产生更强的早期信号，是否足以宣称获得稳定抗病作物？**
+??? question "3. 为什么FER既可帮助免疫受体组装，又可参与RALF相关抑制，而不必自相矛盾？"
+    **参考答案：**因为支架相关功能处于配体与背景调节之下。“该蛋白帮助有效装配”和“某种信号通过它改变装配”描述不同状态，不能脱离条件将FER固定为永远正调控或负调控。
 
-不够。还需要植物防御效果、环境适用性、生长代价和稳定性等层面的独立证据。
+??? question "4. BIK1直接磷酸化RBOHD，是否表示ROS不再需要考虑钙调控？"
+    **参考答案：**不是。一个执行蛋白可以整合不同调节输入。局部磷酸化的钙依赖性与整个氧化输出的钙相关性是不同命题；必须按具体反应层级理解。
 
-**3. 为什么FER既可帮助免疫受体组装，又可参与RALF相关抑制，而不必自相矛盾？**
-
-因为支架相关功能处于配体与背景调节之下。“该蛋白帮助有效装配”和“某种信号通过它改变装配”描述不同状态，不能脱离条件将FER固定为永远正调控或负调控。
-
-**4. BIK1直接磷酸化RBOHD，是否表示ROS不再需要考虑钙调控？**
-
-不是。一个执行蛋白可以整合不同调节输入。局部磷酸化的钙依赖性与整个氧化输出的钙相关性是不同命题；必须按具体反应层级理解。
-
-## 核验与原始阅读
+## 参考文献
 
 按2026年9月核验，精选2004—2017年经典问题节点；近期研究方向以官网为入口，未逐项宣称已实现其研究目标。
 
@@ -132,8 +128,8 @@ Stegmann等还将内源RALF前体的加工与免疫调节联系起来。由此�
 2. Zipfel C et al. *Perception of the bacterial PAMP EF-Tu by the receptor EFR restricts Agrobacterium-mediated transformation.* Cell, 2006. [DOI](https://doi.org/10.1016/j.cell.2006.03.037)
 3. Chinchilla D et al. *A flagellin-induced complex of the receptor FLS2 and BAK1 initiates plant defence.* Nature, 2007. [DOI](https://doi.org/10.1038/nature05999)
 4. Lacombe S et al. *Interfamily transfer of a plant pattern-recognition receptor confers broad-spectrum bacterial resistance.* Nature Biotechnology, 2010. [DOI](https://doi.org/10.1038/nbt.1613)
-5. Stegmann M et al. *The receptor kinase FER is a RALF-regulated scaffold controlling plant immune signaling.* Science, 2017. [论文记录](https://pubmed.ncbi.nlm.nih.gov/28104890/)
-6. Kadota Y et al. *Direct regulation of the NADPH oxidase RBOHD by the PRR-associated kinase BIK1 during plant immunity.* Molecular Cell, 2014. [DOI](https://doi.org/10.1016/j.molcel.2014.02.021)。包含Zipfel、Shirasu、Jones等团队合作，与周俭民团队同期研究并行推进。
+5. Kadota Y et al. *Direct regulation of the NADPH oxidase RBOHD by the PRR-associated kinase BIK1 during plant immunity.* Molecular Cell, 2014. [DOI](https://doi.org/10.1016/j.molcel.2014.02.021)。包含Zipfel、Shirasu、Jones等团队合作，与周俭民团队同期研究并行推进。
+6. Stegmann M et al. *The receptor kinase FER is a RALF-regulated scaffold controlling plant immune signaling.* Science, 2017. [论文记录](https://pubmed.ncbi.nlm.nih.gov/28104890/)
 
 [返回课题组研究脉络总览](index.md)
 

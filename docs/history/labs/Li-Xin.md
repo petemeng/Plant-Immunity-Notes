@@ -6,6 +6,11 @@
 
 这里需要区分个人研究经历与独立课题组历史。2001年的snc1论文源自与董欣年团队的早期合作，不能把它倒写成后来UBC独立团队单独完成的成果。此后的研究也长期包含张跃林等合作者；共同署名不意味着这些团队可以合并为同一个实验室。
 
+!!! info "阅读前先分清：概念与证据坐标"
+    **为什么一个“总在防御”的突变体能暴露很多不同层次。** SNC1是一个TIR型NLR，snc1则通常指相关持续活化材料。前者是蛋白与基因身份，后者包括特定等位状态及其表型。受体变得容易启动、受体数量过多、RNA加工改变，以及防御激素反馈增强，都可能产生持续防御；看起来相似的矮小植株并不保证具有相同机制。
+
+    抑制子研究利用这种可见异常提出问题：第二个遗传变化为什么使异常减弱？一种答案是切断真正的信号环节，另一种是降低受体产生或稳定，还有一种只是改善生长而未真正关闭防御。因此，该路线的力量不在于把所有抑制子按顺序排成一条通路，而在于将表型拆开，再分别寻找RNA、蛋白和细胞层面的原因。
+
 ## 关键年表
 
 | 年份 | 问题如何推进 | 原始论文 |
@@ -44,12 +49,6 @@
 把四个阶段连起来，能看见研究问题的连续性：最初追踪异常防御，继而确定受体身份，再研究细胞组织条件，最后深入受体数量管理。后来的蛋白质稳态研究并没有替换早期遗传学，而是解释早期遗传表型为什么会出现。
 
 ## 关键论文精读：从受体失控到库存与转录管理
-
-### 先修：为什么一个“总在防御”的突变体能暴露很多不同层次
-
-SNC1是一个TIR型NLR，snc1则通常指相关持续活化材料。前者是蛋白与基因身份，后者包括特定等位状态及其表型。受体变得容易启动、受体数量过多、RNA加工改变，以及防御激素反馈增强，都可能产生持续防御；看起来相似的矮小植株并不保证具有相同机制。
-
-抑制子研究利用这种可见异常提出问题：第二个遗传变化为什么使异常减弱？一种答案是切断真正的信号环节，另一种是降低受体产生或稳定，还有一种只是改善生长而未真正关闭防御。因此，该路线的力量不在于把所有抑制子按顺序排成一条通路，而在于将表型拆开，再分别寻找RNA、蛋白和细胞层面的原因。
 
 ### 深读一：2001—2003年，NPR1非依赖到底否定了什么
 
@@ -110,32 +109,28 @@ Wu、Tong、Tian等的2020年研究围绕SNIPER1和SNIPER2两种E3连接酶，�
 
 贡献归属应保留第一作者和合作网络：早期Li、Clarke及董欣年团队，SNC1和MOS研究中的Zhang与Goritschnig，后来的Wu、Tong、Tian等，都参与了问题推进。以PI姓名组织阅读路线很方便，但实际知识增长由具体研究人员、合作团队和连续证据共同完成。
 
-## 自测
+## 自测与复习
 
-**1. 一个突变能够抑制snc1矮小表型，是否证明相应蛋白直接结合SNC1？**
+??? question "1. 一个突变能够抑制snc1矮小表型，是否证明相应蛋白直接结合SNC1？"
+    **参考答案：**不能。遗传抑制说明功能关系，可能涉及受体丰度、定位、信号输出或一般生长条件。直接结合还需要另一类分子证据，且结合本身也不等于解释全部表型。
 
-不能。遗传抑制说明功能关系，可能涉及受体丰度、定位、信号输出或一般生长条件。直接结合还需要另一类分子证据，且结合本身也不等于解释全部表型。
+??? question "2. 为什么研究免疫受体的降解不是研究激活机制的附属工作？"
+    **参考答案：**因为受体数量会影响系统的基础状态、响应阈值和自身免疫风险。植物既要保存感知能力，也要管理受体库存；这两方面共同决定防御能否有效而适度地发生。
 
-**2. 为什么研究免疫受体的降解不是研究激活机制的附属工作？**
+??? question "3. MOS3与MOS4名称相近，能否将二者画成一条顺序通路？"
+    **参考答案：**不能。名称来自同一遗传研究框架，MOS3关联核孔，MOS4关联核内复合体。共同抑制表型并不自动提供分子上的前后顺序。
 
-因为受体数量会影响系统的基础状态、响应阈值和自身免疫风险。植物既要保存感知能力，也要管理受体库存；这两方面共同决定防御能否有效而适度地发生。
+??? question "4. 为什么2026年合作论文不能在李昕条目中写成其团队独立发现？"
+    **参考答案：**原文列Peng与Tian为共同第一作者、张跃林为通讯作者，李昕为合作作者。课题组索引可以包含共同研究，但必须保留具体角色与同期独立贡献。
 
-**3. MOS3与MOS4名称相近，能否将二者画成一条顺序通路？**
-
-不能。名称来自同一遗传研究框架，MOS3关联核孔，MOS4关联核内复合体。共同抑制表型并不自动提供分子上的前后顺序。
-
-**4. 为什么2026年合作论文不能在李昕条目中写成其团队独立发现？**
-
-原文列Peng与Tian为共同第一作者、张跃林为通讯作者，李昕为合作作者。课题组索引可以包含共同研究，但必须保留具体角色与同期独立贡献。
-
-## 原始论文与身份来源
+## 参考文献
 
 1. Li X, Clarke JD, Zhang Y, Dong X. 2001. **Activation of an EDS1-Mediated R-Gene Pathway in the snc1 Mutant Leads to Constitutive, NPR1-Independent Pathogen Resistance.** *Molecular Plant-Microbe Interactions*. [DOI: 10.1094/MPMI.2001.14.10.1131](https://doi.org/10.1094/MPMI.2001.14.10.1131).
 2. Zhang Y, Goritschnig S, Dong X, Li X. 2003. **A Gain-of-Function Mutation in a Plant Disease Resistance Gene Leads to Constitutive Activation of Downstream Signal Transduction Pathways in suppressor of npr1-1, constitutive 1.** *The Plant Cell*. [DOI: 10.1105/tpc.015842](https://doi.org/10.1105/tpc.015842).
 3. Zhang Y, Li X. 2005. **A putative nucleoporin 96 Is required for both basal defense and constitutive resistance responses mediated by suppressor of npr1-1, constitutive 1.** *The Plant Cell*. [DOI: 10.1105/tpc.104.029926](https://doi.org/10.1105/tpc.104.029926).
-4. Wu Z, Tong M, Tian L, Zhu C, Liu X, Zhang Y, Li X. 2020. **Plant E3 ligases SNIPER1 and SNIPER2 broadly regulate the homeostasis of sensor NLR immune receptors.** *The EMBO Journal*. [DOI: 10.15252/embj.2020104915](https://doi.org/10.15252/embj.2020104915).
-5. Palma K, Zhao Q, Cheng YT, et al. 2007. **Regulation of plant innate immunity by three proteins in a complex conserved across the plant and animal kingdoms.** *Genes & Development*. [DOI](https://doi.org/10.1101/gad.1559607).
-6. Cheng YT, Li Y, Huang S, Huang Y, Dong X, Zhang Y, Li X. 2011. **Stability of plant immune-receptor resistance proteins is controlled by SKP1-CULLIN1-F-box (SCF)-mediated protein degradation.** *PNAS*. [DOI](https://doi.org/10.1073/pnas.1105685108).
+4. Palma K, Zhao Q, Cheng YT, et al. 2007. **Regulation of plant innate immunity by three proteins in a complex conserved across the plant and animal kingdoms.** *Genes & Development*. [DOI](https://doi.org/10.1101/gad.1559607).
+5. Cheng YT, Li Y, Huang S, Huang Y, Dong X, Zhang Y, Li X. 2011. **Stability of plant immune-receptor resistance proteins is controlled by SKP1-CULLIN1-F-box (SCF)-mediated protein degradation.** *PNAS*. [DOI](https://doi.org/10.1073/pnas.1105685108).
+6. Wu Z, Tong M, Tian L, Zhu C, Liu X, Zhang Y, Li X. 2020. **Plant E3 ligases SNIPER1 and SNIPER2 broadly regulate the homeostasis of sensor NLR immune receptors.** *The EMBO Journal*. [DOI: 10.15252/embj.2020104915](https://doi.org/10.15252/embj.2020104915).
 7. Peng Y, Tian H, Ming Z, et al. 2026. **Mechanisms of Transcriptional Regulation by Salicylic Acid Receptors.** *Nature*. 已接受论文于2026年9月16日提前公开；[DOI](https://doi.org/10.1038/s41586-026-11123-0)。
 
 官方身份：[UBC Michael Smith Laboratories](https://www.msl.ubc.ca/people/dr-xin-li/)。中文署名核对：夏石头、李昕，2019，《开启防御之门：植物抗病小体》，[DOI: 10.11983/CBB19035](https://doi.org/10.11983/CBB19035)，此项为姓名核对与拓展阅读，不作为原始发现证据。

@@ -108,33 +108,28 @@ CBP60g早期研究涉及Wang、Tsuda、Katagiri、Glazebrook等；SARD1与DNA结
 
 仍未充分解决的是，不同家族成员如何在组织、时间和环境间分工。CBP60家族不应整体标成“促免疫家族”，相似蛋白可能承担不同甚至相反的调控角色。理解SARD1与CBP60g的具体证据，比记住一串家族名称更重要。
 
-## 自测
+## 自测与复习
 
-**1. 两个单突变体较轻、双突变体严重，能否说明两个蛋白必须直接结合？**
+??? question "1. 两个单突变体较轻、双突变体严重，能否说明两个蛋白必须直接结合？"
+    **参考答案：**不能。结果支持功能补偿或协作，但直接结合需要独立的相互作用证据。
 
-解析：不能。结果支持功能补偿或协作，但直接结合需要独立的相互作用证据。
+??? question "2. CBP60g影响ICS1表达，所以它是水杨酸合成酶，对吗？"
+    **参考答案：**不对。它主要在转录调控层面改变合成能力；ICS1等才承担代谢步骤。调控者与催化者是两个层次。
 
-**2. CBP60g影响ICS1表达，所以它是水杨酸合成酶，对吗？**
+??? question "3. 2015年检测到ALD1、FMO1等调控关系，是否意味着当时已经知道NHP合成路线？"
+    **参考答案：**不是。基因间的转录联系可以先被确定，具体代谢产物随后才明确。应把当时直接获得的调控结果与今天跨文献形成的化学解释分开。
 
-解析：不对。它主要在转录调控层面改变合成能力；ICS1等才承担代谢步骤。调控者与催化者是两个层次。
+??? question "4. 较高温度下GBPL3总量相近，为什么仍可能影响CBP60g表达？"
+    **参考答案：**转录取决于蛋白在特定位点的募集和与转录机器的组织。总量相近不保证空间分布及伙伴组装相同，2022年的研究将这种差异具体联系到SA相关调控节点。
 
-**3. 2015年检测到ALD1、FMO1等调控关系，是否意味着当时已经知道NHP合成路线？**
+## 参考文献
 
-解析：不是。基因间的转录联系可以先被确定，具体代谢产物随后才明确。应把当时直接获得的调控结果与今天跨文献形成的化学解释分开。
-
-**4. 较高温度下GBPL3总量相近，为什么仍可能影响CBP60g表达？**
-
-解析：转录取决于蛋白在特定位点的募集和与转录机器的组织。总量相近不保证空间分布及伙伴组装相同，2022年的研究将这种差异具体联系到SA相关调控节点。
-
-## 原始论文
-
-- Kim JH, Castroverde CDM, Huang S, et al. **Increasing the resilience of plant immunity to a warming climate.** *Nature*, 2022;607:339–344. [DOI](https://doi.org/10.1038/s41586-022-04902-y)
-- Sun T, Zhang Y, Li Y, Zhang Q, Ding Y, Zhang Y. **ChIP-seq reveals broad roles of SARD1 and CBP60g in regulating plant immunity.** *Nature Communications*, 2015;6:10159. [DOI](https://doi.org/10.1038/ncomms10159)
-- Wang L, Tsuda K, Sato M, Cohen JD, Katagiri F, Glazebrook J. **Arabidopsis CaM binding protein CBP60g contributes to MAMP-induced SA accumulation and is involved in disease resistance against Pseudomonas syringae.** *PLoS Pathogens*, 2009;5:e1000301. [DOI](https://doi.org/10.1371/journal.ppat.1000301)
-- Wang L, Tsuda K, Truman W, et al. **CBP60g and SARD1 play partially redundant critical roles in salicylic acid signaling.** *The Plant Journal*, 2011;67:1029–1041. [DOI](https://doi.org/10.1111/j.1365-313X.2011.04655.x)
-- Zhang Y, Xu S, Ding P, et al. **Control of salicylic acid synthesis and systemic acquired resistance by two members of a plant-specific family of transcription factors.** *PNAS*, 2010;107:18220–18225. [DOI](https://doi.org/10.1073/pnas.1005225107)
-
-- Huang S, Zhu S, Kumar P, MacMicking JD. **A phase-separated nuclear GBPL circuit controls immunity in plants.** *Nature*, 2021;594:424–429. [DOI](https://doi.org/10.1038/s41586-021-03572-6)
+1. Wang L, Tsuda K, Sato M, Cohen JD, Katagiri F, Glazebrook J. **Arabidopsis CaM binding protein CBP60g contributes to MAMP-induced SA accumulation and is involved in disease resistance against Pseudomonas syringae.** *PLoS Pathogens*, 2009;5:e1000301. [DOI](https://doi.org/10.1371/journal.ppat.1000301)
+2. Zhang Y, Xu S, Ding P, et al. **Control of salicylic acid synthesis and systemic acquired resistance by two members of a plant-specific family of transcription factors.** *PNAS*, 2010;107:18220–18225. [DOI](https://doi.org/10.1073/pnas.1005225107)
+3. Wang L, Tsuda K, Truman W, et al. **CBP60g and SARD1 play partially redundant critical roles in salicylic acid signaling.** *The Plant Journal*, 2011;67:1029–1041. [DOI](https://doi.org/10.1111/j.1365-313X.2011.04655.x)
+4. Sun T, Zhang Y, Li Y, Zhang Q, Ding Y, Zhang Y. **ChIP-seq reveals broad roles of SARD1 and CBP60g in regulating plant immunity.** *Nature Communications*, 2015;6:10159. [DOI](https://doi.org/10.1038/ncomms10159)
+5. Huang S, Zhu S, Kumar P, MacMicking JD. **A phase-separated nuclear GBPL circuit controls immunity in plants.** *Nature*, 2021;594:424–429. [DOI](https://doi.org/10.1038/s41586-021-03572-6)
+6. Kim JH, Castroverde CDM, Huang S, et al. **Increasing the resilience of plant immunity to a warming climate.** *Nature*, 2022;607:339–344. [DOI](https://doi.org/10.1038/s41586-022-04902-y)
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

@@ -116,32 +116,28 @@ DGK是二酰甘油激酶，能够将二酰甘油转化为磷脂酸。磷脂酸�
 
 目前仍值得追问，不同修饰如何按时序组合，哪些规律能从拟南芥推广到作物，以及如何区分适度信号衰减和功能缺陷。回答这些问题需要同时关注分子机制与整株结果。
 
-## 自测
+## 自测与复习
 
-**1. 泛素化增强，能否直接预测目标蛋白一定减少？**
+??? question "1. 泛素化增强，能否直接预测目标蛋白一定减少？"
+    **参考答案：**不能。修饰形式和底物背景决定其后果，某些泛素化参与位置与相互作用调节，而不主要改变总量。
 
-解析：不能。修饰形式和底物背景决定其后果，某些泛素化参与位置与相互作用调节，而不主要改变总量。
+??? question "2. 为什么气孔重新开放不必总被解释为植物防御失败？"
+    **参考答案：**其意义依赖阶段与组织水分状态。早期入口控制与后期内部环境调节可能需要不同生理响应。
 
-**2. 为什么气孔重新开放不必总被解释为植物防御失败？**
+??? question "3. FLS2与BIK1都出现刺激相关泛素化，为什么不能只测总蛋白量来比较它们？"
+    **参考答案：**两种蛋白承担不同任务，修饰可能改变数量，也可能改变位置与伙伴。BIK1研究中特别重要的是释放和动态内吞，只有总量读出会漏掉这些变化；必须同时考虑修饰形式及功能后果。
 
-解析：其意义依赖阶段与组织水分状态。早期入口控制与后期内部环境调节可能需要不同生理响应。
+??? question "4. DGK5研究怎样把“代谢”和“信号”连接起来？"
+    **参考答案：**DGK5产生的PA既是脂质代谢产物，又联系RBOHD稳定性和ROS输出；其产生受到不同激酶调节。因此，代谢不是免疫信号结束后才出现的附带结果，也能够参与决定输出幅度。
 
-**3. FLS2与BIK1都出现刺激相关泛素化，为什么不能只测总蛋白量来比较它们？**
+## 参考文献
 
-解析：两种蛋白承担不同任务，修饰可能改变数量，也可能改变位置与伙伴。BIK1研究中特别重要的是释放和动态内吞，只有总量读出会漏掉这些变化；必须同时考虑修饰形式及功能后果。
-
-**4. DGK5研究怎样把“代谢”和“信号”连接起来？**
-
-解析：DGK5产生的PA既是脂质代谢产物，又联系RBOHD稳定性和ROS输出；其产生受到不同激酶调节。因此，代谢不是免疫信号结束后才出现的附带结果，也能够参与决定输出幅度。
-
-## 原始论文与身份来源
-
-- Kong L, Ma X, Zhang C, et al. **Dual phosphorylation of DGK5-mediated PA burst regulates ROS in plant immunity.** *Cell*, 2024;187:609–623.e21. [DOI](https://doi.org/10.1016/j.cell.2023.12.030)
-- Liu Z, Hou S, Rodrigues O, et al. **Phytocytokine signalling reopens stomata in plant immunity and water loss.** *Nature*, 2022;605:332–339. [DOI](https://doi.org/10.1038/s41586-022-04684-3)
-- Lu D, Lin W, Gao X, et al. **Direct ubiquitination of pattern recognition receptor FLS2 attenuates plant innate immunity.** *Science*, 2011;332:1439–1442. [DOI](https://doi.org/10.1126/science.1204903)
-- Ma X, Claus LAN, Leslie ME, et al. **Ligand-induced monoubiquitination of BIK1 regulates plant immunity.** *Nature*, 2020;581:199–203. [DOI](https://doi.org/10.1038/s41586-020-2210-3)
-- Shan L, He P, Li J, et al. **Bacterial effectors target the common signaling partner BAK1 to disrupt multiple MAMP receptor-signaling complexes and impede plant immunity.** *Cell Host & Microbe*, 2008;4:17–27. [DOI](https://doi.org/10.1016/j.chom.2008.05.017)
-- Zhou J, Liu D, Wang P, et al. **Regulation of Arabidopsis brassinosteroid receptor BRI1 endocytosis and degradation by plant U-box PUB12/PUB13-mediated ubiquitination.** *PNAS*, 2018;115:E1906–E1915. [DOI](https://doi.org/10.1073/pnas.1712251115)
+1. Shan L, He P, Li J, et al. **Bacterial effectors target the common signaling partner BAK1 to disrupt multiple MAMP receptor-signaling complexes and impede plant immunity.** *Cell Host & Microbe*, 2008;4:17–27. [DOI](https://doi.org/10.1016/j.chom.2008.05.017)
+2. Lu D, Lin W, Gao X, et al. **Direct ubiquitination of pattern recognition receptor FLS2 attenuates plant innate immunity.** *Science*, 2011;332:1439–1442. [DOI](https://doi.org/10.1126/science.1204903)
+3. Zhou J, Liu D, Wang P, et al. **Regulation of Arabidopsis brassinosteroid receptor BRI1 endocytosis and degradation by plant U-box PUB12/PUB13-mediated ubiquitination.** *PNAS*, 2018;115:E1906–E1915. [DOI](https://doi.org/10.1073/pnas.1712251115)
+4. Ma X, Claus LAN, Leslie ME, et al. **Ligand-induced monoubiquitination of BIK1 regulates plant immunity.** *Nature*, 2020;581:199–203. [DOI](https://doi.org/10.1038/s41586-020-2210-3)
+5. Liu Z, Hou S, Rodrigues O, et al. **Phytocytokine signalling reopens stomata in plant immunity and water loss.** *Nature*, 2022;605:332–339. [DOI](https://doi.org/10.1038/s41586-022-04684-3)
+6. Kong L, Ma X, Zhang C, et al. **Dual phosphorylation of DGK5-mediated PA burst regulates ROS in plant immunity.** *Cell*, 2024;187:609–623.e21. [DOI](https://doi.org/10.1016/j.cell.2023.12.030)
 
 身份与领域：[密歇根大学教师主页](https://lsa.umich.edu/mcdb/people/faculty/liboshan.html)、[联合实验室](https://sites.lsa.umich.edu/mpmi/)、[中文姓名来源](https://bio.shu.edu.cn/info/1145/7545.htm)。核验日期：2026-09-19。
 

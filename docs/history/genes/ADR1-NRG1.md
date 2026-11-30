@@ -104,33 +104,29 @@ Pruitt等同年从另一侧补充功能范围：RLP23表面受体相关的免疫
 
 复习时应给每个辅助受体结论加上一个范围说明，例如某成员、某物种、某种读出。这个简单习惯能够防止把家族性质强加给所有成员，也能帮助比较为什么不同论文在细胞死亡和抗性上得到不完全一致的结果。
 
-## 自测
+## 自测与复习
 
-**1. 一个ADR1单突变没有明显表型，能否否定家族作用？**
+??? question "1. 一个ADR1单突变没有明显表型，能否否定家族作用？"
+    **参考答案：**不能。家族成员可能冗余，单个缺失只检验该成员在特定背景中的不可替代性，不能代表整个家族。
 
-不能。家族成员可能冗余，单个缺失只检验该成员在特定背景中的不可替代性，不能代表整个家族。
+??? question "2. “辅助NLR”是不是指功能不重要的次要受体？"
+    **参考答案：**不是。辅助是分工术语；它们可承担多个传感系统共同需要的信号或执行任务，缺失后可能造成广泛影响。
 
-**2. “辅助NLR”是不是指功能不重要的次要受体？**
+??? question "3. ADR1家族影响水杨酸积累，是否说明它们直接催化水杨酸合成？"
+    **参考答案：**不是。遗传和代谢读数可将其放在调节过程内，却不能决定具体酶反应。细胞离子信号、表达及反馈都可能连接家族功能与激素积累。
 
-不是。辅助是分工术语；它们可承担多个传感系统共同需要的信号或执行任务，缺失后可能造成广泛影响。
+??? question "4. 为什么RLP23依赖ADR1节点不等于“所有表面受体都是NLR”？"
+    **参考答案：**因为受体分类依据分子结构和识别位置，下游共享说明功能连接。一个表面RLP可以使用辅助NLR相关节点，仍然保持自身的胞外识别身份。
 
-**3. ADR1家族影响水杨酸积累，是否说明它们直接催化水杨酸合成？**
+## 参考文献
 
-不是。遗传和代谢读数可将其放在调节过程内，却不能决定具体酶反应。细胞离子信号、表达及反馈都可能连接家族功能与激素积累。
-
-**4. 为什么RLP23依赖ADR1节点不等于“所有表面受体都是NLR”？**
-
-因为受体分类依据分子结构和识别位置，下游共享说明功能连接。一个表面RLP可以使用辅助NLR相关节点，仍然保持自身的胞外识别身份。
-
-## 原始论文
-
-1. Peart JR, Mestre P, Lu R, Malcuit I, Baulcombe DC. *NRG1, a CC-NB-LRR protein, together with N, a TIR-NB-LRR protein, mediates resistance against tobacco mosaic virus.* Current Biology, 2005. [PubMed](https://pubmed.ncbi.nlm.nih.gov/15916955/)。
-2. Bonardi V, Tang S, Stallmann A, Roberts M, Cherkis K, Dangl JL. *Expanded functions for a family of plant intracellular immune receptors beyond specific recognition of pathogen effectors.* PNAS, 2011. [DOI](https://doi.org/10.1073/pnas.1113726108)。阅读时同时查看期刊所附更正。
-3. Lapin D, Kovacova V, Sun X, et al. *A Coevolved EDS1-SAG101-NRG1 Module Mediates Cell Death Signaling by TIR-Domain Immune Receptors.* The Plant Cell, 2019. [DOI](https://doi.org/10.1105/tpc.19.00118)。
-4. Sun X, Lapin D, Feehan JM, et al. *Pathogen effector recognition-dependent association of NRG1 with EDS1 and SAG101 in TNL receptor immunity.* Nature Communications, 2021. [PubMed](https://pubmed.ncbi.nlm.nih.gov/34099661/)。
+1. Grant JJ, Chini A, Basu D, Loake GJ. *Targeted Activation Tagging of the Arabidopsis NBS-LRR gene, ADR1, Conveys Resistance to Virulent Pathogens.* Molecular Plant-Microbe Interactions, 2003. [DOI](https://doi.org/10.1094/MPMI.2003.16.8.669)。
+2. Peart JR, Mestre P, Lu R, Malcuit I, Baulcombe DC. *NRG1, a CC-NB-LRR protein, together with N, a TIR-NB-LRR protein, mediates resistance against tobacco mosaic virus.* Current Biology, 2005. [PubMed](https://pubmed.ncbi.nlm.nih.gov/15916955/)。
+3. Bonardi V, Tang S, Stallmann A, Roberts M, Cherkis K, Dangl JL. *Expanded functions for a family of plant intracellular immune receptors beyond specific recognition of pathogen effectors.* PNAS, 2011. [DOI](https://doi.org/10.1073/pnas.1113726108)。阅读时同时查看期刊所附更正。
+4. Lapin D, Kovacova V, Sun X, et al. *A Coevolved EDS1-SAG101-NRG1 Module Mediates Cell Death Signaling by TIR-Domain Immune Receptors.* The Plant Cell, 2019. [DOI](https://doi.org/10.1105/tpc.19.00118)。
 5. Jacob P, Kim NH, Wu F, et al. *Plant “helper” immune receptors are Ca2+-permeable nonselective cation channels.* Science, 2021. [PubMed](https://pubmed.ncbi.nlm.nih.gov/34140391/)。
 6. Pruitt RN, Locci F, Wanke F, et al. *The EDS1–PAD4–ADR1 node mediates Arabidopsis pattern-triggered immunity.* Nature, 2021. [DOI](https://doi.org/10.1038/s41586-021-03829-0)。
-7. Grant JJ, Chini A, Basu D, Loake GJ. *Targeted Activation Tagging of the Arabidopsis NBS-LRR gene, ADR1, Conveys Resistance to Virulent Pathogens.* Molecular Plant-Microbe Interactions, 2003. [DOI](https://doi.org/10.1094/MPMI.2003.16.8.669)。
+7. Sun X, Lapin D, Feehan JM, et al. *Pathogen effector recognition-dependent association of NRG1 with EDS1 and SAG101 in TNL receptor immunity.* Nature Communications, 2021. [PubMed](https://pubmed.ncbi.nlm.nih.gov/34099661/)。
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

@@ -6,6 +6,13 @@ DMR6即DOWNY MILDEW RESISTANT 6，最初来自拟南芥降低感病性的突变�
 
 本篇核心问题是：为什么一个在防御过程中上调的基因，失去功能后反而可能更抗病？阅读目标是理解诱导表达与正调控不是同义词，以及激素合成、信号和失活如何共同维持稳态。DMR6-LIKE OXYGENASE 1，即DLO1，是相关但不同的基因。
 
+!!! info "阅读前先分清：概念与证据坐标"
+    **合成、感知与清除共同决定激素信号。** 可以把水杨酸稳态理解为三类不同活动：细胞产生水杨酸，受体与转录系统读取它，代谢酶再将其转化为其他形式。一个阶段改变都可能使最终防御表现不同。因此，“水杨酸相关基因”是非常宽的类别，不能把DMR6与水杨酸合成酶或NPR1这样的信号读取因子画在同一个位置。
+
+    DMR6属于依赖2-氧戊二酸与铁相关辅因子的氧化酶家族。这样的家族注释告诉研究者应当关注氧化反应，却不能仅凭序列推断它在植物中处理的唯一底物。DMR6后来被称为S5H，强调水杨酸5-羟化酶这一生化功能；DLO1也被称为S3H，强调另一个羟化位置。两个名称体系分别来自突变表型与酶活性，不是四个不同基因。
+
+    羟化在这里指给芳香环增加羟基，改变分子的化学性质及后续代谢命运。DMR6与DLO1生成的二羟基苯甲酸产物不同，说明“都有降低水杨酸相关活性的作用”不等于它们完成完全相同的化学反应。稳态网络既有功能重叠，也有分子和时空上的分工。
+
 ## 关键年表
 
 | 年份 | 认识转折 | 原始研究 |
@@ -48,14 +55,6 @@ Thomazella、Seong、Mackelprang及Staskawicz等合作者研究番茄DMR6同源�
 广谱抗性的表述也要保留范围：在研究所测试的病害中有效，不代表抵抗所有微生物，也不保证每种环境中都没有生长代价。作物论文让可行性更具体，但长期田间表现仍是独立问题。
 
 ## 怎样拆解这条研究链
-
-### 先修：合成、感知与清除共同决定激素信号
-
-可以把水杨酸稳态理解为三类不同活动：细胞产生水杨酸，受体与转录系统读取它，代谢酶再将其转化为其他形式。一个阶段改变都可能使最终防御表现不同。因此，“水杨酸相关基因”是非常宽的类别，不能把DMR6与水杨酸合成酶或NPR1这样的信号读取因子画在同一个位置。
-
-DMR6属于依赖2-氧戊二酸与铁相关辅因子的氧化酶家族。这样的家族注释告诉研究者应当关注氧化反应，却不能仅凭序列推断它在植物中处理的唯一底物。DMR6后来被称为S5H，强调水杨酸5-羟化酶这一生化功能；DLO1也被称为S3H，强调另一个羟化位置。两个名称体系分别来自突变表型与酶活性，不是四个不同基因。
-
-羟化在这里指给芳香环增加羟基，改变分子的化学性质及后续代谢命运。DMR6与DLO1生成的二羟基苯甲酸产物不同，说明“都有降低水杨酸相关活性的作用”不等于它们完成完全相同的化学反应。稳态网络既有功能重叠，也有分子和时空上的分工。
 
 ### 深读一：2008年为什么不能只把DMR6称为防御标记基因
 
@@ -122,31 +121,27 @@ DMR6最有价值的启发是把“关闭和限制免疫”视作健康植物的�
 
 后续关键问题包括水杨酸在不同细胞中的分配、相关酶如何形成反馈，以及哪些组织变化导致抗性收益或生长成本。这些需要时空和代谢证据，单一终点的总水杨酸测量还不足够。
 
-## 自测
+## 自测与复习
 
-**1. DMR6在防御过程中上调，为什么仍可能抑制免疫？**
+??? question "1. DMR6在防御过程中上调，为什么仍可能抑制免疫？"
+    **参考答案：**因为诱导表达可以属于负反馈，用于调节或终止反应。表达方向不能替代遗传和生化功能判断。
 
-因为诱导表达可以属于负反馈，用于调节或终止反应。表达方向不能替代遗传和生化功能判断。
+??? question "2. 番茄有多个DMR6相关成员，能否只按序列相似度认为作用相同？"
+    **参考答案：**不能。表达组织、发育阶段和冗余关系可能不同，需要分别检验生理作用，即使它们具有相似酶活性。
 
-**2. 番茄有多个DMR6相关成员，能否只按序列相似度认为作用相同？**
+??? question "3. S5H和S3H名称相近，是否说明它们产生同一种物质？"
+    **参考答案：**不是。两者分别对应不同羟化位置和产物。功能上都参与水杨酸代谢，不等于化学反应或时空作用完全相同。
 
-不能。表达组织、发育阶段和冗余关系可能不同，需要分别检验生理作用，即使它们具有相似酶活性。
+??? question "4. 2025年部分材料恢复生长而保留抗性，是否否定生长—免疫权衡？"
+    **参考答案：**它否定的是所有背景都必须固定比例牺牲生长的强版本模型。权衡仍存在，但可以由多个调控环节组成，具体分离范围需要实验界定。
 
-**3. S5H和S3H名称相近，是否说明它们产生同一种物质？**
-
-不是。两者分别对应不同羟化位置和产物。功能上都参与水杨酸代谢，不等于化学反应或时空作用完全相同。
-
-**4. 2025年部分材料恢复生长而保留抗性，是否否定生长—免疫权衡？**
-
-它否定的是所有背景都必须固定比例牺牲生长的强版本模型。权衡仍存在，但可以由多个调控环节组成，具体分离范围需要实验界定。
-
-## 原始论文
+## 参考文献
 
 1. van Damme M, Huibers RP, Elberse J, Van den Ackerveken G. *Arabidopsis DMR6 encodes a putative 2OG-Fe(II) oxygenase that is defense-associated but required for susceptibility to downy mildew.* The Plant Journal, 2008. [DOI](https://doi.org/10.1111/j.1365-313X.2008.03427.x)。
-2. Zeilmaker T, Ludwig NR, Elberse J, et al. *DOWNY MILDEW RESISTANT 6 and DMR6-LIKE OXYGENASE 1 are partially redundant but distinct suppressors of immunity in Arabidopsis.* The Plant Journal, 2015. [DOI](https://doi.org/10.1111/tpj.12719)。
-3. Zhang Y, Zhao L, Zhao J, et al. *S5H/DMR6 Encodes a Salicylic Acid 5-Hydroxylase That Fine-Tunes Salicylic Acid Homeostasis.* Plant Physiology, 2017. [PubMed](https://pubmed.ncbi.nlm.nih.gov/28899963/)。
-4. Thomazella DPT, Seong K, Mackelprang R, et al. *Loss of function of a DMR6 ortholog in tomato confers broad-spectrum disease resistance.* PNAS, 2021. [DOI](https://doi.org/10.1073/pnas.2026152118)。
-5. Zhang K, Halitschke R, Yin C, Liu CJ, Gan SS. *Salicylic acid 3-hydroxylase regulates Arabidopsis leaf longevity by mediating salicylic acid catabolism.* PNAS, 2013. [DOI](https://doi.org/10.1073/pnas.1302702110)。
+2. Zhang K, Halitschke R, Yin C, Liu CJ, Gan SS. *Salicylic acid 3-hydroxylase regulates Arabidopsis leaf longevity by mediating salicylic acid catabolism.* PNAS, 2013. [DOI](https://doi.org/10.1073/pnas.1302702110)。
+3. Zeilmaker T, Ludwig NR, Elberse J, et al. *DOWNY MILDEW RESISTANT 6 and DMR6-LIKE OXYGENASE 1 are partially redundant but distinct suppressors of immunity in Arabidopsis.* The Plant Journal, 2015. [DOI](https://doi.org/10.1111/tpj.12719)。
+4. Zhang Y, Zhao L, Zhao J, et al. *S5H/DMR6 Encodes a Salicylic Acid 5-Hydroxylase That Fine-Tunes Salicylic Acid Homeostasis.* Plant Physiology, 2017. [PubMed](https://pubmed.ncbi.nlm.nih.gov/28899963/)。
+5. Thomazella DPT, Seong K, Mackelprang R, et al. *Loss of function of a DMR6 ortholog in tomato confers broad-spectrum disease resistance.* PNAS, 2021. [DOI](https://doi.org/10.1073/pnas.2026152118)。
 6. van Butselaar T, Schermer T, Bijlmer F, Elberse J, van Schie C, Van den Ackerveken G. *Genetic suppressors of the growth-immunity trade-off in the Arabidopsis salicylic acid-accumulating dmr6 dlo1 mutant.* The Plant Journal, 2025. [DOI](https://doi.org/10.1111/tpj.70467)。
 
 <!-- HISTORY READING LINKS -->

@@ -101,33 +101,29 @@ SCOOP是植物产生的一类小肽；小肽可以作为细胞之间交流的信
 
 这条路线没有一个从一开始就已写好的终点。本文所说的连续性来自公开论文能够串联的科学问题：受体近端定位使分流可研究，分流使核内执行可研究，膜与核内工作又促使研究者关注复合体的位置和动态。这是一种基于结果的历史整理，不应当作研究者当年的完整计划书。
 
-## 自测
+## 自测与复习
 
-**1. 为什么证明某蛋白处于MAPK上游，还不能说明它直接结合受体？**
+??? question "1. 为什么证明某蛋白处于MAPK上游，还不能说明它直接结合受体？"
+    **参考答案：**上游是功能顺序，直接结合是分子接触。运输、稳定性或其他中间步骤也可能使它表现为上游组分。
 
-解析：上游是功能顺序，直接结合是分子接触。运输、稳定性或其他中间步骤也可能使它表现为上游组分。
+??? question "2. 一个突变体细胞死亡减弱，能否直接说其全部NLR免疫失效？"
+    **参考答案：**不能。不同输出可以分流；必须分别考察转录、其他信号和抗病结局。
 
-**2. 一个突变体细胞死亡减弱，能否直接说其全部NLR免疫失效？**
+??? question "3. CPK调节WRKY与CDKC调节聚合酶CTD，分别增加了哪一层解释？"
+    **参考答案：**前者说明钙信号怎样改变特定转录因子的活动；后者说明免疫信号怎样联系通用转录机器的状态。两者可以共同促进合适的转录程序，不能因最终都影响基因表达就视为同一直接作用。
 
-解析：不能。不同输出可以分流；必须分别考察转录、其他信号和抗病结局。
+??? question "4. 2026年SUMM2研究是否说明所有CNL都依赖EDS1–PAD4–ADR1？"
+    **参考答案：**没有。该体系证明某个CNL能够利用这类辅助模块，改变的是把CNL与EDS1网络绝对隔开的分类。它不把所有CNL改写成同一种依赖关系，也未证明所有抗病小体具有相同聚集方式。
 
-**3. CPK调节WRKY与CDKC调节聚合酶CTD，分别增加了哪一层解释？**
+## 参考文献
 
-解析：前者说明钙信号怎样改变特定转录因子的活动；后者说明免疫信号怎样联系通用转录机器的状态。两者可以共同促进合适的转录程序，不能因最终都影响基因表达就视为同一直接作用。
-
-**4. 2026年SUMM2研究是否说明所有CNL都依赖EDS1–PAD4–ADR1？**
-
-解析：没有。该体系证明某个CNL能够利用这类辅助模块，改变的是把CNL与EDS1网络绝对隔开的分类。它不把所有CNL改写成同一种依赖关系，也未证明所有抗病小体具有相同聚集方式。
-
-## 原始论文与身份来源
-
-- Gao X, Chen X, Lin W, et al. **Bifurcation of Arabidopsis NLR immune signaling via Ca2+-dependent protein kinases.** *PLoS Pathogens*, 2013;9:e1003127. [DOI](https://doi.org/10.1371/journal.ppat.1003127)
-- Ge D, Ortiz-Morea FA, Xie Y, et al. **Assembly of helper NLR resistosome clusters upon activation of a coiled-coil NLR.** *Nature*, 2026，3月11日在线发表. [DOI](https://doi.org/10.1038/s41586-026-10215-1)
-- He P, Shan L, Lin NC, et al. **Specific bacterial suppressors of MAMP signaling upstream of MAPKKK in Arabidopsis innate immunity.** *Cell*, 2006;125:563–575. [DOI](https://doi.org/10.1016/j.cell.2006.02.047)
-- Hou S, Liu D, Huang S, et al. **The Arabidopsis MIK2 receptor elicits immunity by sensing a conserved signature from phytocytokines and microbes.** *Nature Communications*, 2021;12:5494. [DOI](https://doi.org/10.1038/s41467-021-25580-w)
-- Li F, et al. **Modulation of RNA polymerase II phosphorylation downstream of pathogen perception orchestrates plant immunity.** *Cell Host & Microbe*, 2014;16:748–758. [DOI](https://doi.org/10.1016/j.chom.2014.10.018)
-- Lu D, Wu S, Gao X, Zhang Y, Shan L, He P. **A receptor-like cytoplasmic kinase, BIK1, associates with a flagellin receptor complex to initiate plant innate immunity.** *PNAS*, 2010;107:496–501. [DOI](https://doi.org/10.1073/pnas.0909705107)
-- Rhodes J, Yang H, Moussu S, et al. **Perception of a divergent family of phytocytokines by the Arabidopsis receptor kinase MIK2.** *Nature Communications*, 2021;12:705. [DOI](https://doi.org/10.1038/s41467-021-20932-y)。用于比较同年的并行受体发现，并非全部属于本文团队。
+1. He P, Shan L, Lin NC, et al. **Specific bacterial suppressors of MAMP signaling upstream of MAPKKK in Arabidopsis innate immunity.** *Cell*, 2006;125:563–575. [DOI](https://doi.org/10.1016/j.cell.2006.02.047)
+2. Lu D, Wu S, Gao X, Zhang Y, Shan L, He P. **A receptor-like cytoplasmic kinase, BIK1, associates with a flagellin receptor complex to initiate plant innate immunity.** *PNAS*, 2010;107:496–501. [DOI](https://doi.org/10.1073/pnas.0909705107)
+3. Gao X, Chen X, Lin W, et al. **Bifurcation of Arabidopsis NLR immune signaling via Ca2+-dependent protein kinases.** *PLoS Pathogens*, 2013;9:e1003127. [DOI](https://doi.org/10.1371/journal.ppat.1003127)
+4. Li F, et al. **Modulation of RNA polymerase II phosphorylation downstream of pathogen perception orchestrates plant immunity.** *Cell Host & Microbe*, 2014;16:748–758. [DOI](https://doi.org/10.1016/j.chom.2014.10.018)
+5. Hou S, Liu D, Huang S, et al. **The Arabidopsis MIK2 receptor elicits immunity by sensing a conserved signature from phytocytokines and microbes.** *Nature Communications*, 2021;12:5494. [DOI](https://doi.org/10.1038/s41467-021-25580-w)
+6. Rhodes J, Yang H, Moussu S, et al. **Perception of a divergent family of phytocytokines by the Arabidopsis receptor kinase MIK2.** *Nature Communications*, 2021;12:705. [DOI](https://doi.org/10.1038/s41467-021-20932-y)。用于比较同年的并行受体发现，并非全部属于本文团队。
+7. Ge D, Ortiz-Morea FA, Xie Y, et al. **Assembly of helper NLR resistosome clusters upon activation of a coiled-coil NLR.** *Nature*, 2026，3月11日在线发表. [DOI](https://doi.org/10.1038/s41586-026-10215-1)
 
 身份与领域：[密歇根大学教师主页](https://lsa.umich.edu/mcdb/people/faculty/pinghemi.html)、[联合实验室发表记录](https://sites.lsa.umich.edu/mpmi/publications/)；访问核验日期：2026-09-19。早年论文的机构和贡献以原文为准。
 

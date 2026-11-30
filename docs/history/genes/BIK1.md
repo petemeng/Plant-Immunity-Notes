@@ -107,35 +107,30 @@ BIK1是受体近端信号研究的经典节点，最坚实的历史贡献是把�
 
 阅读BIK1论文时，可以分别标记受体关联、激酶活性、下游底物和最终抗性四种证据。某一层获得阳性结果并不替代其他层；例如与受体关联解释它所处的位置，底物与遗传证据才帮助说明这种位置怎样影响信号输出。
 
-## 自测
+## 自测与复习
 
-**1. bik1某项疾病表型增强，与BIK1促进flg22诱导ROS是否必然冲突？**
+??? question "1. bik1某项疾病表型增强，与BIK1促进flg22诱导ROS是否必然冲突？"
+    **参考答案：**不必然。疾病结果与ROS属于不同尺度，还须排查遗传背景。2026年研究提示，不能把所有旧材料的复杂表型都自动归给BIK1缺失及其反馈效应。
 
-解析：不必然。疾病结果与ROS属于不同尺度，还须排查遗传背景。2026年研究提示，不能把所有旧材料的复杂表型都自动归给BIK1缺失及其反馈效应。
+??? question "2. 证明BIK1能直接磷酸化RBOHD，是否足以把钙从ROS模型中删除？"
+    **参考答案：**不能。RBOHD整合多种调节，直接磷酸化只是其中一条输入；该步骤的钙独立性不能外推为整个ROS反应的钙独立性。
 
-**2. 证明BIK1能直接磷酸化RBOHD，是否足以把钙从ROS模型中删除？**
+??? question "3. 为什么BIK1的单泛素化与FLS2相关的受体降解研究并不矛盾？"
+    **参考答案：**泛素修饰有不同形式和接受对象。BIK1的相关研究支持其与复合体解离、运输及信号激活有关，不能把另一蛋白的降解结果直接套用到它。
 
-解析：不能。RBOHD整合多种调节，直接磷酸化只是其中一条输入；该步骤的钙独立性不能外推为整个ROS反应的钙独立性。
+??? question "4. 十篇论文使用同一条bik1材料，是否等同于十条独立材料支持一个基因功能？"
+    **参考答案：**不等同。重复使用能够检验一定程度的可重复性，却也可能反复带入同一背景变异。2026年工作增加的是独立等位基因与背景层面的证据，特别有助于判断复杂表型的归属。
 
-**3. 为什么BIK1的单泛素化与FLS2相关的受体降解研究并不矛盾？**
+## 参考文献
 
-解析：泛素修饰有不同形式和接受对象。BIK1的相关研究支持其与复合体解离、运输及信号激活有关，不能把另一蛋白的降解结果直接套用到它。
-
-**4. 十篇论文使用同一条bik1材料，是否等同于十条独立材料支持一个基因功能？**
-
-解析：不等同。重复使用能够检验一定程度的可重复性，却也可能反复带入同一背景变异。2026年工作增加的是独立等位基因与背景层面的证据，特别有助于判断复杂表型的归属。
-
-## 原始论文与推荐阅读
-
-- Kadota Y et al. *Direct regulation of the NADPH oxidase RBOHD by the PRR-associated kinase BIK1 during plant immunity.* Molecular Cell, 2014;54:43–55. [DOI](https://doi.org/10.1016/j.molcel.2014.02.021)。
-- Li L et al. *The FLS2-associated kinase BIK1 directly phosphorylates the NADPH oxidase RbohD to control plant immunity.* Cell Host & Microbe, 2014;15:329–338. [DOI](https://doi.org/10.1016/j.chom.2014.02.009)。
-- Lu D et al. *A receptor-like cytoplasmic kinase, BIK1, associates with a flagellin receptor complex to initiate plant innate immunity.* PNAS, 2010;107:496–501. [DOI](https://doi.org/10.1073/pnas.0909705107)。
-- Song B, Choi S, Kong L et al. *New alleles of Arabidopsis BIK1 reinforce its predominant role in pattern-triggered immunity and caution interpretations of other reported functions.* Nature Plants, 2026;12:284–293. [DOI](https://doi.org/10.1038/s41477-025-02187-3)；[图版更正](https://doi.org/10.1038/s41477-026-02259-y)。
-- Veronese P et al. *The membrane-anchored BOTRYTIS-INDUCED KINASE1 plays distinct roles in Arabidopsis resistance to necrotrophic and biotrophic pathogens.* The Plant Cell, 2006;18:257–273. [DOI](https://doi.org/10.1105/tpc.105.035576)。
-- Wan WL et al. *Comparing Arabidopsis receptor kinase and receptor protein-mediated immune signaling reveals BIK1-dependent differences.* New Phytologist, 2019;221:2080–2095. [DOI](https://doi.org/10.1111/nph.15497)。
-- Zhang J et al. *Receptor-like cytoplasmic kinases integrate signaling from multiple plant immune receptors and are targeted by a Pseudomonas syringae effector.* Cell Host & Microbe, 2010;7:290–301. [DOI](https://doi.org/10.1016/j.chom.2010.03.007)。
-
-- Ma X, Claus LAN, Leslie ME, et al. *Ligand-induced monoubiquitination of BIK1 regulates plant immunity.* Nature, 2020;581:199–203. [DOI](https://doi.org/10.1038/s41586-020-2210-3)。
+1. Veronese P et al. *The membrane-anchored BOTRYTIS-INDUCED KINASE1 plays distinct roles in Arabidopsis resistance to necrotrophic and biotrophic pathogens.* The Plant Cell, 2006;18:257–273. [DOI](https://doi.org/10.1105/tpc.105.035576)。
+2. Lu D et al. *A receptor-like cytoplasmic kinase, BIK1, associates with a flagellin receptor complex to initiate plant innate immunity.* PNAS, 2010;107:496–501. [DOI](https://doi.org/10.1073/pnas.0909705107)。
+3. Zhang J et al. *Receptor-like cytoplasmic kinases integrate signaling from multiple plant immune receptors and are targeted by a Pseudomonas syringae effector.* Cell Host & Microbe, 2010;7:290–301. [DOI](https://doi.org/10.1016/j.chom.2010.03.007)。
+4. Kadota Y et al. *Direct regulation of the NADPH oxidase RBOHD by the PRR-associated kinase BIK1 during plant immunity.* Molecular Cell, 2014;54:43–55. [DOI](https://doi.org/10.1016/j.molcel.2014.02.021)。
+5. Li L et al. *The FLS2-associated kinase BIK1 directly phosphorylates the NADPH oxidase RbohD to control plant immunity.* Cell Host & Microbe, 2014;15:329–338. [DOI](https://doi.org/10.1016/j.chom.2014.02.009)。
+6. Wan WL et al. *Comparing Arabidopsis receptor kinase and receptor protein-mediated immune signaling reveals BIK1-dependent differences.* New Phytologist, 2019;221:2080–2095. [DOI](https://doi.org/10.1111/nph.15497)。
+7. Ma X, Claus LAN, Leslie ME, et al. *Ligand-induced monoubiquitination of BIK1 regulates plant immunity.* Nature, 2020;581:199–203. [DOI](https://doi.org/10.1038/s41586-020-2210-3)。
+8. Song B, Choi S, Kong L et al. *New alleles of Arabidopsis BIK1 reinforce its predominant role in pattern-triggered immunity and caution interpretations of other reported functions.* Nature Plants, 2026;12:284–293. [DOI](https://doi.org/10.1038/s41477-025-02187-3)；[图版更正](https://doi.org/10.1038/s41477-026-02259-y)。
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

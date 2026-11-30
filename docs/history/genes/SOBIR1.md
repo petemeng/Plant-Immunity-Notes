@@ -105,33 +105,28 @@ SOBIR1是多种RLP免疫系统的重要伙伴，但并非所有表面免疫受�
 
 还应区分发现途径与主要机制。一个基因最初因为细胞死亡表型被命名，后来却可在受体复合体中获得更具体的角色。前后并不矛盾：遗传筛选暴露的是网络受到扰动时的结果，分子研究解释的则是正常或刺激状态下该蛋白承担的任务。
 
-## 自测
+## 自测与复习
 
-**1. sobir1突变抑制bir1异常免疫，为什么不能据此说SOBIR1是免疫负调控基因？**
+??? question "1. sobir1突变抑制bir1异常免疫，为什么不能据此说SOBIR1是免疫负调控基因？"
+    **参考答案：**被抑制的是异常表型；失去正常的正调控组分也能降低过强响应。需要区分突变效果与正常蛋白功能。
 
-解析：被抑制的是异常表型；失去正常的正调控组分也能降低过强响应。需要区分突变效果与正常蛋白功能。
+??? question "2. RLP23与SOBIR1预先关联，而BAK1刺激后加入，这两种关联为何不矛盾？"
+    **参考答案：**它们描述不同组装阶段。前者建立可用的受体伙伴，后者参与刺激依赖的激活。受体能力与激活时机可以由不同关系调节。
 
-**2. RLP23与SOBIR1预先关联，而BAK1刺激后加入，这两种关联为何不矛盾？**
+??? question "3. RLP–SOBIR1为何可以被类比为“双组分受体激酶”？"
+    **参考答案：**RLP主要提供胞外识别侧功能，SOBIR1补充跨膜激酶伙伴。这个类比说明任务可以分到两条多肽上，不意味着它们与FLS2等单多肽受体在全部机制上完全相同。
 
-解析：它们描述不同组装阶段。前者建立可用的受体伙伴，后者参与刺激依赖的激活。受体能力与激活时机可以由不同关系调节。
+??? question "4. SOBIR1缺失使Cf-4积累降低，与SOBIR1激酶活性参与信号为什么是两个结论？"
+    **参考答案：**前者关系到有多少可用受体，后者关系到已有复合体如何工作。即使受体稳定存在，催化状态不合适仍可能无法正常输出，2013—2019年的研究逐步将两者区分。
 
-**3. RLP–SOBIR1为何可以被类比为“双组分受体激酶”？**
+## 参考文献
 
-解析：RLP主要提供胞外识别侧功能，SOBIR1补充跨膜激酶伙伴。这个类比说明任务可以分到两条多肽上，不意味着它们与FLS2等单多肽受体在全部机制上完全相同。
-
-**4. SOBIR1缺失使Cf-4积累降低，与SOBIR1激酶活性参与信号为什么是两个结论？**
-
-解析：前者关系到有多少可用受体，后者关系到已有复合体如何工作。即使受体稳定存在，催化状态不合适仍可能无法正常输出，2013—2019年的研究逐步将两者区分。
-
-## 原始论文与推荐阅读
-
-- Albert I et al. *An RLP23–SOBIR1–BAK1 complex mediates NLP-triggered immunity.* Nature Plants, 2015;1:15140. [DOI](https://doi.org/10.1038/nplants.2015.140)。
-- Gao M et al. *Regulation of cell death and innate immunity by two receptor-like kinases in Arabidopsis.* Cell Host & Microbe, 2009;6:34–44. [DOI](https://doi.org/10.1016/j.chom.2009.05.019)。
-- Liebrand TWH et al. *Receptor-like kinase SOBIR1/EVR interacts with receptor-like proteins in plant immunity against fungal infection.* PNAS, 2013;110:10010–10015. [DOI](https://doi.org/10.1073/pnas.1220015110)。
-- Postma J et al. *Avr4 promotes Cf-4 receptor-like protein association with the BAK1/SERK3 receptor-like kinase to initiate receptor endocytosis and plant immunity.* New Phytologist, 2016;210:627–642. [DOI](https://doi.org/10.1111/nph.13802)。
-
-- Leslie ME, Lewis MW, Youn JY, Daniels MJ, Liljegren SJ. *The EVERSHED receptor-like kinase modulates floral organ shedding in Arabidopsis.* Development, 2010;137:467–476. [DOI](https://doi.org/10.1242/dev.041335)。解释EVR命名的独立发现线索。
-- van der Burgh AM, Postma J, Robatzek S, Joosten MHAJ. *Kinase activity of SOBIR1 and BAK1 is required for immune signalling.* Molecular Plant Pathology, 2019;20:410–422. [DOI](https://doi.org/10.1111/mpp.12767)。
+1. Gao M et al. *Regulation of cell death and innate immunity by two receptor-like kinases in Arabidopsis.* Cell Host & Microbe, 2009;6:34–44. [DOI](https://doi.org/10.1016/j.chom.2009.05.019)。
+2. Leslie ME, Lewis MW, Youn JY, Daniels MJ, Liljegren SJ. *The EVERSHED receptor-like kinase modulates floral organ shedding in Arabidopsis.* Development, 2010;137:467–476. [DOI](https://doi.org/10.1242/dev.041335)。解释EVR命名的独立发现线索。
+3. Liebrand TWH et al. *Receptor-like kinase SOBIR1/EVR interacts with receptor-like proteins in plant immunity against fungal infection.* PNAS, 2013;110:10010–10015. [DOI](https://doi.org/10.1073/pnas.1220015110)。
+4. Albert I et al. *An RLP23–SOBIR1–BAK1 complex mediates NLP-triggered immunity.* Nature Plants, 2015;1:15140. [DOI](https://doi.org/10.1038/nplants.2015.140)。
+5. Postma J et al. *Avr4 promotes Cf-4 receptor-like protein association with the BAK1/SERK3 receptor-like kinase to initiate receptor endocytosis and plant immunity.* New Phytologist, 2016;210:627–642. [DOI](https://doi.org/10.1111/nph.13802)。
+6. van der Burgh AM, Postma J, Robatzek S, Joosten MHAJ. *Kinase activity of SOBIR1 and BAK1 is required for immune signalling.* Molecular Plant Pathology, 2019;20:410–422. [DOI](https://doi.org/10.1111/mpp.12767)。
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

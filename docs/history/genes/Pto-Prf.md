@@ -4,7 +4,12 @@
 
 Pto与Prf来自番茄细菌性斑点病抗性研究，编码不同类型蛋白：Pto是蛋白激酶，Prf是NLR。它们不是同一基因的别名。经典意义在于，最先克隆出来的抗性相关基因并不一定独自承担从识别到执行的全部功能；一个有明确互作能力的激酶，仍可能需要NLR伙伴。
 
-本篇沿1993年克隆、1996年互作与伙伴发现、1999年功能拆分展开。阅读目标是分清“蛋白直接相互作用”“激酶活性”“启动免疫”和“真实抗性”四个层面。Pto与Prf提供了连接技术篇Y2H、遗传学及蛋白功能分析的经典教材。
+本篇沿1993年克隆、1996年互作与伙伴发现、1999年功能拆分展开。阅读目标是分清“蛋白直接相互作用”“激酶活性”“启动免疫”和“真实抗性”四个层面。Pto与Prf提供了连接[第21章Y2H](../../part7-实验逻辑与研究技术/ch21-蛋白质相互作用研究技术.md)、[第23章遗传学](../../part7-实验逻辑与研究技术/ch23-遗传学与免疫表型研究技术.md)及蛋白功能分析的经典教材。
+
+!!! info "阅读前先分清：概念与证据坐标"
+    **激酶、受体和抗性基因是三个不同维度。** “抗性基因”首先是遗传功能称谓，“激酶”是生化性质，“NLR”是蛋白家族与结构组织称谓。Pto同时是经典抗性相关基因和蛋白激酶，Prf则是参与该抗性的NLR。三个标签并不互斥，也不规定哪个蛋白必须首先碰到外来信号。遗传学按表型寻找关键位点，分子研究随后才能区分识别、状态调节和信号执行。
+
+    蛋白激酶转移磷酸基团，因而可以改变自身或其他蛋白的状态。自磷酸化描述同类蛋白的磷酸化现象时，还要进一步分清一个分子作用于自身，还是两个分子之间相互作用。后者称为反式磷酸化，对理解Pto后期研究尤其关键，因为它要求考虑复合体组织与分子间距离。一个静态的“Pto—Prf”双圆图很难表达这些层次。
 
 ## 关键年表
 
@@ -48,12 +53,6 @@ Rathjen等1999年比较Pto不同活性状态与Prf依赖，支持Pto相关自发
 由此形成的认识是：Pto与Prf共同组织识别和信号。一个蛋白的催化性质与另一个蛋白的受体性质相互衔接，使系统能把外来干预转化为免疫激活。它与[RPS4-RRS1](RPS4-RRS1.md)一样提示合作的重要性，但两者的结构组成和具体机制不同。
 
 ## 里程碑论文怎样拆解
-
-### 先修：激酶、受体和抗性基因是三个不同维度
-
-“抗性基因”首先是遗传功能称谓，“激酶”是生化性质，“NLR”是蛋白家族与结构组织称谓。Pto同时是经典抗性相关基因和蛋白激酶，Prf则是参与该抗性的NLR。三个标签并不互斥，也不规定哪个蛋白必须首先碰到外来信号。遗传学按表型寻找关键位点，分子研究随后才能区分识别、状态调节和信号执行。
-
-蛋白激酶转移磷酸基团，因而可以改变自身或其他蛋白的状态。自磷酸化描述同类蛋白的磷酸化现象时，还要进一步分清一个分子作用于自身，还是两个分子之间相互作用。后者称为反式磷酸化，对理解Pto后期研究尤其关键，因为它要求考虑复合体组织与分子间距离。一个静态的“Pto—Prf”双圆图很难表达这些层次。
 
 ### 深读一：1993年找到Pto，为什么1996年仍必须找到Prf
 
@@ -115,30 +114,26 @@ Martin与Tanksley等的定位克隆，Salmeron、Oldroyd与Staskawicz等的Prf�
 
 复习时把“接触、催化、激活、抗性”各写一行，再将每篇论文放到最直接支持的一行。若某篇提供跨层证据，就连接相应两行。这种记录方式能防止将物理相互作用当作全部机制，也能体现经典遗传材料对于解释分子实验的重要作用。
 
-## 自测
+## 自测与复习
 
-**1. Pto与外来蛋白能够结合，为什么还要研究Prf？**
+??? question "1. Pto与外来蛋白能够结合，为什么还要研究Prf？"
+    **参考答案：**因为结合只说明信息接触，Prf相关功能说明信息能否转为有效免疫。初始识别与后续激活不能混为一谈。
 
-因为结合只说明信息接触，Prf相关功能说明信息能否转为有效免疫。初始识别与后续激活不能混为一谈。
+??? question "2. 在某材料中加入Pto恢复抗性，是否证明Pto独自足够？"
+    **参考答案：**不是。它证明Pto在该材料已经具有的遗传背景中能恢复缺失功能，背景中的Prf及其他组分仍可能必要。
 
-**2. 在某材料中加入Pto恢复抗性，是否证明Pto独自足够？**
+??? question "3. 2006年的复合体研究比1996年遗传依赖多回答了什么？"
+    **参考答案：**它增加了物理组织层面的证据，支持Pto与Prf处于共同复合体。遗传依赖本身只能说明功能需要，无法确定两者是否直接或紧密相邻。
 
-不是。它证明Pto在该材料已经具有的遗传背景中能恢复缺失功能，背景中的Prf及其他组分仍可能必要。
+??? question "4. 反式磷酸化为什么使Prf的寡聚性质变得重要？"
+    **参考答案：**反式反应需要不同分子发生合适接触。复合体组织因此参与决定激酶之间能否协作，Prf不能只被当成一个与空间关系无关的下游名称。
 
-**3. 2006年的复合体研究比1996年遗传依赖多回答了什么？**
-
-它增加了物理组织层面的证据，支持Pto与Prf处于共同复合体。遗传依赖本身只能说明功能需要，无法确定两者是否直接或紧密相邻。
-
-**4. 反式磷酸化为什么使Prf的寡聚性质变得重要？**
-
-反式反应需要不同分子发生合适接触。复合体组织因此参与决定激酶之间能否协作，Prf不能只被当成一个与空间关系无关的下游名称。
-
-## 原始论文
+## 参考文献
 
 1. Martin GB, Brommonschenkel SH, Chunwongse J, et al. *Map-based cloning of a protein kinase gene conferring disease resistance in tomato.* Science, 1993. [DOI](https://doi.org/10.1126/science.7902614)。
 2. Salmeron JM, Oldroyd GED, Rommens CMT, et al. *Tomato Prf is a member of the leucine-rich repeat class of plant disease resistance genes and lies embedded within the Pto kinase gene cluster.* Cell, 1996. [DOI](https://doi.org/10.1016/S0092-8674(00)80083-5)。
-3. Tang X, Frederick RD, Zhou J, Halterman DA, Jia Y, Martin GB. *Initiation of Plant Disease Resistance by Physical Interaction of AvrPto and Pto Kinase.* Science, 1996. [DOI](https://doi.org/10.1126/science.274.5295.2060)。
-4. Scofield SR, Tobias CM, Rathjen JP, et al. *Molecular Basis of Gene-for-Gene Specificity in Bacterial Speck Disease of Tomato.* Science, 1996. [DOI](https://doi.org/10.1126/science.274.5295.2063)。
+3. Scofield SR, Tobias CM, Rathjen JP, et al. *Molecular Basis of Gene-for-Gene Specificity in Bacterial Speck Disease of Tomato.* Science, 1996. [DOI](https://doi.org/10.1126/science.274.5295.2063)。
+4. Tang X, Frederick RD, Zhou J, Halterman DA, Jia Y, Martin GB. *Initiation of Plant Disease Resistance by Physical Interaction of AvrPto and Pto Kinase.* Science, 1996. [DOI](https://doi.org/10.1126/science.274.5295.2060)。
 5. Rathjen JP, Chang JH, Staskawicz BJ, Michelmore RW. *Constitutively active Pto induces a Prf-dependent hypersensitive response in the absence of avrPto.* The EMBO Journal, 1999. [全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC1171404/)。
 6. Mucyn TS, Clemente A, Andriotis VME, et al. *The Tomato NBARC-LRR Protein Prf Interacts with Pto Kinase in Vivo to Regulate Specific Plant Immunity.* The Plant Cell, 2006. [DOI](https://doi.org/10.1105/tpc.106.044016)。
 7. Ntoukakis V, Balmuth AL, Mucyn TS, Gutierrez JR, Jones AME, Rathjen JP. *The Tomato Prf Complex Is a Molecular Trap for Bacterial Effectors Based on Pto Transphosphorylation.* PLOS Pathogens, 2013. [DOI](https://doi.org/10.1371/journal.ppat.1003123)。

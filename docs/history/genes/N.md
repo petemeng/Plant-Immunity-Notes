@@ -6,6 +6,11 @@
 
 阅读路线是先看1994年分子身份，再看2000年的转录本问题，最后理解EDS1和NRG1为什么进入同一个系统。这里讨论植物免疫研究史及证据，不将识别系统与抗病毒RNA沉默混为一谈：两者可以共同影响结果，但不是同一机制。
 
+!!! info "阅读前先分清：概念与证据坐标"
+    **同样是抵抗RNA病毒，为什么不能把所有机制叫作RNA沉默。** RNA沉默主要围绕RNA的识别、加工及序列互补展开；N这一研究线的起点则是一个遗传上可追踪的宿主受体，以及它对特定病毒相关蛋白活动的响应。病原含有RNA基因组，并不意味着宿主一定直接用N读取RNA。理解这点，才不会把“N是抗病毒基因”误译成“N是降解病毒RNA的酶”。1994年的蛋白结构域鉴定支持受体模型，却没有把识别配体、信息转换和最终抑制过程全部连接起来。
+
+    TIR-NLR也可分层理解。TIR是氨基端信号相关区域；中央核苷酸结合区域与受体状态转换有关；富亮氨酸重复区域参与受体调控及识别系统的组织。一个名称中出现三个结构域，不表示三个部分可以各自独立完成对应任务。后来的EDS1和NRG1研究进一步表明，N的下游还有跨蛋白的信息传递。这里的“胞内受体”描述其工作背景，不等于一个游离蛋白在均一细胞液中单独完成所有步骤。
+
 ## 关键年表
 
 | 年份 | 当时的问题 | 原始论文 |
@@ -46,12 +51,6 @@ Dinesh-Kumar与Baker研究N的不同剪接转录本，发现只保留某一表�
 对于历史叙事，不能直接把2005年的“必要因子”写成当时已经证明的离子通道。其后的结构、生化与电生理研究才逐渐解释辅助NLR的执行功能。可接着阅读[ADR1与NRG1研究史](ADR1-NRG1.md)，理解一个局部研究系统怎样引出普遍问题。
 
 ## 怎样拆解这四篇论文
-
-### 先修：同样是抵抗RNA病毒，为什么不能把所有机制叫作RNA沉默
-
-RNA沉默主要围绕RNA的识别、加工及序列互补展开；N这一研究线的起点则是一个遗传上可追踪的宿主受体，以及它对特定病毒相关蛋白活动的响应。病原含有RNA基因组，并不意味着宿主一定直接用N读取RNA。理解这点，才不会把“N是抗病毒基因”误译成“N是降解病毒RNA的酶”。1994年的蛋白结构域鉴定支持受体模型，却没有把识别配体、信息转换和最终抑制过程全部连接起来。
-
-TIR-NLR也可分层理解。TIR是氨基端信号相关区域；中央核苷酸结合区域与受体状态转换有关；富亮氨酸重复区域参与受体调控及识别系统的组织。一个名称中出现三个结构域，不表示三个部分可以各自独立完成对应任务。后来的EDS1和NRG1研究进一步表明，N的下游还有跨蛋白的信息传递。这里的“胞内受体”描述其工作背景，不等于一个游离蛋白在均一细胞液中单独完成所有步骤。
 
 ### 深读一：1994年的分子身份，怎样接到1996年的跨物种功能
 
@@ -109,31 +108,27 @@ N仍可帮助读者思考：受体活性怎样受到表达形式和环境的共�
 
 复习时可以比较“基因的存在”和“系统能够工作”两句话。后者额外包含表达形式、蛋白积累及伙伴兼容等条件。N研究的连续价值，在于不断揭示这些最初未被写在基因名称里的条件。
 
-## 自测
+## 自测与复习
 
-**1. N含TIR结构域，是否说明植物与动物的免疫通路完全相同？**
+??? question "1. N含TIR结构域，是否说明植物与动物的免疫通路完全相同？"
+    **参考答案：**不是。结构域相似性提供比较线索，完整受体结构、下游伙伴及生理过程仍要分别验证。
 
-不是。结构域相似性提供比较线索，完整受体结构、下游伙伴及生理过程仍要分别验证。
+??? question "2. 只表达一种N转录本未完全恢复抗性，可以直接否定N的身份吗？"
+    **参考答案：**不能。要检查转录本构成、表达调控、蛋白积累及背景伙伴。它说明表达形式可能重要，而非自动推翻基因身份。
 
-**2. 只表达一种N转录本未完全恢复抗性，可以直接否定N的身份吗？**
+??? question "3. N在番茄中具有功能，是否证明N不需要其他宿主蛋白？"
+    **参考答案：**恰好相反，它提示番茄拥有可兼容的宿主组分。跨物种成功支持网络中部分功能保守，不能证明受体自足，更不能无限外推到所有植物。
 
-不能。要检查转录本构成、表达调控、蛋白积累及背景伙伴。它说明表达形式可能重要，而非自动推翻基因身份。
+??? question "4. NRIP1同时与识别相关两方关联，能否直接画成已经解析的三元复合体？"
+    **参考答案：**不能。互作、细胞定位及功能依赖支持桥接模型，但固定化学计量、原子接触和动态装配仍需直接证据。模型图应注明它表达的是解释框架。
 
-**3. N在番茄中具有功能，是否证明N不需要其他宿主蛋白？**
-
-恰好相反，它提示番茄拥有可兼容的宿主组分。跨物种成功支持网络中部分功能保守，不能证明受体自足，更不能无限外推到所有植物。
-
-**4. NRIP1同时与识别相关两方关联，能否直接画成已经解析的三元复合体？**
-
-不能。互作、细胞定位及功能依赖支持桥接模型，但固定化学计量、原子接触和动态装配仍需直接证据。模型图应注明它表达的是解释框架。
-
-## 原始论文
+## 参考文献
 
 1. Whitham S, Dinesh-Kumar SP, Choi D, Hehl R, Corr C, Baker B. *The product of the tobacco mosaic virus resistance gene N: similarity to Toll and the interleukin-1 receptor.* Cell, 1994. [DOI](https://doi.org/10.1016/0092-8674(94)90283-6)。
-2. Dinesh-Kumar SP, Baker BJ. *Alternatively spliced N resistance gene transcripts: their possible role in tobacco mosaic virus resistance.* PNAS, 2000. [DOI](https://doi.org/10.1073/pnas.020367497)。
-3. Peart JR, Cook G, Feys BJ, Parker JE, Baulcombe DC. *An EDS1 orthologue is required for N-mediated resistance against tobacco mosaic virus.* The Plant Journal, 2002. [DOI](https://doi.org/10.1046/j.1365-313X.2002.029005569.x)。
-4. Peart JR, Mestre P, Lu R, Malcuit I, Baulcombe DC. *NRG1, a CC-NB-LRR protein, together with N, a TIR-NB-LRR protein, mediates resistance against tobacco mosaic virus.* Current Biology, 2005. [PubMed](https://pubmed.ncbi.nlm.nih.gov/15916955/)。
-5. Whitham S, McCormick S, Baker B. *The N gene of tobacco confers resistance to tobacco mosaic virus in transgenic tomato.* PNAS, 1996. [DOI](https://doi.org/10.1073/pnas.93.16.8776)。
+2. Whitham S, McCormick S, Baker B. *The N gene of tobacco confers resistance to tobacco mosaic virus in transgenic tomato.* PNAS, 1996. [DOI](https://doi.org/10.1073/pnas.93.16.8776)。
+3. Dinesh-Kumar SP, Baker BJ. *Alternatively spliced N resistance gene transcripts: their possible role in tobacco mosaic virus resistance.* PNAS, 2000. [DOI](https://doi.org/10.1073/pnas.020367497)。
+4. Peart JR, Cook G, Feys BJ, Parker JE, Baulcombe DC. *An EDS1 orthologue is required for N-mediated resistance against tobacco mosaic virus.* The Plant Journal, 2002. [DOI](https://doi.org/10.1046/j.1365-313X.2002.029005569.x)。
+5. Peart JR, Mestre P, Lu R, Malcuit I, Baulcombe DC. *NRG1, a CC-NB-LRR protein, together with N, a TIR-NB-LRR protein, mediates resistance against tobacco mosaic virus.* Current Biology, 2005. [PubMed](https://pubmed.ncbi.nlm.nih.gov/15916955/)。
 6. Caplan JL, Mamillapalli P, Burch-Smith TM, Czymmek K, Dinesh-Kumar SP. *Chloroplastic Protein NRIP1 Mediates Innate Immune Receptor Recognition of a Viral Effector.* Cell, 2008. [DOI](https://doi.org/10.1016/j.cell.2007.12.031)。
 
 <!-- HISTORY READING LINKS -->

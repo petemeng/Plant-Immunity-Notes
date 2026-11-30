@@ -1,20 +1,23 @@
-# Obsidian
+# Obsidian & Editor
 .obsidian/
+.vscode/
 *.bak
 
 # System
 .DS_Store
 Thumbs.db
 
-# Temporary
+# Temporary & Python
 *.tmp
+*.zip
+__pycache__/
+*.pyc
 
-# Quarto build output
+# Legacy Quarto build output
 book/_book/
 book/.quarto/
 book/images/
 
-# MkDocs build output
+# MkDocs & Offline Book build output
 site/
 build/
-__pycache__/

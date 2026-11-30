@@ -99,33 +99,29 @@ Le Roux等则进一步把受体WRKY域的化学状态、DNA关联与RPS4依赖�
 
 一个有用的复习练习是暂时盖住最终模型，按年份写出当时还不知道的事情。2002年不清楚附加域的意义，2009年仍需解释合作方式，2014年仍需连接识别信息。这样读历史，能够保留真正的发现过程，而不把每篇论文读成结论早已确定的验证。
 
-## 自测
+## 自测与复习
 
-**1. 两个基因在染色体上相邻，能证明它们组成配对受体吗？**
+??? question "1. 两个基因在染色体上相邻，能证明它们组成配对受体吗？"
+    **参考答案：**不能。相邻支持共同演化或共同调控的猜想，配对功能还需遗传依赖、恢复实验及蛋白关系等证据。
 
-不能。相邻支持共同演化或共同调控的猜想，配对功能还需遗传依赖、恢复实验及蛋白关系等证据。
+??? question "2. 为什么“整合结构域”有时比“整合诱饵”更谨慎？"
+    **参考答案：**前者描述可确认的蛋白构成，后者还隐含功能与演化判断。只有证明识别角色及与原始宿主功能的关系后，才能进一步讨论诱饵解释。
 
-**2. 为什么“整合结构域”有时比“整合诱饵”更谨慎？**
+??? question "3. RRS1-S也可显示相应互作信号，为什么这对机制研究有价值？"
+    **参考答案：**因为它提示物理关联不足以完整预测抗性，必须继续检查受体状态、配对成员和信号转换。阴阳性组合的差异帮助排除“结合即激活”的简单模型。
 
-前者描述可确认的蛋白构成，后者还隐含功能与演化判断。只有证明识别角色及与原始宿主功能的关系后，才能进一步讨论诱饵解释。
+??? question "4. 2014年TIR结构能否直接当作全长RPS4—RRS1活化复合体结构？"
+    **参考答案：**不能。该研究给出结构域接触的直接依据，完整受体还有其他结构域和状态变化。局部功能界面的实证不能替代完整装配的直接解析。
 
-**3. RRS1-S也可显示相应互作信号，为什么这对机制研究有价值？**
+## 参考文献
 
-因为它提示物理关联不足以完整预测抗性，必须继续检查受体状态、配对成员和信号转换。阴阳性组合的差异帮助排除“结合即激活”的简单模型。
-
-**4. 2014年TIR结构能否直接当作全长RPS4—RRS1活化复合体结构？**
-
-不能。该研究给出结构域接触的直接依据，完整受体还有其他结构域和状态变化。局部功能界面的实证不能替代完整装配的直接解析。
-
-## 原始论文
-
-1. Deslandes L, Olivier J, Theulières F, et al. *Resistance to Ralstonia solanacearum in Arabidopsis thaliana is conferred by the recessive RRS1-R gene, a member of a novel family of resistance genes.* PNAS, 2002. [DOI](https://doi.org/10.1073/pnas.032485099)。
-2. Narusaka M, Shirasu K, Noutoshi Y, et al. *RRS1 and RPS4 provide a dual Resistance-gene system against fungal and bacterial pathogens.* The Plant Journal, 2009. [DOI](https://doi.org/10.1111/j.1365-313X.2009.03949.x)。
-3. Williams SJ, Sohn KH, Wan L, et al. *Structural basis for assembly and function of a heterodimeric plant immune receptor.* Science, 2014. [DOI](https://doi.org/10.1126/science.1247357)。
-4. Sarris PF, Duxbury Z, Huh SU, et al. *A Plant Immune Receptor Detects Pathogen Effectors that Target WRKY Transcription Factors.* Cell, 2015. [DOI](https://doi.org/10.1016/j.cell.2015.04.024)。
-5. Le Roux C, Huet G, Jauneau A, et al. *A Receptor Pair with an Integrated Decoy Converts Pathogen Disabling of Transcription Factors to Immunity.* Cell, 2015. [DOI](https://doi.org/10.1016/j.cell.2015.04.025)。
-6. Gassmann W, Hinsch ME, Staskawicz BJ. *The Arabidopsis RPS4 bacterial-resistance gene is a member of the TIR-NBS-LRR family of disease-resistance genes.* The Plant Journal, 1999. [PubMed](https://pubmed.ncbi.nlm.nih.gov/10571887/)。
-7. Deslandes L, Olivier J, Peeters N, et al. *Physical interaction between RRS1-R, a protein conferring resistance to bacterial wilt, and PopP2, a type III effector targeted to the plant nucleus.* PNAS, 2003. [DOI](https://doi.org/10.1073/pnas.1230660100)。
+1. Gassmann W, Hinsch ME, Staskawicz BJ. *The Arabidopsis RPS4 bacterial-resistance gene is a member of the TIR-NBS-LRR family of disease-resistance genes.* The Plant Journal, 1999. [PubMed](https://pubmed.ncbi.nlm.nih.gov/10571887/)。
+2. Deslandes L, Olivier J, Theulières F, et al. *Resistance to Ralstonia solanacearum in Arabidopsis thaliana is conferred by the recessive RRS1-R gene, a member of a novel family of resistance genes.* PNAS, 2002. [DOI](https://doi.org/10.1073/pnas.032485099)。
+3. Deslandes L, Olivier J, Peeters N, et al. *Physical interaction between RRS1-R, a protein conferring resistance to bacterial wilt, and PopP2, a type III effector targeted to the plant nucleus.* PNAS, 2003. [DOI](https://doi.org/10.1073/pnas.1230660100)。
+4. Narusaka M, Shirasu K, Noutoshi Y, et al. *RRS1 and RPS4 provide a dual Resistance-gene system against fungal and bacterial pathogens.* The Plant Journal, 2009. [DOI](https://doi.org/10.1111/j.1365-313X.2009.03949.x)。
+5. Williams SJ, Sohn KH, Wan L, et al. *Structural basis for assembly and function of a heterodimeric plant immune receptor.* Science, 2014. [DOI](https://doi.org/10.1126/science.1247357)。
+6. Le Roux C, Huet G, Jauneau A, et al. *A Receptor Pair with an Integrated Decoy Converts Pathogen Disabling of Transcription Factors to Immunity.* Cell, 2015. [DOI](https://doi.org/10.1016/j.cell.2015.04.025)。
+7. Sarris PF, Duxbury Z, Huh SU, et al. *A Plant Immune Receptor Detects Pathogen Effectors that Target WRKY Transcription Factors.* Cell, 2015. [DOI](https://doi.org/10.1016/j.cell.2015.04.024)。
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

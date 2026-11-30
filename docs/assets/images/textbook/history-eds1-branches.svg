@@ -31,6 +31,6 @@
 <text x="532" y="674" font-size="27" fill="#315d97" text-anchor="middle" class="heading">NRG1家族</text>
 <text x="36" y="746" font-size="20" fill="#50655e" text-anchor="start" class="body">分工有偏向，但不能简化为“一个只管抗性，另一个只管死亡”。</text>
 <text x="36" y="777" font-size="20" fill="#50655e" text-anchor="start" class="body">具体家族成员、植物背景及其他输入，需要回到原论文判断。</text>
-<text x="36" y="823" font-size="20" fill="#50655e" text-anchor="start" class="body">原创概念图；EDS1–PAD4与EDS1–SAG101是不同复合体。</text>
+<text x="36" y="823" font-size="20" fill="#50655e" text-anchor="start" class="body">方法学边界提示：EDS1–PAD4与EDS1–SAG101是不同复合体。</text>
 <text x="36" y="852" font-size="20" fill="#50655e" text-anchor="start" class="body">本图未将三种EDS1家族蛋白画成一个固定三聚体。</text>
 </svg>

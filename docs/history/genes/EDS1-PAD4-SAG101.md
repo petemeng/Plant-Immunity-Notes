@@ -6,6 +6,13 @@ EDS1、PAD4、SAG101是三个相关但不同的蛋白。拟南芥中，EDS1分�
 
 它们的历史展示了一个特别长的解释跨度：研究者先知道这些蛋白对抗性不可缺少，再知道它们需要结伴，最后才找到它们读取的内源小分子信号。本篇学习目标是理解遗传位置、结构相似性与生化功能为何不能彼此替代。
 
+!!! info "阅读前先分清：概念与证据坐标"
+    **这一模块究竟连接哪两种信号。** 上游的TIR是某些NLR受体的氨基端结构域，也存在于一些非完整NLR蛋白中。活化的TIR可以参与核苷酸相关化学反应；因此“上游受体已识别”到“下游开始工作”之间，不一定只靠蛋白逐个接触，还可以经由细胞内部的小分子完成。第二信使是由细胞内过程产生、再由其他组分读取的信号分子，不能与最初的外界识别线索混为一谈。
+
+    下游的ADR1与NRG1属于辅助NLR家族。它们和上游感知型TNL同属NLR大类，分工却不同：上游感知型受体决定某些输入是否被识别，辅助家族参与将已经建立的信号转成细胞反应。EDS1二聚体位于两者之间，承担读取特定小分子并建立相应辅助受体联系的作用。这里的“下游”是一种功能关系，不代表它们始终在细胞里排成一条永久相连的蛋白链。
+
+    EDS1、PAD4和SAG101的蛋白结构也有两层。氨基端保留α/β水解酶样折叠，羧基端具有称为EP的螺旋区域。2013年结构研究提示，二聚体形成使这些区域构成新的相互作用表面。理解结构域分工，比把整条蛋白笼统叫“脂肪酶”更能解释后来的信号受体角色（Wagner等，2013）。
+
 ## 关键年表
 
 | 年份 | 认识推进 | 原始研究 |
@@ -61,14 +68,6 @@ Huang等研究的pRib-AMP和pRib-ADP，即含磷酸核糖的腺苷酸相关分�
 尚待深入的问题包括：不同细胞中的信号产生与清除如何平衡，复合体的数量如何影响阈值，以及相似模块为什么在不同谱系中保留或缺失。它们要求从静态结构回到组织环境与演化背景。
 
 这条线索由Falk、Jirage、Feys、Parker及多位合作者长期推进，并与Lapin、Sun、Huang、Jia、Song等研究者和Chai、Chang等合作团队汇合。应按具体论文与贡献讨论，不能将多年遗传学基础和后期结构化学解释归为某一位研究者独自完成。
-
-## 先修补充：这一模块究竟连接哪两种信号
-
-上游的TIR是某些NLR受体的氨基端结构域，也存在于一些非完整NLR蛋白中。活化的TIR可以参与核苷酸相关化学反应；因此“上游受体已识别”到“下游开始工作”之间，不一定只靠蛋白逐个接触，还可以经由细胞内部的小分子完成。第二信使是由细胞内过程产生、再由其他组分读取的信号分子，不能与最初的外界识别线索混为一谈。
-
-下游的ADR1与NRG1属于辅助NLR家族。它们和上游感知型TNL同属NLR大类，分工却不同：上游感知型受体决定某些输入是否被识别，辅助家族参与将已经建立的信号转成细胞反应。EDS1二聚体位于两者之间，承担读取特定小分子并建立相应辅助受体联系的作用。这里的“下游”是一种功能关系，不代表它们始终在细胞里排成一条永久相连的蛋白链。
-
-EDS1、PAD4和SAG101的蛋白结构也有两层。氨基端保留α/β水解酶样折叠，羧基端具有称为EP的螺旋区域。2013年结构研究提示，二聚体形成使这些区域构成新的相互作用表面。理解结构域分工，比把整条蛋白笼统叫“脂肪酶”更能解释后来的信号受体角色（Wagner等，2013）。
 
 ## 深读一：2001年为何说EDS1与PAD4既合作又不同
 
@@ -131,35 +130,31 @@ Huang等将pRib-AMP及pRib-ADP与EDS1—PAD4联系；Jia等则将ADPr-ATP和di-A
 
 还可把不同物种的结果分别画图，先保留差异，再寻找共同点。若一开始就把所有物种并入一张统一通路图，冗余成员、缺失组分与输出差异容易被隐藏。共同机制应由比较后抽取，而不是在比较前作为前提。
 
-## 自测
+## 自测与复习
 
-**1. 为什么“脂肪酶样蛋白”不等于“免疫中发挥脂肪酶作用”？**
+??? question "1. 为什么“脂肪酶样蛋白”不等于“免疫中发挥脂肪酶作用”？"
+    **参考答案：**因为前者来自序列或结构相似性，后者需要催化底物、产物与生理作用证据。EDS1历史说明生化功能必须单独验证。
 
-因为前者来自序列或结构相似性，后者需要催化底物、产物与生理作用证据。EDS1历史说明生化功能必须单独验证。
+??? question "2. EDS1、PAD4与SAG101都重要，是否应画成固定三聚体？"
+    **参考答案：**不应。经典模块是EDS1分别与PAD4或SAG101形成二聚体。共享组分与同时存在于同一固定复合体是不同命题。
 
-**2. EDS1、PAD4与SAG101都重要，是否应画成固定三聚体？**
+??? question "3. 2013年EDS1—SAG101晶体结构与EDS1—PAD4结构模型，证据地位是否相同？"
+    **参考答案：**不相同。前者由实测结构直接约束，后者由已有结构与相关信息推导，需要其他证据检验。后来获得的新结构可以增强模型，但不能倒写成当年已经直接测得。
 
-不应。经典模块是EDS1分别与PAD4或SAG101形成二聚体。共享组分与同时存在于同一固定复合体是不同命题。
+??? question "4. 两个复合体共享EDS1，为什么还能读取不同信号并联系不同辅助NLR？"
+    **参考答案：**因为识别界面与构象变化由整个异源二聚体共同决定。PAD4或SAG101改变了接收与输出的具体组合，共享一个成员并不消除这种组合特异性。
 
-**3. 2013年EDS1—SAG101晶体结构与EDS1—PAD4结构模型，证据地位是否相同？**
-
-不相同。前者由实测结构直接约束，后者由已有结构与相关信息推导，需要其他证据检验。后来获得的新结构可以增强模型，但不能倒写成当年已经直接测得。
-
-**4. 两个复合体共享EDS1，为什么还能读取不同信号并联系不同辅助NLR？**
-
-因为识别界面与构象变化由整个异源二聚体共同决定。PAD4或SAG101改变了接收与输出的具体组合，共享一个成员并不消除这种组合特异性。
-
-## 原始论文
+## 参考文献
 
 1. Falk A, Feys BJ, Frost LN, Jones JDG, Daniels MJ, Parker JE. *EDS1, an essential component of R gene-mediated disease resistance in Arabidopsis has homology to eukaryotic lipases.* PNAS, 1999. [DOI](https://doi.org/10.1073/pnas.96.6.3292)。
 2. Jirage D, Tootle TL, Reuber TL, Frost LN, Feys BJ, Parker JE, Ausubel FM, Glazebrook J. *Arabidopsis thaliana PAD4 encodes a lipase-like gene that is important for salicylic acid signaling.* PNAS, 1999. [DOI](https://doi.org/10.1073/pnas.96.23.13583)。
-3. Feys BJ, Wiermer M, Bhat RA, et al. *Arabidopsis SENESCENCE-ASSOCIATED GENE101 Stabilizes and Signals within an ENHANCED DISEASE SUSCEPTIBILITY1 Complex in Plant Innate Immunity.* The Plant Cell, 2005. [DOI](https://doi.org/10.1105/tpc.105.033910)。
-4. Lapin D, Kovacova V, Sun X, et al. *A Coevolved EDS1-SAG101-NRG1 Module Mediates Cell Death Signaling by TIR-Domain Immune Receptors.* The Plant Cell, 2019. [DOI](https://doi.org/10.1105/tpc.19.00118)。
-5. Sun X, Lapin D, Feehan JM, et al. *Pathogen effector recognition-dependent association of NRG1 with EDS1 and SAG101 in TNL receptor immunity.* Nature Communications, 2021. [PubMed](https://pubmed.ncbi.nlm.nih.gov/34099661/)。
-6. Huang S, Jia A, Song W, et al. *Identification and receptor mechanism of TIR-catalyzed small molecules in plant immunity.* Science, 2022. [DOI](https://doi.org/10.1126/science.abq3297)。
-7. Jia A, Huang S, Song W, et al. *TIR-catalyzed ADP-ribosylation reactions produce signaling molecules for plant immunity.* Science, 2022. [DOI](https://doi.org/10.1126/science.abq8180)。
-8. Feys BJ, Moisan LJ, Newman MA, Parker JE. *Direct interaction between the Arabidopsis disease resistance signaling proteins, EDS1 and PAD4.* The EMBO Journal, 2001. [DOI](https://doi.org/10.1093/emboj/20.19.5400)。
-9. Wagner S, Stuttmann J, Rietz S, et al. *Structural Basis for Signaling by Exclusive EDS1 Heteromeric Complexes with SAG101 or PAD4 in Plant Innate Immunity.* Cell Host & Microbe, 2013. [DOI](https://doi.org/10.1016/j.chom.2013.11.006)。
+3. Feys BJ, Moisan LJ, Newman MA, Parker JE. *Direct interaction between the Arabidopsis disease resistance signaling proteins, EDS1 and PAD4.* The EMBO Journal, 2001. [DOI](https://doi.org/10.1093/emboj/20.19.5400)。
+4. Feys BJ, Wiermer M, Bhat RA, et al. *Arabidopsis SENESCENCE-ASSOCIATED GENE101 Stabilizes and Signals within an ENHANCED DISEASE SUSCEPTIBILITY1 Complex in Plant Innate Immunity.* The Plant Cell, 2005. [DOI](https://doi.org/10.1105/tpc.105.033910)。
+5. Wagner S, Stuttmann J, Rietz S, et al. *Structural Basis for Signaling by Exclusive EDS1 Heteromeric Complexes with SAG101 or PAD4 in Plant Innate Immunity.* Cell Host & Microbe, 2013. [DOI](https://doi.org/10.1016/j.chom.2013.11.006)。
+6. Lapin D, Kovacova V, Sun X, et al. *A Coevolved EDS1-SAG101-NRG1 Module Mediates Cell Death Signaling by TIR-Domain Immune Receptors.* The Plant Cell, 2019. [DOI](https://doi.org/10.1105/tpc.19.00118)。
+7. Sun X, Lapin D, Feehan JM, et al. *Pathogen effector recognition-dependent association of NRG1 with EDS1 and SAG101 in TNL receptor immunity.* Nature Communications, 2021. [PubMed](https://pubmed.ncbi.nlm.nih.gov/34099661/)。
+8. Huang S, Jia A, Song W, et al. *Identification and receptor mechanism of TIR-catalyzed small molecules in plant immunity.* Science, 2022. [DOI](https://doi.org/10.1126/science.abq3297)。
+9. Jia A, Huang S, Song W, et al. *TIR-catalyzed ADP-ribosylation reactions produce signaling molecules for plant immunity.* Science, 2022. [DOI](https://doi.org/10.1126/science.abq8180)。
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

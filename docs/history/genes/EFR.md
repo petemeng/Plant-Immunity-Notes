@@ -99,33 +99,28 @@ EFR的研究史连接三种专业：模式识别的生物化学、受体生物�
 
 最初配体与受体工作包含Kunze、Zipfel、Chinchilla、Boller、Felix等研究者的连续贡献；后来的受体成熟工作以及跨科研究汇集Jones、Thomma、Molina、Staskawicz等团队和多名主要作者。2010年论文的意义来自跨体系合作，应保留Lacombe等主要实验作者的署名，不应浓缩成单个课题组的独立成果。
 
-## 自测
+## 自测与复习
 
-**1. 两个突变体都表现为elf18诱导ROS下降，能认为它们位于同一信号步骤吗？**
+??? question "1. 两个突变体都表现为elf18诱导ROS下降，能认为它们位于同一信号步骤吗？"
+    **参考答案：**不能。一个可能缺乏成熟EFR，另一个可能破坏受体之后的信号。相同末端表型不等于同一分子原因，必须结合蛋白积累、位置和其他响应。
 
-解析：不能。一个可能缺乏成熟EFR，另一个可能破坏受体之后的信号。相同末端表型不等于同一分子原因，必须结合蛋白积累、位置和其他响应。
+??? question "2. EFR能够在异源植物中工作，是否说明这些植物原先没有免疫？"
+    **参考答案：**不是。它说明新增的识别入口能利用已有的部分分子系统。原植物拥有其他感知和防御能力；变化的是特定输入范围。
 
-**2. EFR能够在异源植物中工作，是否说明这些植物原先没有免疫？**
+??? question "3. EFR蛋白在细胞中增加，却仍主要停留在内质网，能否据此判定感知已恢复？"
+    **参考答案：**不能。胞外配体识别需要功能性受体到达合适位置。蛋白量上升、成熟成功和膜表面识别是不同状态；2009年的研究正是把这些状态分开，解释了部分免疫缺陷。
 
-解析：不是。它说明新增的识别入口能利用已有的部分分子系统。原植物拥有其他感知和防御能力；变化的是特定输入范围。
+??? question "4. elf18与flg22激活许多相同基因，为什么仍需要两种受体？"
+    **参考答案：**不同输入可以提供互补的外界线索，而后续借用部分共同的防御程序。相似输出并不说明配体结合位点相同；2006年的结合、遗传和异源识别证据共同建立了这一分工。
 
-**3. EFR蛋白在细胞中增加，却仍主要停留在内质网，能否据此判定感知已恢复？**
+## 参考文献
 
-解析：不能。胞外配体识别需要功能性受体到达合适位置。蛋白量上升、成熟成功和膜表面识别是不同状态；2009年的研究正是把这些状态分开，解释了部分免疫缺陷。
-
-**4. elf18与flg22激活许多相同基因，为什么仍需要两种受体？**
-
-解析：不同输入可以提供互补的外界线索，而后续借用部分共同的防御程序。相似输出并不说明配体结合位点相同；2006年的结合、遗传和异源识别证据共同建立了这一分工。
-
-## 原始论文与推荐阅读
-
-- Kunze G et al. *The N terminus of bacterial elongation factor Tu elicits innate immunity in Arabidopsis plants.* The Plant Cell, 2004;16:3496–3507. [DOI](https://doi.org/10.1105/tpc.104.026765)。配体发现。
-- Lacombe S et al. *Interfamily transfer of a plant pattern-recognition receptor confers broad-spectrum bacterial resistance.* Nature Biotechnology, 2010;28:365–369. [DOI](https://doi.org/10.1038/nbt.1613)。整株功能与适用范围。
-- Nekrasov V et al. *Control of the pattern-recognition receptor EFR by an ER protein complex in plant immunity.* EMBO Journal, 2009;28:3428–3438. [DOI](https://doi.org/10.1038/emboj.2009.262)。受体成熟。
-- Zipfel C et al. *Perception of the bacterial PAMP EF-Tu by the receptor EFR restricts Agrobacterium-mediated transformation.* Cell, 2006;125:749–760. [DOI](https://doi.org/10.1016/j.cell.2006.03.037)。受体身份与必要性。
-
-- Li J, Zhao-Hui C, Batoux M, et al. *Specific ER quality control components required for biogenesis of the plant innate immune receptor EFR.* PNAS, 2009;106:15973–15978. [DOI](https://doi.org/10.1073/pnas.0905532106)。糖蛋白质量控制与受体生物发生。
-- Schwessinger B, Roux M, Kadota Y, et al. *Phosphorylation-dependent differential regulation of plant growth, cell death, and innate immunity by the regulatory receptor-like kinase BAK1.* PLoS Genetics, 2011;7:e1002046. [DOI](https://doi.org/10.1371/journal.pgen.1002046)。共同受体的通路分工。
+1. Kunze G et al. *The N terminus of bacterial elongation factor Tu elicits innate immunity in Arabidopsis plants.* The Plant Cell, 2004;16:3496–3507. [DOI](https://doi.org/10.1105/tpc.104.026765)。配体发现。
+2. Zipfel C et al. *Perception of the bacterial PAMP EF-Tu by the receptor EFR restricts Agrobacterium-mediated transformation.* Cell, 2006;125:749–760. [DOI](https://doi.org/10.1016/j.cell.2006.03.037)。受体身份与必要性。
+3. Li J, Zhao-Hui C, Batoux M, et al. *Specific ER quality control components required for biogenesis of the plant innate immune receptor EFR.* PNAS, 2009;106:15973–15978. [DOI](https://doi.org/10.1073/pnas.0905532106)。糖蛋白质量控制与受体生物发生。
+4. Nekrasov V et al. *Control of the pattern-recognition receptor EFR by an ER protein complex in plant immunity.* EMBO Journal, 2009;28:3428–3438. [DOI](https://doi.org/10.1038/emboj.2009.262)。受体成熟。
+5. Lacombe S et al. *Interfamily transfer of a plant pattern-recognition receptor confers broad-spectrum bacterial resistance.* Nature Biotechnology, 2010;28:365–369. [DOI](https://doi.org/10.1038/nbt.1613)。整株功能与适用范围。
+6. Schwessinger B, Roux M, Kadota Y, et al. *Phosphorylation-dependent differential regulation of plant growth, cell death, and innate immunity by the regulatory receptor-like kinase BAK1.* PLoS Genetics, 2011;7:e1002046. [DOI](https://doi.org/10.1371/journal.pgen.1002046)。共同受体的通路分工。
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

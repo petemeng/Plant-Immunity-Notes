@@ -5,11 +5,9 @@ on:
     branches: ["main", "master"]
     paths:
       - "docs/**"
+      - "data/**"
       - "mkdocs.yml"
-      - "scripts/check_paper_figures.py"
-      - "CLAUDE.md"
-      - "Templates/**"
-      - "素材库/**"
+      - "scripts/**"
       - ".github/workflows/deploy.yml"
   workflow_dispatch:
 
@@ -40,6 +38,7 @@ jobs:
 
       - name: Build site
         run: |
+          python scripts/build_history_catalog.py --check
           python scripts/check_paper_figures.py
           mkdocs build --strict
 

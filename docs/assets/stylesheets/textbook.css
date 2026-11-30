@@ -1,49 +1,387 @@
-/* Shared reading styles for both legacy HTML and new Markdown chapters. */
-.md-typeset { font-family: var(--font-serif), "Microsoft YaHei", serif; font-size: .83rem; line-height: 1.9; color: var(--color-text); }
-.md-typeset h1, .md-typeset h2, .md-typeset h3 { color: var(--color-primary); font-weight: 600; line-height: 1.45; }
-.md-typeset h2 { margin-top: 2em; border-bottom: 1px solid #dae1d9; padding-bottom: .35em; }
-.md-typeset p { margin: .8em 0 1.15em; }
-.md-typeset table:not([class]) { font-family: var(--font-sans), "Microsoft YaHei", sans-serif; font-size: .72rem; }
-.md-typeset table:not([class]) th { background: #1a472a; color: white; }
-.md-typeset blockquote { border-left: .2rem solid #528064; background: #edf3eb; padding: .65rem 1rem; }
-.md-typeset .learning-guide { background: #edf3eb; border-left: 4px solid #467354; border-radius: 6px; padding: 1rem 1.25rem; margin: 1.5rem 0; }
-.md-typeset .learning-guide h2 { margin-top: 0; }
-.md-typeset .chapter-review { border-top: 2px solid #467354; margin-top: 2rem; }
-.md-typeset details { border: 1px solid #cad7c9; border-radius: 6px; padding: .7rem 1rem; margin: .7rem 0 1rem; background: #fafcf9; }
-.md-typeset summary { cursor: pointer; font-family: var(--font-sans); font-weight: 600; color: #31543b; }
-.md-typeset img { max-width: 100%; height: auto; }
-.md-typeset .paper-figure-open { display: block; width: 100%; margin: 1rem 0; padding: .5rem; border: 1px solid #cad7c9; border-radius: 6px; background: white; cursor: zoom-in; text-align: center; }
-.md-typeset .paper-figure-open:focus-visible { outline: 3px solid #31543b; outline-offset: 3px; }
-.paper-viewer { width: min(1400px, 96vw); max-width: 96vw; height: 94vh; max-height: 94vh; padding: 0; border: 1px solid #7d9c82; border-radius: 8px; color: #24382b; background: white; }
-.paper-viewer[open] { display: flex; flex-direction: column; }
-.paper-viewer::backdrop { background: #102218c9; }
-.paper-viewer-toolbar { display: flex; gap: .4rem; align-items: center; flex-wrap: wrap; flex-shrink: 0; padding: .6rem; background: #edf3eb; font: 14px/1.5 "Microsoft YaHei", sans-serif; }
-.paper-viewer-toolbar button { padding: .4rem .6rem; border: 1px solid #7d9c82; border-radius: 4px; background: white; cursor: pointer; color: #24382b; font: inherit; }
-.paper-viewer-toolbar button:focus-visible { outline: 3px solid #31543b; }
-.paper-viewer-toolbar [data-action="close"] { margin-left: auto; }
-.paper-viewer-caption { flex-shrink: 0; margin: 0; padding: .5rem .8rem; font: 13px/1.6 "Microsoft YaHei", sans-serif; }
-.paper-viewer-canvas { flex: 1; min-height: 0; overflow: auto; padding: 12px; background: #f1f2f0; overscroll-behavior: contain; }
-.paper-viewer-canvas img { display: block; max-width: none; height: auto; background: white; }
-.md-typeset .history-tools { background: #edf3eb; border: 1px solid #cad7c9; border-radius: 8px; padding: 1rem; margin: 1.5rem 0; }
-.md-typeset .history-tools label { display: block; font-weight: 600; margin-bottom: .4rem; }
-.md-typeset .history-tools input { width: 100%; padding: .6rem .7rem; background: white; color: #24382b; border: 1px solid #7d9c82; border-radius: 5px; font: inherit; }
-.md-typeset .history-tools input:focus-visible { outline: 2px solid #31543b; outline-offset: 2px; }
-.md-typeset .history-tools p { margin: .5rem 0 0; font-size: .72rem; }
-.md-typeset .history-tools[hidden], .md-typeset tr[hidden] { display: none !important; }
-@media (max-width: 600px) {
-  .md-typeset { font-size: .82rem; }
-  .md-typeset .page-wrapper { padding-left: 0; padding-right: 0; font-size: .82rem; }
-  .md-typeset .learning-guide { padding: .8rem; }
+/* ==========================================================================
+   《植物免疫学》v2.0 现代学术教材排版系统（全面兼容原生 Markdown 与深浅双色模式）
+   ========================================================================== */
+
+:root,
+[data-md-color-scheme="default"] {
+  --book-primary: #1a472a;
+  --book-accent: #2d7a4f;
+  --book-accent-soft: #eaf4ec;
+  --book-surface: #faf9f6;
+  --book-card: #ffffff;
+  --book-border: #d5ded4;
+  --book-text: #222b24;
+  --book-muted: #556659;
+  --book-table-head: #1a472a;
+  --book-table-hover: #f3f7f3;
+  --book-cognition-bg: #fdf8eb;
+  --book-cognition-border: #d49b17;
+  --book-milestone-bg: #edf6f0;
+  --book-milestone-border: #2d7a4f;
+  --book-question-bg: #f6eff9;
+  --book-question-border: #7b1fa2;
+  --font-serif: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif;
+  --font-sans: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Source Code Pro", Consolas, monospace;
 }
+
+[data-md-color-scheme="slate"] {
+  --book-primary: #81c995;
+  --book-accent: #5bb974;
+  --book-accent-soft: rgba(91, 185, 116, 0.14);
+  --book-surface: #181c19;
+  --book-card: #202622;
+  --book-border: #344038;
+  --book-text: #e4ebe5;
+  --book-muted: #a3b3a7;
+  --book-table-head: #244b32;
+  --book-table-hover: rgba(129, 201, 149, 0.08);
+  --book-cognition-bg: rgba(212, 155, 23, 0.12);
+  --book-cognition-border: #e5b546;
+  --book-milestone-bg: rgba(45, 122, 79, 0.16);
+  --book-milestone-border: #5bb974;
+  --book-question-bg: rgba(168, 98, 201, 0.14);
+  --book-question-border: #ba68c8;
+}
+
+[data-md-color-scheme="default"] body {
+  background-color: var(--book-surface);
+}
+
+.md-typeset {
+  font-family: var(--font-serif);
+  font-size: 0.84rem;
+  line-height: 1.88;
+  color: var(--book-text);
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4 {
+  font-family: var(--font-sans);
+  color: var(--book-primary);
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+}
+
+.md-typeset h1 {
+  font-size: 1.72rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 3px solid var(--book-primary);
+  margin-bottom: 1.2rem;
+}
+
+.md-typeset h2 {
+  font-size: 1.24rem;
+  margin-top: 2.3rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--book-border);
+}
+
+.md-typeset h3 {
+  font-size: 1.02rem;
+  margin-top: 1.6rem;
+}
+
+.md-typeset p {
+  margin: 0.78em 0 1.08em;
+}
+
+.md-typeset code {
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+}
+
+/* 章节副标题导语块 */
+.md-typeset blockquote {
+  border-left: 4px solid var(--book-accent);
+  background: var(--book-accent-soft);
+  padding: 0.7rem 1.1rem;
+  border-radius: 0 6px 6px 0;
+  color: var(--book-text);
+}
+
+/* 响应式学术表格 */
+.md-typeset table:not([class]) {
+  display: block;
+  overflow-x: auto;
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  line-height: 1.55;
+  margin: 1.2rem 0 1.5rem;
+  border-radius: 6px;
+}
+
+.md-typeset table:not([class]) th {
+  background: var(--book-table-head);
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.6rem 0.85rem;
+  white-space: nowrap;
+}
+
+.md-typeset table:not([class]) td {
+  padding: 0.55rem 0.85rem;
+  border-bottom: 1px solid var(--book-border);
+  vertical-align: top;
+}
+
+.md-typeset table:not([class]) tbody tr:hover {
+  background: var(--book-table-hover);
+}
+
+/* 原生 Admonition / Details 教材化视觉定制 */
+.md-typeset .admonition,
+.md-typeset details {
+  font-family: var(--font-sans);
+  font-size: 0.79rem;
+  line-height: 1.72;
+  border-radius: 6px;
+  border-width: 0 0 0 4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  margin: 1.25rem 0;
+}
+
+.md-typeset .admonition.abstract,
+.md-typeset details.abstract {
+  background: var(--book-accent-soft);
+  border-left-color: var(--book-accent);
+}
+
+.md-typeset .admonition.info,
+.md-typeset details.info,
+.md-typeset .admonition.warning,
+.md-typeset details.warning {
+  background: var(--book-cognition-bg);
+  border-left-color: var(--book-cognition-border);
+}
+
+.md-typeset .admonition.tip,
+.md-typeset details.tip,
+.md-typeset .admonition.example,
+.md-typeset details.example {
+  background: var(--book-milestone-bg);
+  border-left-color: var(--book-milestone-border);
+}
+
+.md-typeset .admonition.question,
+.md-typeset details.question {
+  background: var(--book-question-bg);
+  border-left-color: var(--book-question-border);
+}
+
+.md-typeset summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* 教材插图与论文原图展示框 */
+.md-typeset img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.md-typeset img[src$=".svg"] {
+  display: block;
+  margin: 1.2rem auto 0.5rem;
+  padding: 0.75rem;
+  background: #ffffff;
+  border: 1px solid var(--book-border);
+  border-radius: 8px;
+}
+
+[data-md-color-scheme="slate"] .md-typeset img[src$=".svg"] {
+  background: #f8faf8;
+  border-color: #3a4a3f;
+}
+
+.md-typeset .paper-figure-open {
+  display: block;
+  width: 100%;
+  margin: 1.1rem 0 0.5rem;
+  padding: 0.6rem;
+  border: 1px solid var(--book-border);
+  border-radius: 8px;
+  background: #ffffff;
+  cursor: zoom-in;
+  text-align: center;
+}
+
+.md-typeset .paper-figure-open:focus-visible {
+  outline: 3px solid var(--book-accent);
+  outline-offset: 3px;
+}
+
+/* 原图高清放大灯箱 */
+.paper-viewer {
+  width: min(1400px, 96vw);
+  max-width: 96vw;
+  height: 94vh;
+  max-height: 94vh;
+  padding: 0;
+  border: 1px solid #7d9c82;
+  border-radius: 8px;
+  color: #24382b;
+  background: #ffffff;
+}
+
+.paper-viewer[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.paper-viewer::backdrop {
+  background: rgba(16, 34, 24, 0.8);
+}
+
+.paper-viewer-toolbar {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+  padding: 0.6rem;
+  background: #edf3eb;
+  font: 14px/1.5 var(--font-sans);
+}
+
+.paper-viewer-toolbar button {
+  padding: 0.4rem 0.65rem;
+  border: 1px solid #7d9c82;
+  border-radius: 4px;
+  background: #ffffff;
+  cursor: pointer;
+  color: #24382b;
+  font: inherit;
+}
+
+.paper-viewer-toolbar [data-action="close"] {
+  margin-left: auto;
+}
+
+.paper-viewer-caption {
+  flex-shrink: 0;
+  margin: 0;
+  padding: 0.5rem 0.8rem;
+  font: 13px/1.6 var(--font-sans);
+}
+
+.paper-viewer-canvas {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 12px;
+  background: #f1f2f0;
+  overscroll-behavior: contain;
+}
+
+.paper-viewer-canvas img {
+  display: block;
+  max-width: none;
+  height: auto;
+  background: #ffffff;
+}
+
+/* 科学史筛选工具条 */
+.md-typeset .history-tools {
+  background: var(--book-accent-soft);
+  border: 1px solid var(--book-border);
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1.5rem 0;
+  font-family: var(--font-sans);
+}
+
+.md-typeset .history-tools label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.md-typeset .history-tools input {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  background: var(--book-card);
+  color: var(--book-text);
+  border: 1px solid var(--book-border);
+  border-radius: 5px;
+  font: inherit;
+}
+
+.md-typeset .history-tools p {
+  margin: 0.5rem 0 0;
+  font-size: 0.74rem;
+  color: var(--book-muted);
+}
+
+.md-typeset .history-tools[hidden],
+.md-typeset tr[hidden] {
+  display: none !important;
+}
+
+/* 保持桌面端左右双栏可见 */
+@media screen and (min-width: 60em) {
+  .md-sidebar--primary {
+    display: block !important;
+  }
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--secondary {
+    display: block !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .md-typeset {
+    font-size: 0.83rem;
+  }
+  .md-typeset h1 {
+    font-size: 1.4rem;
+  }
+  .md-typeset table:not([class]) {
+    font-size: 0.74rem;
+  }
+}
+
 @media print {
-  .paper-viewer { display: none !important; }
-  .md-typeset .paper-figure-open { border: 0; padding: 0; }
-  .history-tools { display: none !important; }
-  .md-typeset tr[hidden] { display: table-row !important; }
-  .md-header, .md-tabs, .md-sidebar, .md-footer, .md-top, .md-content__button { display: none !important; }
-  .md-typeset { font-size: 10.5pt; line-height: 1.7; }
-  .md-typeset .page-wrapper { max-width: none; padding: 0; font-size: inherit; }
-  .md-typeset h2, .md-typeset h3 { break-after: avoid; }
-  .md-typeset .figure, .md-typeset tr { break-inside: avoid; }
-  .md-typeset a { color: inherit; }
+  .paper-viewer,
+  .history-tools,
+  .md-header,
+  .md-tabs,
+  .md-sidebar,
+  .md-footer,
+  .md-top,
+  .md-content__button {
+    display: none !important;
+  }
+  .md-typeset .paper-figure-open {
+    border: 0;
+    padding: 0;
+  }
+  .md-typeset tr[hidden] {
+    display: table-row !important;
+  }
+  .md-typeset {
+    font-size: 10.5pt;
+    line-height: 1.72;
+    color: #000;
+  }
+  .md-typeset h2,
+  .md-typeset h3 {
+    break-after: avoid;
+  }
+  .md-typeset tr,
+  .md-typeset img {
+    break-inside: avoid;
+  }
+  .md-typeset a {
+    color: inherit;
+    text-decoration: none;
+  }
 }

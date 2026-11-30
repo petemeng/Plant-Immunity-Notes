@@ -1,5 +1,5 @@
 site_name: 植物免疫学
-site_description: 从基础概念到机制与证据——适合初学者的植物免疫学习书稿
+site_description: 从细胞边界、分子机器到生态演化与抗病工程——现代植物免疫学系统教材（v2.1）
 site_author: Peter
 site_url: https://petemeng.github.io/Plant-Immunity-Notes/
 repo_url: https://github.com/petemeng/Plant-Immunity-Notes
@@ -9,6 +9,21 @@ theme:
   name: material
   language: zh
   font: false
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: 切换至深色护眼模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: 切换至浅色纸本模式
   features:
     - navigation.tabs
     - navigation.sections
@@ -16,6 +31,7 @@ theme:
     - navigation.footer
     - content.code.copy
     - search.highlight
+    - search.suggest
 
 plugins:
   - search
@@ -23,158 +39,148 @@ plugins:
 markdown_extensions:
   - admonition
   - attr_list
+  - def_list
   - footnotes
   - md_in_html
   - tables
+  - pymdownx.caret
+  - pymdownx.tilde
+  - pymdownx.details
+  - pymdownx.superfences
   - toc:
       permalink: true
-  - pymdownx.superfences:
-      custom_fences:
-        - name: mermaid
-          class: mermaid
-          format: !!python/name:pymdownx.superfences.fence_code_format
+      slugify: !!python/object/apply:pymdownx.slugs.slugify {kwds: {case: lower}}
 
 extra_css:
-  - assets/stylesheets/book-chapter.v2.css
   - assets/stylesheets/textbook.css
 
 extra_javascript:
-  - assets/javascripts/chapter-toc.v2.js
   - assets/javascripts/history-catalog.js
   - assets/javascripts/paper-figures.js
-  - https://unpkg.com/mermaid@10/dist/mermaid.min.js
 
 extra:
-  book_revision: '2026 年 11 月 25 日'
+  book_revision: '2026 年 11 月 30 日（v2.1）'
 
 nav:
-  - 从这里开始:
+  - 导学与总览:
       - 前言与全书导览: index.md
-      - 学习路线与知识地图: learning/学习路线与知识地图.md
+      - 学习路线、教材与公开课导读: learning/学习路线与知识地图.md
       - 九维框架与拓展地图: learning/植物免疫九维框架与拓展地图.md
-      - 病理基础与侵染循环: learning/病理基础与侵染循环.md
-      - 拟南芥模式系统贯穿案例: learning/拟南芥模式系统贯穿案例.md
-      - 教材、综述与公开课导读: learning/教材综述与公开课导读.md
-      - 研究史系列导览: history/index.md
-      - 跨主题发现年表: history/timeline.md
-      - 研究史资料与署名: history/sources-and-attribution.md
-      - ch00 细胞与分子基础: learning/ch00-细胞与分子基础.md
-  - Part 1 免疫骨架:
-      - ch01 植物免疫全景: part1-免疫骨架/ch01-植物免疫全景.md
-      - ch02 PTI与ETI的关系演变: part1-免疫骨架/ch02-PTI与ETI的关系演变.md
-  - Part 2 分子机制:
-      - ch03 受体与信号转导: part2-分子机制/ch03-受体与信号转导.md
-      - ch04 NLR与抗病小体: part2-分子机制/ch04-NLR与抗病小体.md
-      - ch05 激素信号网络: part2-分子机制/ch05-激素信号网络.md
-      - ch06 免疫的进化: part2-分子机制/ch06-免疫的进化.md
-  - Part 3 攻防博弈:
-      - ch07 效应子的攻击策略: part3-攻防博弈/ch07-效应子的攻击策略.md
-      - ch08 植物的识别智慧: part3-攻防博弈/ch08-植物的识别智慧.md
-      - ch09 病原体宿主协同进化: part3-攻防博弈/ch09-病原体宿主协同进化.md
-  - Part 4 交叉前沿:
-      - ch10 植物微生物组与免疫: part4-交叉前沿/ch10-植物微生物组与免疫.md
-      - ch11 免疫与发育的权衡: part4-交叉前沿/ch11-免疫与发育的权衡.md
-      - ch12 环境因子与免疫: part4-交叉前沿/ch12-环境因子与免疫.md
-      - ch13 非编码RNA与免疫调控: part4-交叉前沿/ch13-非编码RNA与免疫调控.md
-      - 昆虫、线虫、寄生植物与挥发信号: part4-交叉前沿/昆虫寄生植物与挥发信号.md
-  - Part 5 转化与展望:
-      - ch14 从基础到抗病育种: part5-转化与展望/ch14-从基础到抗病育种.md
-      - ch15 微生物组工程与生物防治: part5-转化与展望/ch15-微生物组工程与生物防治.md
-      - ch16 未解决的问题与未来方向: part5-转化与展望/ch16-未解决的问题与未来方向.md
-      - 抗病工程案例与应用证据: part5-转化与展望/抗病工程案例与应用证据.md
-  - Part 6 专题与研读:
-      - ch17 屏障与化学防御: part6-专题与研读/ch17-屏障与化学防御.md
-      - ch18 系统免疫与防御预激: part6-专题与研读/ch18-系统免疫与防御预激.md
-      - ch19 根部免疫与共生边界: part6-专题与研读/ch19-根部免疫与共生边界.md
-      - ch20 如何阅读植物免疫证据: part6-专题与研读/ch20-如何阅读植物免疫证据.md
-      - 免疫输出与细胞空间协作: part6-专题与研读/免疫输出与细胞空间协作.md
-  - Part 7 研究技术与实验逻辑:
-      - 从真实论文原图开始: part7-研究技术与实验逻辑/index.md
-      - ch21 蛋白质相互作用：Co-IP、Y2H等: part7-研究技术与实验逻辑/ch21-蛋白质相互作用研究技术.md
-      - ch22 表达、定位与转录调控: part7-研究技术与实验逻辑/ch22-表达定位与转录调控研究技术.md
-      - ch23 遗传学与免疫表型: part7-研究技术与实验逻辑/ch23-遗传学与免疫表型研究技术.md
-      - 钙信号、HR与电解质渗漏原图: part7-研究技术与实验逻辑/钙信号与细胞死亡原图研读.md
-      - 原图来源与使用说明: part7-研究技术与实验逻辑/原图来源与使用说明.md
-  - Part 8 免疫与微生物:
-      - 专题导览: part8-免疫与微生物/index.md
-      - ch24 免疫如何塑造微生物群落: part8-免疫与微生物/ch24-免疫如何塑造微生物群落.md
-      - ch25 共生识别与免疫协调: part8-免疫与微生物/ch25-共生识别与免疫协调.md
-      - ch26 有益微生物与诱导抗性: part8-免疫与微生物/ch26-有益微生物与诱导抗性.md
-      - ch27 微生物组研究的证据与因果: part8-免疫与微生物/ch27-微生物组研究的证据与因果.md
+  - 第一篇 病理舞台与免疫骨架:
+      - Ch00 细胞分子与侵染基础: part1-病理舞台与免疫骨架/ch00-细胞分子与侵染基础.md
+      - Ch01 植物免疫全景: part1-病理舞台与免疫骨架/ch01-植物免疫全景.md
+      - Ch02 PTI与ETI协同网络: part1-病理舞台与免疫骨架/ch02-PTI与ETI协同网络.md
+  - 第二篇 组织边界与表面感知:
+      - Ch03 物理与化学防线: part2-组织边界与表面感知/ch03-物理与化学防线.md
+      - Ch04 表面模式识别与早期信号: part2-组织边界与表面感知/ch04-表面模式识别与早期信号.md
+  - 第三篇 胞内识别与全株协调:
+      - Ch05 NLR受体与抗病小体: part3-胞内识别与全株协调/ch05-NLR受体与抗病小体.md
+      - Ch06 免疫激素网络: part3-胞内识别与全株协调/ch06-免疫激素网络.md
+      - Ch07 细胞空间协作与死亡控制: part3-胞内识别与全株协调/ch07-细胞空间协作与死亡控制.md
+      - Ch08 系统免疫与防御预激: part3-胞内识别与全株协调/ch08-系统免疫与防御预激.md
+  - 第四篇 攻防博弈与多元对手:
+      - Ch09 效应子的攻击策略: part4-攻防博弈与多元对手/ch09-效应子的攻击策略.md
+      - Ch10 植物的识别智慧: part4-攻防博弈与多元对手/ch10-植物的识别智慧.md
+      - Ch11 非编码RNA与抗病毒免疫: part4-攻防博弈与多元对手/ch11-非编码RNA与抗病毒免疫.md
+      - Ch12 昆虫、线虫、寄生植物与挥发信号: part4-攻防博弈与多元对手/ch12-昆虫线虫寄生植物与挥发信号.md
+  - 第五篇 根系共生与环境生态:
+      - Ch13 根部免疫与内皮层边界: part5-根系共生与环境生态/ch13-根部免疫与内皮层边界.md
+      - Ch14 共生识别与免疫协调: part5-根系共生与环境生态/ch14-共生识别与免疫协调.md
+      - Ch15 微生物组稳态与诱导抗性: part5-根系共生与环境生态/ch15-微生物组稳态与诱导抗性.md
+      - Ch16 免疫与发育的权衡: part5-根系共生与环境生态/ch16-免疫与发育的权衡.md
+      - Ch17 环境因子与免疫: part5-根系共生与环境生态/ch17-环境因子与免疫.md
+  - 第六篇 演化动力学:
+      - Ch18 免疫系统的起源与演化: part6-演化动力学/ch18-免疫系统的起源与演化.md
+      - Ch19 病原体宿主协同进化: part6-演化动力学/ch19-病原体宿主协同进化.md
+  - 第七篇 实验逻辑与研究技术:
+      - 从真实论文原图开始: part7-实验逻辑与研究技术/index.md
+      - Ch20 免疫证据与因果推断: part7-实验逻辑与研究技术/ch20-免疫证据与因果推断.md
+      - Ch21 蛋白质相互作用研究技术: part7-实验逻辑与研究技术/ch21-蛋白质相互作用研究技术.md
+      - Ch22 表达定位与转录调控研究技术: part7-实验逻辑与研究技术/ch22-表达定位与转录调控研究技术.md
+      - Ch23 遗传学与免疫表型研究技术: part7-实验逻辑与研究技术/ch23-遗传学与免疫表型研究技术.md
+      - 原图来源与使用说明: part7-实验逻辑与研究技术/原图来源与使用说明.md
+  - 第八篇 抗病工程与未来展望:
+      - Ch24 从基础到抗病育种: part8-抗病工程与未来展望/ch24-从基础到抗病育种.md
+      - Ch25 微生物组工程与生物防治: part8-抗病工程与未来展望/ch25-微生物组工程与生物防治.md
+      - Ch26 未解决的问题与未来方向: part8-抗病工程与未来展望/ch26-未解决的问题与未来方向.md
   # BEGIN HISTORY CATALOG
-  - 经典基因研究史:
-      - 系列目录: history/genes/index.md
-      - 细胞表面识别与早期信号:
-          - FLS2: history/genes/FLS2.md
-          - EFR: history/genes/EFR.md
-          - BAK1 / SERK3: history/genes/BAK1.md
-          - CERK1与LYK5: history/genes/CERK1-LYK5.md
-          - SOBIR1: history/genes/SOBIR1.md
-          - BIK1: history/genes/BIK1.md
-          - RBOHD: history/genes/RBOHD.md
-          - MPK3与MPK6: history/genes/MPK3-MPK6.md
-          - PEPR1与PEPR2: history/genes/PEPR1-PEPR2.md
-          - CPK5: history/genes/CPK5.md
-          - FLS3: history/genes/FLS3.md
-          - RLP23: history/genes/RLP23.md
-      - 细胞内识别与信号:
-          - RPM1与RPS2: history/genes/RPM1-RPS2.md
-          - RIN4: history/genes/RIN4.md
-          - RPS4与RRS1: history/genes/RPS4-RRS1.md
-          - EDS1、PAD4与SAG101: history/genes/EDS1-PAD4-SAG101.md
-          - ADR1与NRG1家族: history/genes/ADR1-NRG1.md
-          - ZAR1: history/genes/ZAR1.md
-      - 激素、转录与系统免疫:
-          - NPR1: history/genes/NPR1.md
-          - ICS1 / SID2、EDS5与PBS3: history/genes/ICS1-EDS5-PBS3.md
-          - ALD1与FMO1: history/genes/ALD1-FMO1.md
-          - SARD1与CBP60g: history/genes/SARD1-CBP60g.md
-          - WRKY33: history/genes/WRKY33.md
-          - COI1、JAZ与MYC2: history/genes/COI1-JAZ-MYC2.md
-      - 作物经典抗性与易感性:
-          - 烟草N: history/genes/N.md
-          - 番茄Cf-9: history/genes/Cf9.md
-          - 番茄Pto与Prf: history/genes/Pto-Prf.md
-          - 水稻XA21: history/genes/XA21.md
-          - 水稻Pi-ta: history/genes/Pi-ta.md
-          - MLO: history/genes/MLO.md
-          - 小麦Lr34: history/genes/Lr34.md
-          - DMR6: history/genes/DMR6.md
-  - 课题组研究脉络:
-      - 系列目录: history/labs/index.md
-      - 模式识别与信号网络:
-          - Thomas Boller: history/labs/Boller.md
-          - Georg Felix: history/labs/Felix.md
-          - Cyril Zipfel: history/labs/Zipfel.md
-          - 周俭民 / Jian-Min Zhou: history/labs/Zhou-Jianmin.md
-          - 何平 / Ping He: history/labs/He-Ping.md
-          - 单立波 / Libo Shan: history/labs/Shan-Libo.md
-          - Jen Sheen: history/labs/Sheen.md
-      - 细胞内免疫与结构机制:
-          - Jeffery L. Dangl: history/labs/Dangl.md
-          - Jonathan D. G. Jones: history/labs/Jones.md
-          - Jane E. Parker: history/labs/Parker.md
-          - 柴继杰 / Jijie Chai: history/labs/Chai-Jijie.md
-          - Peter N. Dodds: history/labs/Dodds.md
-          - Sophien Kamoun: history/labs/Kamoun.md
-          - Barbara Baker: history/labs/Baker.md
-      - 系统免疫、代谢与生态:
-          - 董欣年 / Xinnian Dong: history/labs/Dong-Xinnian.md
-          - 李昕 / Xin Li: history/labs/Li-Xin.md
-          - 张跃林 / Yuelin Zhang: history/labs/Zhang-Yuelin.md
-          - Corné M. J. Pieterse: history/labs/Pieterse.md
-          - Paul Schulze-Lefert: history/labs/Schulze-Lefert.md
-          - 何胜阳 / Sheng-Yang He: history/labs/He-Shengyang.md
-          - Frederick M. Ausubel: history/labs/Ausubel.md
-      - 作物互作与抗性:
-          - Pamela C. Ronald: history/labs/Ronald.md
-          - Brian J. Staskawicz: history/labs/Staskawicz.md
-          - Gregory B. Martin: history/labs/Martin.md
-          - 窦道龙 / Daolong Dou: history/labs/Dou-Daolong.md
-      - RNA与跨界相互作用:
-          - 马文勃 / Wenbo Ma: history/labs/Ma-Wenbo.md
-          - 金海翎 / Hailing Jin: history/labs/Jin-Hailing.md
-          - 戚益军 / Yijun Qi: history/labs/Qi-Yijun.md
+  - 科学史附册:
+      - 导览与配对阅读: history/index.md
+      - 跨主题发现年表: history/timeline.md
+      - 资料与署名规则: history/sources-and-attribution.md
+      - 经典基因研究史 (32篇):
+          - 系列目录: history/genes/index.md
+          - 细胞表面识别与早期信号:
+              - FLS2: history/genes/FLS2.md
+              - EFR: history/genes/EFR.md
+              - BAK1 / SERK3: history/genes/BAK1.md
+              - CERK1与LYK5: history/genes/CERK1-LYK5.md
+              - SOBIR1: history/genes/SOBIR1.md
+              - BIK1: history/genes/BIK1.md
+              - RBOHD: history/genes/RBOHD.md
+              - MPK3与MPK6: history/genes/MPK3-MPK6.md
+              - PEPR1与PEPR2: history/genes/PEPR1-PEPR2.md
+              - CPK5: history/genes/CPK5.md
+              - FLS3: history/genes/FLS3.md
+              - RLP23: history/genes/RLP23.md
+          - 细胞内识别与信号:
+              - RPM1与RPS2: history/genes/RPM1-RPS2.md
+              - RIN4: history/genes/RIN4.md
+              - RPS4与RRS1: history/genes/RPS4-RRS1.md
+              - EDS1、PAD4与SAG101: history/genes/EDS1-PAD4-SAG101.md
+              - ADR1与NRG1家族: history/genes/ADR1-NRG1.md
+              - ZAR1: history/genes/ZAR1.md
+          - 激素、转录与系统免疫:
+              - NPR1: history/genes/NPR1.md
+              - ICS1 / SID2、EDS5与PBS3: history/genes/ICS1-EDS5-PBS3.md
+              - ALD1与FMO1: history/genes/ALD1-FMO1.md
+              - SARD1与CBP60g: history/genes/SARD1-CBP60g.md
+              - WRKY33: history/genes/WRKY33.md
+              - COI1、JAZ与MYC2: history/genes/COI1-JAZ-MYC2.md
+          - 作物经典抗性与易感性:
+              - 烟草N: history/genes/N.md
+              - 番茄Cf-9: history/genes/Cf9.md
+              - 番茄Pto与Prf: history/genes/Pto-Prf.md
+              - 水稻XA21: history/genes/XA21.md
+              - 水稻Pi-ta: history/genes/Pi-ta.md
+              - MLO: history/genes/MLO.md
+              - 小麦Lr34: history/genes/Lr34.md
+              - DMR6: history/genes/DMR6.md
+      - 课题组研究脉络 (28篇):
+          - 系列目录: history/labs/index.md
+          - 模式识别与信号网络:
+              - Thomas Boller: history/labs/Boller.md
+              - Georg Felix: history/labs/Felix.md
+              - Cyril Zipfel: history/labs/Zipfel.md
+              - 周俭民 / Jian-Min Zhou: history/labs/Zhou-Jianmin.md
+              - 何平 / Ping He: history/labs/He-Ping.md
+              - 单立波 / Libo Shan: history/labs/Shan-Libo.md
+              - Jen Sheen: history/labs/Sheen.md
+          - 细胞内免疫与结构机制:
+              - Jeffery L. Dangl: history/labs/Dangl.md
+              - Jonathan D. G. Jones: history/labs/Jones.md
+              - Jane E. Parker: history/labs/Parker.md
+              - 柴继杰 / Jijie Chai: history/labs/Chai-Jijie.md
+              - Peter N. Dodds: history/labs/Dodds.md
+              - Sophien Kamoun: history/labs/Kamoun.md
+              - Barbara Baker: history/labs/Baker.md
+          - 系统免疫、代谢与生态:
+              - 董欣年 / Xinnian Dong: history/labs/Dong-Xinnian.md
+              - 李昕 / Xin Li: history/labs/Li-Xin.md
+              - 张跃林 / Yuelin Zhang: history/labs/Zhang-Yuelin.md
+              - Corné M. J. Pieterse: history/labs/Pieterse.md
+              - Paul Schulze-Lefert: history/labs/Schulze-Lefert.md
+              - 何胜阳 / Sheng-Yang He: history/labs/He-Shengyang.md
+              - Frederick M. Ausubel: history/labs/Ausubel.md
+          - 作物互作与抗性:
+              - Pamela C. Ronald: history/labs/Ronald.md
+              - Brian J. Staskawicz: history/labs/Staskawicz.md
+              - Gregory B. Martin: history/labs/Martin.md
+              - 窦道龙 / Daolong Dou: history/labs/Dou-Daolong.md
+          - RNA与跨界相互作用:
+              - 马文勃 / Wenbo Ma: history/labs/Ma-Wenbo.md
+              - 金海翎 / Hailing Jin: history/labs/Jin-Hailing.md
+              - 戚益军 / Yijun Qi: history/labs/Qi-Yijun.md
   # END HISTORY CATALOG
   - 附录与复习:
       - 术语表: appendix/术语表.md

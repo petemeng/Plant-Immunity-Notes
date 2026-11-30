@@ -96,32 +96,28 @@ RIN4完整性变化很好解释RPS2，但不足以解释RPM1的两种经典输�
 
 复习时可把两条路线分别写成一句话：RPS2从选择性缺陷进入遗传定位，再连接宿主完整性；RPM1从双重特异性进入共同宿主状态。这样的并排记录，比只记住受体和外来因子的配对，更能看出不同研究问题怎样汇合成一个新解释。
 
-## 自测
+## 自测与复习
 
-**1. 一个受体能响应两个外来因子，能否直接证明它监视共同宿主靶标？**
+??? question "1. 一个受体能响应两个外来因子，能否直接证明它监视共同宿主靶标？"
+    **参考答案：**不能。这只是让共同宿主改变成为有吸引力的假说；仍需宿主中间因子的遗传、关联与状态变化证据。双重特异性也可能来自直接结合的不同界面。
 
-不能。这只是让共同宿主改变成为有吸引力的假说；仍需宿主中间因子的遗传、关联与状态变化证据。双重特异性也可能来自直接结合的不同界面。
+??? question "2. 为什么RIN4变化在缺少RPS2功能时仍发生很有解释力？"
+    **参考答案：**因为它有助于把RIN4变化放在RPS2信号启动之前，削弱“只是免疫反应的后果”的解释。但时间与依赖关系仍应和其他功能证据结合。
 
-**2. 为什么RIN4变化在缺少RPS2功能时仍发生很有解释力？**
+??? question "3. RPS2基因互补恢复抗性，是否说明RPS2蛋白不需要任何伙伴？"
+    **参考答案：**不是。互补发生在具有其他细胞组分的植物中，证明候选基因能解释该遗传缺陷；它并不等于只用单个蛋白完成了全部生化重构。
 
-因为它有助于把RIN4变化放在RPS2信号启动之前，削弱“只是免疫反应的后果”的解释。但时间与依赖关系仍应和其他功能证据结合。
+??? question "4. 为什么RIN4磷酸化与RIN4完整性丧失必须分开描述？"
+    **参考答案：**因为它们代表不同分子信息。RPM1与RPS2共享关联对象，却并非对同一种状态变化作重复反应；区分状态与数量才能解释两种识别系统的不同特异性。
 
-**3. RPS2基因互补恢复抗性，是否说明RPS2蛋白不需要任何伙伴？**
-
-不是。互补发生在具有其他细胞组分的植物中，证明候选基因能解释该遗传缺陷；它并不等于只用单个蛋白完成了全部生化重构。
-
-**4. 为什么RIN4磷酸化与RIN4完整性丧失必须分开描述？**
-
-因为它们代表不同分子信息。RPM1与RPS2共享关联对象，却并非对同一种状态变化作重复反应；区分状态与数量才能解释两种识别系统的不同特异性。
-
-## 原始论文与阅读顺序
+## 参考文献
 
 1. Kunkel BN, Bent AF, Dahlbeck D, Innes RW, Staskawicz BJ. *RPS2, an Arabidopsis disease resistance locus specifying recognition of Pseudomonas syringae strains expressing the avirulence gene avrRpt2.* The Plant Cell, 1993. [DOI](https://doi.org/10.1105/tpc.5.8.865)。先读表型逻辑。
-2. Mindrinos M, Katagiri F, Yu GL, Ausubel FM. *The A. thaliana disease resistance gene RPS2 encodes a protein containing a nucleotide-binding site and leucine-rich repeats.* Cell, 1994. [DOI](https://doi.org/10.1016/0092-8674(94)90282-8)。再读身份确认。
-3. Grant MR, Godiard L, Straube E, et al. *Structure of the Arabidopsis RPM1 gene enabling dual specificity disease resistance.* Science, 1995. [DOI](https://doi.org/10.1126/science.7638602)。理解双重特异性。
-4. Mackey D, Holt BF III, Wiig A, Dangl JL. *RIN4 interacts with Pseudomonas syringae type III effector molecules and is required for RPM1-mediated resistance in Arabidopsis.* Cell, 2002. [DOI](https://doi.org/10.1016/S0092-8674(02)00661-X)。识别宿主中间环节。
-5. Axtell MJ, Staskawicz BJ. *Initiation of RPS2-specified disease resistance in Arabidopsis is coupled to the AvrRpt2-directed elimination of RIN4.* Cell, 2003. [DOI](https://doi.org/10.1016/S0092-8674(03)00036-9)。重点读因果方向。
-6. Bent AF, Kunkel BN, Dahlbeck D, et al. *RPS2 of Arabidopsis thaliana: a leucine-rich repeat class of plant disease resistance genes.* Science, 1994. [PubMed](https://pubmed.ncbi.nlm.nih.gov/8091210/)。与Mindrinos等并读的独立克隆研究。
+2. Bent AF, Kunkel BN, Dahlbeck D, et al. *RPS2 of Arabidopsis thaliana: a leucine-rich repeat class of plant disease resistance genes.* Science, 1994. [PubMed](https://pubmed.ncbi.nlm.nih.gov/8091210/)。与Mindrinos等并读的独立克隆研究。
+3. Mindrinos M, Katagiri F, Yu GL, Ausubel FM. *The A. thaliana disease resistance gene RPS2 encodes a protein containing a nucleotide-binding site and leucine-rich repeats.* Cell, 1994. [DOI](https://doi.org/10.1016/0092-8674(94)90282-8)。再读身份确认。
+4. Grant MR, Godiard L, Straube E, et al. *Structure of the Arabidopsis RPM1 gene enabling dual specificity disease resistance.* Science, 1995. [DOI](https://doi.org/10.1126/science.7638602)。理解双重特异性。
+5. Mackey D, Holt BF III, Wiig A, Dangl JL. *RIN4 interacts with Pseudomonas syringae type III effector molecules and is required for RPM1-mediated resistance in Arabidopsis.* Cell, 2002. [DOI](https://doi.org/10.1016/S0092-8674(02)00661-X)。识别宿主中间环节。
+6. Axtell MJ, Staskawicz BJ. *Initiation of RPS2-specified disease resistance in Arabidopsis is coupled to the AvrRpt2-directed elimination of RIN4.* Cell, 2003. [DOI](https://doi.org/10.1016/S0092-8674(03)00036-9)。重点读因果方向。
 7. Mackey D, Belkhadir Y, Alonso JM, Ecker JR, Dangl JL. *Arabidopsis RIN4 is a target of the type III virulence effector AvrRpt2 and modulates RPS2-mediated resistance.* Cell, 2003. [DOI](https://doi.org/10.1016/S0092-8674(03)00040-0)。
 8. Chung EH, da Cunha L, Wu AJ, et al. *Specific threonine phosphorylation of a host target by two unrelated type III effectors activates a host innate immune receptor in plants.* Cell Host & Microbe, 2011. [DOI](https://doi.org/10.1016/j.chom.2011.01.009)。
 

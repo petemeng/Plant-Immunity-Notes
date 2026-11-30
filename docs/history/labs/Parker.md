@@ -69,13 +69,13 @@ EDS1的名称来自遗传表型，而不是化学功能。找到一个增强感�
 
 ## 结构如何改变“类脂肪酶复合体”的解释？
 
-在复合体结构清楚之前，空间分工已经构成另一条重要线索。García等2010年分析EDS1的核内与胞质活动，支持它能够在两种空间之间往返；核内EDS1与防御表达重编程相联系，胞质部分也对完整抗性及限制局部细胞死亡有贡献[10]。因此，不能把EDS1理解为一个只在固定位置工作的单向连接件。
+在复合体结构清楚之前，空间分工已经构成另一条重要线索。García等2010年分析EDS1的核内与胞质活动，支持它能够在两种空间之间往返；核内EDS1与防御表达重编程相联系，胞质部分也对完整抗性及限制局部细胞死亡有贡献[4]。因此，不能把EDS1理解为一个只在固定位置工作的单向连接件。
 
 这个结果使伙伴问题又多了一个维度：相同的蛋白总量，可以分配在不同空间；两个材料总量接近，也可能具有不同的有效信号组织。核内功能尤其容易被误读为“EDS1是普通DNA结合转录因子”，但定位与转录影响本身并不证明它独立识别启动子。更合理的模型是EDS1相关复合体在特定空间连接到表达控制和其他防御活动。
 
 这条空间线索与后来的分支模型互补，却不能直接等同。不能简单规定PAD4只能在核内、SAG101只能在胞质，也不能把每一种空间状态与一个最终表型永久绑定。2010年的贡献，是证明完整反应需要协调分布，而不是为全部EDS1家族成员划出不可改变的工作地点。后来的结构和小分子机制，必须与这种细胞层面的动态要求相容。
 
-Wagner等2013年的研究解析EDS1–SAG101结构，并结合对EDS1–PAD4的分析，支持EDS1形成分别包含SAG101或PAD4的异二聚体[7]。这不是把三个名字同时圈进一个永远固定的三聚体。伙伴关系具有选择性，各种异二聚体由相应蛋白界面建立。
+Wagner等2013年的研究解析EDS1–SAG101结构，并结合对EDS1–PAD4的分析，支持EDS1形成分别包含SAG101或PAD4的异二聚体[5]。这不是把三个名字同时圈进一个永远固定的三聚体。伙伴关系具有选择性，各种异二聚体由相应蛋白界面建立。
 
 从结构上看，N端具有类水解酶折叠，C端具有被称为EP的区域；二聚使这些部分共同形成新的表面关系。功能分析支持其免疫作用不必依赖一个经典脂肪酶催化模型。因此，原来吸引研究者注意的“像脂肪酶”，后来帮助理解的是蛋白框架如何组织伙伴，而不是简单指定一种脂质底物。
 
@@ -83,7 +83,7 @@ Wagner等2013年的研究解析EDS1–SAG101结构，并结合对EDS1–PAD4的�
 
 ## 第二项证据深读：2019年为什么需要同时比较伙伴、物种与输出？
 
-Lapin等将EDS1–SAG101与NRG1辅助NLR联系起来，分析其在TIR类受体免疫中的作用[4]。与EDS1–PAD4–ADR1相关功能对照，结果支持存在不同但能够协作的分支。在所研究体系中，SAG101–NRG1相关模块对细胞死亡尤其重要，PAD4–ADR1相关作用则更突出地联系防御表达与抗性能力。
+Lapin等将EDS1–SAG101与NRG1辅助NLR联系起来，分析其在TIR类受体免疫中的作用[6]。与EDS1–PAD4–ADR1相关功能对照，结果支持存在不同但能够协作的分支。在所研究体系中，SAG101–NRG1相关模块对细胞死亡尤其重要，PAD4–ADR1相关作用则更突出地联系防御表达与抗性能力。
 
 这里的“更突出”十分重要。抗性和死亡不是可以互相替代的读数；一个分支在另一个分支存在时表现较弱，并不说明它没有贡献。去掉某些功能后，原先被掩盖的贡献才可能显现。因此，这项研究不是发现一个只负责死亡、另一个只负责活着抗病的绝对二分系统，而是建立分工与补偿的遗传约束。
 
@@ -95,7 +95,7 @@ Lapin等将EDS1–SAG101与NRG1辅助NLR联系起来，分析其在TIR类受体�
 
 TIR酶活的发现解释了受体激活怎样产生化学变化；EDS1遗传学则长期说明哪些下游元件重要。两段知识之间原本有一处空白：上游生成的什么东西，能够改变EDS1异二聚体与辅助NLR的关系？仅测出NAD消耗，不能回答这个问题，因为底物减少和具体信号产生不是同一个机制。
 
-Huang等将pRib-AMP、pRib-ADP与EDS1–PAD4相联系，支持这些分子作为配体引起相关构象变化，并促进与ADR1-L1的联系[6]。Jia等同期研究则把ADPr-ATP、di-ADPR与EDS1–SAG101及NRG1A相关联系连接[9]。二者共同支持一个分流模型：不同化学信息由不同EDS1异二聚体读取，再接向不同辅助NLR模块。
+Huang等将pRib-AMP、pRib-ADP与EDS1–PAD4相联系，支持这些分子作为配体引起相关构象变化，并促进与ADR1-L1的联系[9]。Jia等同期研究则把ADPr-ATP、di-ADPR与EDS1–SAG101及NRG1A相关联系连接[10]。二者共同支持一个分流模型：不同化学信息由不同EDS1异二聚体读取，再接向不同辅助NLR模块。
 
 这个模型有三个连续但不能省略的角色。TIR相关催化负责产生信息，EDS1异二聚体负责读取并转换信息，辅助NLR参与更下游的执行。并不是EDS1自己同时完成所有识别与通道活动，也不是辅助NLR只因为名称带NLR就必须像上游传感NLR一样直接识别相同外源蛋白。
 
@@ -103,7 +103,7 @@ Huang等将pRib-AMP、pRib-ADP与EDS1–PAD4相联系，支持这些分子作为
 
 ## 表面受体为什么也会调用EDS1–PAD4–ADR1？
 
-Pruitt等2021年的研究以RLP23相关免疫为重要体系[5]。RLP23是细胞表面的受体样蛋白，其自身不具有典型受体激酶的完整胞质激酶区。相关激酶SOBIR1与该受体过程相连，论文进一步把它与EDS1、PAD4及ADR1的联系放到膜内侧信号组织中讨论。
+Pruitt等2021年的研究以RLP23相关免疫为重要体系[7]。RLP23是细胞表面的受体样蛋白，其自身不具有典型受体激酶的完整胞质激酶区。相关激酶SOBIR1与该受体过程相连，论文进一步把它与EDS1、PAD4及ADR1的联系放到膜内侧信号组织中讨论。
 
 这项工作让过去主要由TNL研究建立的节点，进入表面识别之后的通路。具体模型是某些表面受体能够接向EDS1–PAD4–ADR1这一防御节点，而不是“RLP23因此变成TNL”，更不是“所有PRR都自动由同一个小分子机制解释”。识别入口保持不同，共有节点却能参与多类输入的输出组织。
 
@@ -134,38 +134,34 @@ Pruitt等2021年的研究以RLP23相关免疫为重要体系[5]。RLP23是细胞
 
 仍需理解的是：不同细胞如何控制信号阈值，各种小分子在组织中的时空分布如何，以及辅助NLR输出怎样与转录重编程共同决定保护效果。该路线的学习价值在于，遗传学发现可以经过多年研究，逐步长出蛋白、结构和化学层面的解释。
 
-## 自测与解释
+## 自测与复习
 
-**1. EDS1与脂肪酶相似，为什么不能仅凭序列判断其免疫功能是分解脂质？**
+??? question "1. EDS1与脂肪酶相似，为什么不能仅凭序列判断其免疫功能是分解脂质？"
+    **参考答案：**相似结构可以保留结合或支架功能，却改变催化能力；具体反应必须由直接证据支持。
 
-相似结构可以保留结合或支架功能，却改变催化能力；具体反应必须由直接证据支持。
+??? question "2. 某分支主要影响细胞死亡，是否说明它对抗病无关？"
+    **参考答案：**不说明。不同读数和实验背景可能揭示不同程度的贡献，细胞死亡与防御效果需要并行评价。
 
-**2. 某分支主要影响细胞死亡，是否说明它对抗病无关？**
+??? question "3. EDS1、PAD4、SAG101都参与免疫，能否将三者画成固定三聚体？"
+    **参考答案：**不合适。经典结构与功能研究支持EDS1分别与PAD4或SAG101形成异二聚体，其伙伴选择与分支功能相关。共同出现在一张网络图上，不等于永远同时占据一个复合体。
 
-不说明。不同读数和实验背景可能揭示不同程度的贡献，细胞死亡与防御效果需要并行评价。
+??? question "4. RLP23响应依赖EDS1–PAD4–ADR1，能否据此说所有表面受体都采用同样的TIR小分子链？"
+    **参考答案：**不能。该结果建立特定受体通路与该节点的联系；其他受体依赖程度和上游化学衔接仍需具体证据。节点共享不等于每一层机制完全相同。
 
-**3. EDS1、PAD4、SAG101都参与免疫，能否将三者画成固定三聚体？**
-
-不合适。经典结构与功能研究支持EDS1分别与PAD4或SAG101形成异二聚体，其伙伴选择与分支功能相关。共同出现在一张网络图上，不等于永远同时占据一个复合体。
-
-**4. RLP23响应依赖EDS1–PAD4–ADR1，能否据此说所有表面受体都采用同样的TIR小分子链？**
-
-不能。该结果建立特定受体通路与该节点的联系；其他受体依赖程度和上游化学衔接仍需具体证据。节点共享不等于每一层机制完全相同。
-
-## 核验与原始阅读
+## 参考文献
 
 按2026年9月核验，重点追踪1996—2022年经典转折；不将TIR产物、所有PRR或所有辅助NLR概括为无例外的统一机制。
 
 1. Parker JE et al. *Characterization of eds1, a mutation in Arabidopsis suppressing resistance to Peronospora parasitica specified by several different RPP genes.* The Plant Cell, 1996. [DOI](https://doi.org/10.1105/tpc.8.11.2033)
 2. Falk A et al. *EDS1, an essential component of R gene-mediated disease resistance in Arabidopsis has homology to eukaryotic lipases.* PNAS, 1999. [论文记录](https://pubmed.ncbi.nlm.nih.gov/10077677/)
 3. Feys BJ et al. *Direct interaction between the Arabidopsis disease resistance signaling proteins, EDS1 and PAD4.* The EMBO Journal, 2001. [DOI](https://doi.org/10.1093/emboj/20.19.5400)
-4. Lapin D et al. *A Coevolved EDS1-SAG101-NRG1 Module Mediates Cell Death Signaling by TIR-Domain Immune Receptors.* The Plant Cell, 2019. [论文记录](https://pubmed.ncbi.nlm.nih.gov/31311833/)
-5. Pruitt RN et al. *The EDS1–PAD4–ADR1 node mediates Arabidopsis pattern-triggered immunity.* Nature, 2021. [DOI](https://doi.org/10.1038/s41586-021-03829-0)
-6. Huang S et al. *Identification and receptor mechanism of TIR-catalyzed small molecules in plant immunity.* Science, 2022. [论文记录](https://pubmed.ncbi.nlm.nih.gov/35857645/)
-7. Wagner S et al. *Structural basis for signaling by exclusive EDS1 heteromeric complexes with SAG101 or PAD4 in plant innate immunity.* Cell Host & Microbe, 2013. [DOI](https://doi.org/10.1016/j.chom.2013.11.006)。
+4. García AV et al. *Balanced nuclear and cytoplasmic activities of EDS1 are required for a complete plant innate immune response.* PLOS Pathogens, 2010. [DOI](https://doi.org/10.1371/journal.ppat.1000970)。
+5. Wagner S et al. *Structural basis for signaling by exclusive EDS1 heteromeric complexes with SAG101 or PAD4 in plant innate immunity.* Cell Host & Microbe, 2013. [DOI](https://doi.org/10.1016/j.chom.2013.11.006)。
+6. Lapin D et al. *A Coevolved EDS1-SAG101-NRG1 Module Mediates Cell Death Signaling by TIR-Domain Immune Receptors.* The Plant Cell, 2019. [论文记录](https://pubmed.ncbi.nlm.nih.gov/31311833/)
+7. Pruitt RN et al. *The EDS1–PAD4–ADR1 node mediates Arabidopsis pattern-triggered immunity.* Nature, 2021. [DOI](https://doi.org/10.1038/s41586-021-03829-0)
 8. Sun X et al. *Pathogen effector recognition-dependent association of NRG1 with EDS1 and SAG101 in TNL receptor immunity.* Nature Communications, 2021. [DOI](https://doi.org/10.1038/s41467-021-23614-x)。
-9. Jia A et al. *TIR-catalyzed ADP-ribosylation reactions produce signaling molecules for plant immunity.* Science, 2022. [DOI](https://doi.org/10.1126/science.abq8180)。
-10. García AV et al. *Balanced nuclear and cytoplasmic activities of EDS1 are required for a complete plant innate immune response.* PLOS Pathogens, 2010. [DOI](https://doi.org/10.1371/journal.ppat.1000970)。
+9. Huang S et al. *Identification and receptor mechanism of TIR-catalyzed small molecules in plant immunity.* Science, 2022. [论文记录](https://pubmed.ncbi.nlm.nih.gov/35857645/)
+10. Jia A et al. *TIR-catalyzed ADP-ribosylation reactions produce signaling molecules for plant immunity.* Science, 2022. [DOI](https://doi.org/10.1126/science.abq8180)。
 
 [返回课题组研究脉络总览](index.md)
 

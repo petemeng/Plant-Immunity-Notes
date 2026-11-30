@@ -6,6 +6,11 @@ FLS3是番茄研究中发现的细胞表面受体激酶，能够识别鞭毛蛋�
 
 本篇的核心问题是：一个已被广泛研究的微生物分子，为什么仍然可以隐藏第二套识别系统？阅读目标是理解异常反应、自然变异、受体鉴定与动态比较怎样连续推动研究。初学者先掌握模式分子、受体依赖和自然群体变异三个概念即可。
 
+!!! info "阅读前先分清：概念与证据坐标"
+    **一个微生物蛋白可以提供不止一种识别信息。** 鞭毛蛋白是构成细菌鞭毛的重要蛋白。植物读取它时，并不一定把完整分子当作一个不可拆分的标签；不同受体可以接触其中不同的模式区域。flg22与flgII-28是用于描述两类识别信息的名称，FLS2与FLS3分别对应不同读取路线。两个片段来自同一类蛋白，不能据此合并受体；两个受体都具有胞外LRR和胞内激酶，也不能据此认定特异性相同。
+
+    还需区分同源受体与并行受体。番茄FLS2与拟南芥FLS2是跨物种比较中的对应成员；番茄FLS3则是同一植物中另一条鞭毛蛋白感知路线。把“番茄FLS2与拟南芥FLS2的差异”和“番茄FLS2与FLS3的差异”混在一起，会让后面的遗传推理失去对象。
+
 ## 关键年表
 
 | 年份 | 认识转折 | 原始研究 |
@@ -48,12 +53,6 @@ Roberts等2019年扩大对番茄自然变异的研究，显示不同材料的宿
 不能把这些差异解释成一个受体“先进”、另一个“落后”。不同组织和生态条件可能需要不同的信息读取方式。受体多样性提供的是不同的反应组合，而非一条单向升级路线。
 
 ## 怎样拆解2016年发现与2020年比较
-
-### 先修：一个微生物蛋白可以提供不止一种识别信息
-
-鞭毛蛋白是构成细菌鞭毛的重要蛋白。植物读取它时，并不一定把完整分子当作一个不可拆分的标签；不同受体可以接触其中不同的模式区域。flg22与flgII-28是用于描述两类识别信息的名称，FLS2与FLS3分别对应不同读取路线。两个片段来自同一类蛋白，不能据此合并受体；两个受体都具有胞外LRR和胞内激酶，也不能据此认定特异性相同。
-
-还需区分同源受体与并行受体。番茄FLS2与拟南芥FLS2是跨物种比较中的对应成员；番茄FLS3则是同一植物中另一条鞭毛蛋白感知路线。把“番茄FLS2与拟南芥FLS2的差异”和“番茄FLS2与FLS3的差异”混在一起，会让后面的遗传推理失去对象。
 
 ### 前史：2007年已经证明模式植物不能代表全部识别细节
 
@@ -119,31 +118,27 @@ Fir1研究进一步将早期细胞表面防御与受体信号相连，使FLS3史
 
 复习时可以从一个简单问题开始：若没有不同番茄材料之间的差异，研究者还会多快发现这条路线？它提醒我们，选择能暴露关键差异的材料是研究思路的一部分，天然多样性既是需要控制的背景，也是可以主动利用的知识来源。
 
-## 自测
+## 自测与复习
 
-**1. 两种片段都诱导ROS，是否表示它们共用同一受体？**
+??? question "1. 两种片段都诱导ROS，是否表示它们共用同一受体？"
+    **参考答案：**不是。ROS是多条路径的共同输出，需要受体依赖、结合和特异性证据区分上游识别。
 
-不是。ROS是多条路径的共同输出，需要受体依赖、结合和特异性证据区分上游识别。
+??? question "2. FLS3与FLS2的反应持续时间不同，有什么科学意义？"
+    **参考答案：**它提示受体可能以不同动态组织信号。是否带来不同抗性收益还需功能数据，不能只按曲线高低排名。
 
-**2. FLS3与FLS2的反应持续时间不同，有什么科学意义？**
+??? question "3. Fir1相关材料的MAP激酶读出正常，是否足以否定它参与免疫？"
+    **参考答案：**不能。ROS、转录和实际抗性可以由部分不同分支控制。一个读出正常只能限定该分支，不能替代其他已受影响的功能证据。
 
-它提示受体可能以不同动态组织信号。是否带来不同抗性收益还需功能数据，不能只按曲线高低排名。
+??? question "4. FLS2与FLS3共用某些伙伴，为什么仍然是不同受体？"
+    **参考答案：**受体身份取决于具体分子与识别特异性，共用下游资源不等于入口相同。遗传依赖和结合证据可以区分入口，伙伴研究解释它们怎样汇合。
 
-**3. Fir1相关材料的MAP激酶读出正常，是否足以否定它参与免疫？**
+## 参考文献
 
-不能。ROS、转录和实际抗性可以由部分不同分支控制。一个读出正常只能限定该分支，不能替代其他已受影响的功能证据。
-
-**4. FLS2与FLS3共用某些伙伴，为什么仍然是不同受体？**
-
-受体身份取决于具体分子与识别特异性，共用下游资源不等于入口相同。遗传依赖和结合证据可以区分入口，伙伴研究解释它们怎样汇合。
-
-## 原始论文
-
-1. Clarke CR, Chinchilla D, Hind SR, et al. *Allelic variation in two distinct Pseudomonas syringae flagellin epitopes modulates the strength of plant immune responses but not bacterial motility.* New Phytologist, 2013. [DOI](https://doi.org/10.1111/nph.12408)。
-2. Hind SR, Strickler SR, Boyle PC, et al. *Tomato receptor FLAGELLIN-SENSING 3 binds flgII-28 and activates the plant immune system.* Nature Plants, 2016. [DOI](https://doi.org/10.1038/nplants.2016.128)。
-3. Roberts R, Mainiero S, Powell AF, et al. *Natural variation for unusual host responses and flagellin-mediated immunity against Pseudomonas syringae in genetically diverse tomato accessions.* New Phytologist, 2019. [DOI](https://doi.org/10.1111/nph.15788)。
-4. Roberts R, Liu AE, Wan L, Geiger AM, Hind SR, Rosli HG, Martin GB. *Molecular Characterization of Differences between the Tomato Immune Receptors Flagellin Sensing 3 and Flagellin Sensing 2.* Plant Physiology, 2020. [PubMed](https://pubmed.ncbi.nlm.nih.gov/32503903/)。
-5. Robatzek S, Bittel P, Chinchilla D, et al. *Molecular identification and characterization of the tomato flagellin receptor LeFLS2, an orthologue of Arabidopsis FLS2 exhibiting characteristically different perception specificities.* Plant Molecular Biology, 2007. [DOI](https://doi.org/10.1007/s11103-007-9173-8)。
+1. Robatzek S, Bittel P, Chinchilla D, et al. *Molecular identification and characterization of the tomato flagellin receptor LeFLS2, an orthologue of Arabidopsis FLS2 exhibiting characteristically different perception specificities.* Plant Molecular Biology, 2007. [DOI](https://doi.org/10.1007/s11103-007-9173-8)。
+2. Clarke CR, Chinchilla D, Hind SR, et al. *Allelic variation in two distinct Pseudomonas syringae flagellin epitopes modulates the strength of plant immune responses but not bacterial motility.* New Phytologist, 2013. [DOI](https://doi.org/10.1111/nph.12408)。
+3. Hind SR, Strickler SR, Boyle PC, et al. *Tomato receptor FLAGELLIN-SENSING 3 binds flgII-28 and activates the plant immune system.* Nature Plants, 2016. [DOI](https://doi.org/10.1038/nplants.2016.128)。
+4. Roberts R, Mainiero S, Powell AF, et al. *Natural variation for unusual host responses and flagellin-mediated immunity against Pseudomonas syringae in genetically diverse tomato accessions.* New Phytologist, 2019. [DOI](https://doi.org/10.1111/nph.15788)。
+5. Roberts R, Liu AE, Wan L, Geiger AM, Hind SR, Rosli HG, Martin GB. *Molecular Characterization of Differences between the Tomato Immune Receptors Flagellin Sensing 3 and Flagellin Sensing 2.* Plant Physiology, 2020. [PubMed](https://pubmed.ncbi.nlm.nih.gov/32503903/)。
 6. Sobol G, Majhi BB, Pasmanik-Chor M, et al. *Tomato receptor-like cytoplasmic kinase Fir1 is involved in flagellin signaling and preinvasion immunity.* Plant Physiology, 2023（2022年在线发表）. [DOI](https://doi.org/10.1093/plphys/kiac577)。
 
 <!-- HISTORY READING LINKS -->

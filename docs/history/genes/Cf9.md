@@ -6,6 +6,11 @@ Cf-9是番茄叶霉病研究中的经典抗性基因，编码富亮氨酸重复�
 
 本篇的核心问题是：一个主要位于细胞表面的识别蛋白，如果自己没有胞内激酶，怎样把外部信息传进去？学习目标是把“遗传识别”“直接结合”“复合体传递”区分开，并理解为什么早期抗性研究不能简单套进PTI与ETI的二分格子。
 
+!!! info "阅读前先分清：概念与证据坐标"
+    **胞外LRR、跨膜区和短胞内尾各告诉我们什么。** LRR是富亮氨酸重复形成的蛋白骨架，可以参与分子接触，也可以影响蛋白折叠与伙伴装配。它的存在并不自动指定某种配体。Cf-9的跨膜区把胞外部分锚定在细胞表面，而短胞内尾缺少受体激酶那样的完整催化区域。这种拓扑提出一个必须解释的物理问题：膜外发生的事件，如何改变膜内蛋白活动？
+
+    可以对比两种解决方式。受体样激酶把外部感知、跨膜连接与内部催化集中在一个多结构域蛋白中；Cf-9这类RLP则必须依靠伙伴，使不同蛋白共同完成这套工作。两种方式都允许调控，也都可能具有高度特异性。Cf-9与某些模式识别受体共享表面位置，却又来自经典基因对基因抗性体系，这正说明历史遗传分类与今天的分子结构分类并非逐项对应。
+
 ## 关键年表
 
 | 年份 | 研究转折 | 原始研究 |
@@ -48,12 +53,6 @@ Postma等2016年研究以Cf-4为主，并提供匹配刺激后BAK1与Cf-4及Cf-9
 对Cf-9而言，这些工作共同回答了早年的核心空白：表面识别蛋白的状态变化能够通过激酶伙伴组织为跨膜信息传递。完整体系应写成受体及其相关伙伴的协作，而不是将全部功能归于Cf-9单个蛋白。
 
 ## 怎样阅读“识别”这个词
-
-### 先修：胞外LRR、跨膜区和短胞内尾各告诉我们什么
-
-LRR是富亮氨酸重复形成的蛋白骨架，可以参与分子接触，也可以影响蛋白折叠与伙伴装配。它的存在并不自动指定某种配体。Cf-9的跨膜区把胞外部分锚定在细胞表面，而短胞内尾缺少受体激酶那样的完整催化区域。这种拓扑提出一个必须解释的物理问题：膜外发生的事件，如何改变膜内蛋白活动？
-
-可以对比两种解决方式。受体样激酶把外部感知、跨膜连接与内部催化集中在一个多结构域蛋白中；Cf-9这类RLP则必须依靠伙伴，使不同蛋白共同完成这套工作。两种方式都允许调控，也都可能具有高度特异性。Cf-9与某些模式识别受体共享表面位置，却又来自经典基因对基因抗性体系，这正说明历史遗传分类与今天的分子结构分类并非逐项对应。
 
 ### 深读一：1996年高亲和结合为什么没有直接找出Cf-9受体界面
 
@@ -111,32 +110,28 @@ Cf-9依赖的Avr9反应，是明确的遗传与功能对应；这不应被不加
 
 复习时可给每条结论标注Cf-9、Cf-4或整个RLP类别。这样能直观看出哪些知识来自该受体本身，哪些来自家族比较，哪些只是合理预期。专业综述不是消除这些差别，而是让读者能够追踪推论经过了哪些步骤。
 
-## 自测
+## 自测与复习
 
-**1. Cf-9缺少胞内激酶域，是否意味着它不能触发胞内信号？**
+??? question "1. Cf-9缺少胞内激酶域，是否意味着它不能触发胞内信号？"
+    **参考答案：**不是。识别与催化可以分由复合体中的不同伙伴承担，是否有效取决于整个受体系统。
 
-不是。识别与催化可以分由复合体中的不同伙伴承担，是否有效取决于整个受体系统。
+??? question "2. Cf-4上的内吞结果能否直接写成Cf-9的已知机制？"
+    **参考答案：**不能。家族关系支持比较和假说，具体结论仍需说明在哪个受体及物种中获得。
 
-**2. Cf-4上的内吞结果能否直接写成Cf-9的已知机制？**
+??? question "3. 为什么不含Cf-9的膜也结合AVR9是重要信息？"
+    **参考答案：**它说明所测高亲和结合不随Cf-9抗性功能简单对应，因此不能把全部结合信号归给Cf-9。结合、功能受体身份和信号能力需要分别验证。
 
-不能。家族关系支持比较和假说，具体结论仍需说明在哪个受体及物种中获得。
+??? question "4. ACIK1是快速诱导基因，何种证据使它超出普通标记物？"
+    **参考答案：**其功能依赖及不同免疫系统间的比较提供了因果和选择性线索。单看RNA增加只能发现候选，不能说明它参与传递，更不能确定直接上游伙伴。
 
-**3. 为什么不含Cf-9的膜也结合AVR9是重要信息？**
-
-它说明所测高亲和结合不随Cf-9抗性功能简单对应，因此不能把全部结合信号归给Cf-9。结合、功能受体身份和信号能力需要分别验证。
-
-**4. ACIK1是快速诱导基因，何种证据使它超出普通标记物？**
-
-其功能依赖及不同免疫系统间的比较提供了因果和选择性线索。单看RNA增加只能发现候选，不能说明它参与传递，更不能确定直接上游伙伴。
-
-## 原始论文
+## 参考文献
 
 1. Jones DA, Thomas CM, Hammond-Kosack KE, Balint-Kurti PJ, Jones JDG. *Isolation of the tomato Cf-9 gene for resistance to Cladosporium fulvum by transposon tagging.* Science, 1994. [DOI](https://doi.org/10.1126/science.7973631)。
-2. Hammond-Kosack KE, Tang S, Harrison K, Jones JDG. *The tomato Cf-9 disease resistance gene functions in tobacco and potato to confer responsiveness to the fungal avirulence gene product avr 9.* The Plant Cell, 1998. [DOI](https://doi.org/10.1105/tpc.10.8.1251)。
-3. Liebrand TWH, van den Berg GCM, Zhang Z, et al. *Receptor-like kinase SOBIR1/EVR interacts with receptor-like proteins in plant immunity against fungal infection.* PNAS, 2013. [DOI](https://doi.org/10.1073/pnas.1220015110)。
-4. Postma J, Liebrand TWH, Bi G, et al. *Avr4 promotes Cf-4 receptor-like protein association with the BAK1/SERK3 receptor-like kinase to initiate receptor endocytosis and plant immunity.* New Phytologist, 2016. [DOI](https://doi.org/10.1111/nph.13802)。
-5. Kooman-Gersmann M, Honée G, Bonnema G, de Wit PJGM. *A High-Affinity Binding Site for the AVR9 Peptide Elicitor of Cladosporium fulvum Is Present on Plasma Membranes of Tomato and Other Solanaceous Plants.* The Plant Cell, 1996. [DOI](https://doi.org/10.1105/tpc.8.5.929)。
-6. Rowland O, Ludwig AA, Merrick CJ, et al. *Functional analysis of Avr9/Cf-9 rapidly elicited genes identifies a protein kinase, ACIK1, that is essential for full Cf-9-dependent disease resistance in tomato.* The Plant Cell, 2005（2004年在线发表）. [PubMed](https://pubmed.ncbi.nlm.nih.gov/15598806/)。
+2. Kooman-Gersmann M, Honée G, Bonnema G, de Wit PJGM. *A High-Affinity Binding Site for the AVR9 Peptide Elicitor of Cladosporium fulvum Is Present on Plasma Membranes of Tomato and Other Solanaceous Plants.* The Plant Cell, 1996. [DOI](https://doi.org/10.1105/tpc.8.5.929)。
+3. Hammond-Kosack KE, Tang S, Harrison K, Jones JDG. *The tomato Cf-9 disease resistance gene functions in tobacco and potato to confer responsiveness to the fungal avirulence gene product avr 9.* The Plant Cell, 1998. [DOI](https://doi.org/10.1105/tpc.10.8.1251)。
+4. Rowland O, Ludwig AA, Merrick CJ, et al. *Functional analysis of Avr9/Cf-9 rapidly elicited genes identifies a protein kinase, ACIK1, that is essential for full Cf-9-dependent disease resistance in tomato.* The Plant Cell, 2005（2004年在线发表）. [PubMed](https://pubmed.ncbi.nlm.nih.gov/15598806/)。
+5. Liebrand TWH, van den Berg GCM, Zhang Z, et al. *Receptor-like kinase SOBIR1/EVR interacts with receptor-like proteins in plant immunity against fungal infection.* PNAS, 2013. [DOI](https://doi.org/10.1073/pnas.1220015110)。
+6. Postma J, Liebrand TWH, Bi G, et al. *Avr4 promotes Cf-4 receptor-like protein association with the BAK1/SERK3 receptor-like kinase to initiate receptor endocytosis and plant immunity.* New Phytologist, 2016. [DOI](https://doi.org/10.1111/nph.13802)。
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

@@ -78,7 +78,7 @@ INF1研究将一个能够引起植物反应的分子放回具体互作背景[1]�
 
 ## 从2017到2019年：怎样在序列中读出执行分工？
 
-Adachi等2019年比较NLR的N端功能，提出MADA相关特征与部分NLR的执行能力相联系[6]。在NRC系统中，感受型和辅助型成员在这一类特征上表现出的差别，为“感知与执行并非同一任务”提供了分子层面的支持。这里关注的是进化和功能关系，不是仅凭一个短序列就对所有蛋白作绝对分类。
+Adachi等2019年比较NLR的N端功能，提出MADA相关特征与部分NLR的执行能力相联系[5]。在NRC系统中，感受型和辅助型成员在这一类特征上表现出的差别，为“感知与执行并非同一任务”提供了分子层面的支持。这里关注的是进化和功能关系，不是仅凭一个短序列就对所有蛋白作绝对分类。
 
 对初学者而言，重要的是看到从遗传到结构域层面的提问转换。2017年回答哪些感受者需要哪些助手；2019年进一步追问承担执行的成员是否保留某些共同分子能力。共同特征可以为研究提出候选，但不能绕过具体蛋白状态和功能证据，尤其不能把所有没有典型特征的NLR直接宣布为无功能。
 
@@ -86,7 +86,7 @@ Adachi等2019年比较NLR的N端功能，提出MADA相关特征与部分NLR的�
 
 在网络架构建立后，至少有两种物理模型可以竞争。感受型NLR可能与辅助NLR一起进入稳定的大型活性复合体；也可能在触发辅助成员后与其分开，由辅助成员形成执行装置。两种模型都能解释遗传依赖，却对最后的复合体组成作出不同预期。
 
-Contreras等分析了代表性NRC2相关体系，发现感受型NLR激活伴随NRC2寡聚化；所分析的Rx并没有进入稳定的NRC2寡聚体，而NRC2则积累于膜相关位置[5]。这些观察支持“激活后释放”的工作模型：感受者提供启动关系，辅助者随后进入不同的组装与空间状态。
+Contreras等分析了代表性NRC2相关体系，发现感受型NLR激活伴随NRC2寡聚化；所分析的Rx并没有进入稳定的NRC2寡聚体，而NRC2则积累于膜相关位置[6]。这些观察支持“激活后释放”的工作模型：感受者提供启动关系，辅助者随后进入不同的组装与空间状态。
 
 该模型的意义是将网络分工放到时间轴上。识别时需要的伙伴，不一定是最后稳定装配体的永久成员；由此，终点复合体分析和早期激活关系不能互相替代。没有在终点结构中发现感受者，并不说明它对启动不重要；反过来，早期依赖也不能证明感受者必须一直留在执行体内。
 
@@ -109,25 +109,21 @@ INF1历史包含Govers及Wageningen的合作背景；2009年基因组工作是�
 
 开放问题包括不同谱系怎样组织感受与执行、辅助网络的冗余怎样维持稳健性，以及细胞结构和时间尺度怎样改变互作解释。学习时可比较三个尺度：基因组告诉我们可能有哪些组件，遗传学约束功能关系，细胞与蛋白证据解释关系如何发生。
 
-## 自测与解释
+## 自测与复习
 
-**1. 自噬相关斑点更多，能否直接说明自噬带来的抗病效果更强？**
+??? question "1. 自噬相关斑点更多，能否直接说明自噬带来的抗病效果更强？"
+    **参考答案：**不能。斑点数量、通量、货物选择和植物结局不是同一指标，需要相应证据连接。
 
-不能。斑点数量、通量、货物选择和植物结局不是同一指标，需要相应证据连接。
+??? question "2. 某感受型NLR依赖NRC，是否已经证明二者始终处在一个稳定复合体？"
+    **参考答案：**没有。遗传依赖允许多种物理关系，稳定或短暂接触及激活后的分离需要专门研究。
 
-**2. 某感受型NLR依赖NRC，是否已经证明二者始终处在一个稳定复合体？**
+??? question "3. NRC2、NRC3、NRC4存在部分冗余，为什么不能直接把它们当成同一种蛋白？"
+    **参考答案：**冗余只表示在某些具体功能中能够提供重叠支持，网络仍包含伙伴偏好和不同依赖组合。某一感受者允许替代，不保证所有感受者和环境都允许替代。
 
-没有。遗传依赖允许多种物理关系，稳定或短暂接触及激活后的分离需要专门研究。
+??? question "4. 最终NRC2寡聚体里没有稳定检测到感受型NLR，是否说明感受者没有作用？"
+    **参考答案：**不是。感受者可能负责启动辅助成员，随后不进入最终稳定装配体。需要把激活阶段与执行阶段分开，不能用终点组成否定早期的必要关系。
 
-**3. NRC2、NRC3、NRC4存在部分冗余，为什么不能直接把它们当成同一种蛋白？**
-
-冗余只表示在某些具体功能中能够提供重叠支持，网络仍包含伙伴偏好和不同依赖组合。某一感受者允许替代，不保证所有感受者和环境都允许替代。
-
-**4. 最终NRC2寡聚体里没有稳定检测到感受型NLR，是否说明感受者没有作用？**
-
-不是。感受者可能负责启动辅助成员，随后不进入最终稳定装配体。需要把激活阶段与执行阶段分开，不能用终点组成否定早期的必要关系。
-
-## 核验与原始阅读
+## 参考文献
 
 按2026年9月核验，精选1998—2023年经典节点，重点区分基因组预测、功能依赖和蛋白装配三个证据层次。
 
@@ -135,8 +131,8 @@ INF1历史包含Govers及Wageningen的合作背景；2009年基因组工作是�
 2. Haas BJ et al. *Genome sequence and analysis of the Irish potato famine pathogen Phytophthora infestans.* Nature, 2009. [DOI](https://doi.org/10.1038/nature08358)
 3. Dagdas YF et al. *An effector of the Irish potato famine pathogen antagonizes a host autophagy cargo receptor.* eLife, 2016. [DOI](https://doi.org/10.7554/eLife.10856)
 4. Wu CH et al. *NLR network mediates immunity to diverse plant pathogens.* PNAS, 2017. [论文记录](https://pubmed.ncbi.nlm.nih.gov/28698366/)
-5. Contreras MP et al. *Sensor NLR immune proteins activate oligomerization of their NRC helpers in response to plant pathogens.* The EMBO Journal, 2023（在线发表于2022年末）. [DOI](https://doi.org/10.15252/embj.2022111519)
-6. Adachi H et al. *An N-terminal motif in NLR immune receptors is functionally conserved across distantly related plant species.* eLife, 2019. [DOI](https://doi.org/10.7554/eLife.49956)。
+5. Adachi H et al. *An N-terminal motif in NLR immune receptors is functionally conserved across distantly related plant species.* eLife, 2019. [DOI](https://doi.org/10.7554/eLife.49956)。
+6. Contreras MP et al. *Sensor NLR immune proteins activate oligomerization of their NRC helpers in response to plant pathogens.* The EMBO Journal, 2023（在线发表于2022年末）. [DOI](https://doi.org/10.15252/embj.2022111519)
 
 [返回课题组研究脉络总览](index.md)
 

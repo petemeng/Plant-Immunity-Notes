@@ -60,7 +60,7 @@ RPM1相关识别提出一个有启发性的问题：两个不同的微生物蛋�
 
 ## 第二项证据深读：RPS2读取同一节点，为什么并非重复RPM1？
 
-Mackey等2003年的工作与Axtell和Staskawicz的同期研究共同推进了RIN4–RPS2模型[2,6]。这里的关键状态变化与RPM1案例不同：RIN4的消失及其对RPS2相关活动的限制，被放入免疫启动的解释中。相同宿主节点由此可以连接两个受体，但受体读取的状态与功能关系并不相同。
+Mackey等2003年的工作与Axtell和Staskawicz的同期研究共同推进了RIN4–RPS2模型[2,3]。这里的关键状态变化与RPM1案例不同：RIN4的消失及其对RPS2相关活动的限制，被放入免疫启动的解释中。相同宿主节点由此可以连接两个受体，但受体读取的状态与功能关系并不相同。
 
 这使“一个蛋白对应一个功能”的记忆方式失效。RIN4在正常状态下可以参与调控，又能在不同异常状态下成为不同受体系统的线索。对一个节点的作用方向，必须说明具体状态、受体背景和读出。不能因为其缺失能够解除某种限制，就说RIN4在所有情境中都是对植物有害的因子。
 
@@ -68,7 +68,7 @@ Mackey等2003年的工作与Axtell和Staskawicz的同期研究共同推进了RIN
 
 ## 2004年的修订：被监视的对象不一定解释全部微生物作用
 
-Belkhadir等随后检验RIN4的功能边界，发现在所研究背景中，去掉RIN4并没有消除相关微生物分子的全部作用[3]。这不是简单推翻RIN4识别模型，而是把两个问题分开：免疫受体依据什么线索启动，以及微生物分子在宿主中具有哪些全部作用。
+Belkhadir等随后检验RIN4的功能边界，发现在所研究背景中，去掉RIN4并没有消除相关微生物分子的全部作用[4]。这不是简单推翻RIN4识别模型，而是把两个问题分开：免疫受体依据什么线索启动，以及微生物分子在宿主中具有哪些全部作用。
 
 初学者可以将它表示为三个集合：能与某分子接触的宿主对象、受到其影响的宿主过程，以及被受体监测的异常线索。这三个集合可能重叠，却不必完全一致。RIN4能够处在交汇处，但不因此覆盖所有成员。一个机制被深入研究后，其适用范围反而可以比最初的直觉更精确，这正是后续研究的价值。
 
@@ -76,13 +76,13 @@ Belkhadir等随后检验RIN4的功能边界，发现在所研究背景中，去�
 
 RIN4研究主要围绕可明确区分的宿主与微生物因素展开；自然根部却同时接触大量微生物。若将免疫只定义成排斥一切微生物，很难解释健康植物根内仍存在稳定而有组织的群落。因此，研究必须从“面对一个微生物时怎样响应”扩展为“宿主环境怎样筛选整个群落”。
 
-Lundberg等2012年比较土壤、根际和根内相关细菌群落[4]。三种空间不应混为一谈：土壤提供可进入的来源，根附近受植物环境影响，根内则体现进一步筛选。研究发现群落并非周围土壤的简单随机复制，为宿主与环境共同塑造组成提供了基础图景。
+Lundberg等2012年比较土壤、根际和根内相关细菌群落[5]。三种空间不应混为一谈：土壤提供可进入的来源，根附近受植物环境影响，根内则体现进一步筛选。研究发现群落并非周围土壤的简单随机复制，为宿主与环境共同塑造组成提供了基础图景。
 
 “核心微生物组”也不是一张脱离条件的永久清单。相同分类单元可能包含功能不同的成员，不同土壤又提供不同来源。某类群反复出现，说明它在研究范围内具有稳定关联，却不能直接说明它一定有益、不可替代或决定健康。2012年工作的重要性，是建立可比较的群落坐标，为之后寻找机制提供对象。
 
 ## 第三项证据深读：磷胁迫研究怎样把群落图谱接回分子调控？
 
-Castrillo等2017年将磷饥饿响应与根部微生物群联系起来，并聚焦PHR1等宿主营养调控因素[5]。PHR1是转录调节层面的节点，不是某一种细菌的识别受体。研究支持它既参与营养胁迫程序，也直接调节部分免疫相关基因，使资源状态与防御输出在宿主表达网络中发生连接。
+Castrillo等2017年将磷饥饿响应与根部微生物群联系起来，并聚焦PHR1等宿主营养调控因素[6]。PHR1是转录调节层面的节点，不是某一种细菌的识别受体。研究支持它既参与营养胁迫程序，也直接调节部分免疫相关基因，使资源状态与防御输出在宿主表达网络中发生连接。
 
 这里有两类需要区分的关系。营养环境可以直接改变微生物生长，从而改变群落；营养响应的宿主调控网络也可以改变植物给微生物提供的环境和防御条件。论文结合宿主遗传、可定义群落和表达调控证据，支持后一类连接具有真实贡献，而不只是“缺磷与群落变化一起出现”的相关性。
 
@@ -106,34 +106,30 @@ RIN4历史应同时阅读Mackey等与Axtell、Staskawicz的同期研究；2012�
 
 尚未解决的共同问题是：在不断变化的组织与环境中，植物如何设置既保护自己又容纳共生的阈值？这一研究脉络给出的学习点，是敢于改变问题的尺度，同时维持对必要性、充分性和条件依赖性的严格区分。
 
-## 自测与解释
+## 自测与复习
 
-**1. RIN4参与某个识别事件，能否推断它是相应微生物分子的唯一作用对象？**
+??? question "1. RIN4参与某个识别事件，能否推断它是相应微生物分子的唯一作用对象？"
+    **参考答案：**不能。识别线索与全部功能靶点不是同一概念，2004年的后续研究正说明了这种外推风险。
 
-不能。识别线索与全部功能靶点不是同一概念，2004年的后续研究正说明了这种外推风险。
+??? question "2. 在健康根中富集的微生物是否一定能促进健康？"
+    **参考答案：**不一定。健康状态可能允许它富集；要判定贡献，还需功能干预和适当的植物结局证据。
 
-**2. 在健康根中富集的微生物是否一定能促进健康？**
+??? question "3. RPM1与RPS2都联系RIN4，为什么不能将它们视为重复受体？"
+    **参考答案：**它们与RIN4不同状态具有不同关系，共用宿主节点不等于读取相同变化。网络中的交汇既可以节约共同对象，也可以形成不同的信息分支。
 
-不一定。健康状态可能允许它富集；要判定贡献，还需功能干预和适当的植物结局证据。
+??? question "4. PHR1影响根部群落和免疫，是否表示它直接识别所有根部细菌？"
+    **参考答案：**不是。它是宿主营养与表达调控节点，可以通过改变植物状态影响群落和防御。调节微生物组成与直接作为微生物配体受体，是不同分子功能。
 
-**3. RPM1与RPS2都联系RIN4，为什么不能将它们视为重复受体？**
-
-它们与RIN4不同状态具有不同关系，共用宿主节点不等于读取相同变化。网络中的交汇既可以节约共同对象，也可以形成不同的信息分支。
-
-**4. PHR1影响根部群落和免疫，是否表示它直接识别所有根部细菌？**
-
-不是。它是宿主营养与表达调控节点，可以通过改变植物状态影响群落和防御。调节微生物组成与直接作为微生物配体受体，是不同分子功能。
-
-## 核验与原始阅读
+## 参考文献
 
 按2026年9月核验；精选2002—2017年两个相互关联的研究分支，未穷尽NLR、细胞死亡和群落研究。
 
 1. Mackey D et al. *RIN4 interacts with Pseudomonas syringae type III effector molecules and is required for RPM1-mediated resistance in Arabidopsis.* Cell, 2002. [论文记录](https://pubmed.ncbi.nlm.nih.gov/11955429/)
-2. Mackey D et al. *Arabidopsis RIN4 is a target of the type III virulence effector AvrRpt2 and modulates RPS2-mediated resistance.* Cell, 2003. [论文记录](https://pubmed.ncbi.nlm.nih.gov/12581527/)
-3. Belkhadir Y et al. *Arabidopsis RIN4 negatively regulates disease resistance mediated by RPS2 and RPM1 downstream or independent of the NDR1 signal modulator and is not required for the virulence functions of bacterial type III effectors AvrRpt2 or AvrRpm1.* The Plant Cell, 2004. [论文记录](https://pubmed.ncbi.nlm.nih.gov/15361584/)
-4. Lundberg DS et al. *Defining the core Arabidopsis thaliana root microbiome.* Nature, 2012. [DOI](https://doi.org/10.1038/nature11237)
-5. Castrillo G et al. *Root microbiota drive direct integration of phosphate stress and immunity.* Nature, 2017. [DOI](https://doi.org/10.1038/nature21417)
-6. Axtell MJ, Staskawicz BJ. *Initiation of RPS2-specified disease resistance in Arabidopsis is coupled to the AvrRpt2-directed elimination of RIN4.* Cell, 2003. [同期独立论文](https://doi.org/10.1016/S0092-8674(03)00036-9)。作为模型汇合的阅读对象，不归为Dangl团队论文。
+2. Axtell MJ, Staskawicz BJ. *Initiation of RPS2-specified disease resistance in Arabidopsis is coupled to the AvrRpt2-directed elimination of RIN4.* Cell, 2003. [同期独立论文](https://doi.org/10.1016/S0092-8674(03)00036-9)。作为模型汇合的阅读对象，不归为Dangl团队论文。
+3. Mackey D et al. *Arabidopsis RIN4 is a target of the type III virulence effector AvrRpt2 and modulates RPS2-mediated resistance.* Cell, 2003. [论文记录](https://pubmed.ncbi.nlm.nih.gov/12581527/)
+4. Belkhadir Y et al. *Arabidopsis RIN4 negatively regulates disease resistance mediated by RPS2 and RPM1 downstream or independent of the NDR1 signal modulator and is not required for the virulence functions of bacterial type III effectors AvrRpt2 or AvrRpm1.* The Plant Cell, 2004. [论文记录](https://pubmed.ncbi.nlm.nih.gov/15361584/)
+5. Lundberg DS et al. *Defining the core Arabidopsis thaliana root microbiome.* Nature, 2012. [DOI](https://doi.org/10.1038/nature11237)
+6. Castrillo G et al. *Root microbiota drive direct integration of phosphate stress and immunity.* Nature, 2017. [DOI](https://doi.org/10.1038/nature21417)
 
 [返回课题组研究脉络总览](index.md)
 

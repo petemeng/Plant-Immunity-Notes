@@ -110,33 +110,28 @@ Asai、Sheen、Ausubel、Boller等合作建立早期框架；Mao、张曙群等�
 
 这段历史还展示了“通路顺序”与“生理贡献”的区别。某蛋白位于上游，不意味着它只服务这一条下游路线；某个输出依赖MPK3/MPK6，也不意味着所有被这两种激酶调节的过程都属于免疫。发育和应激共享调控组分，正是解释突变表型时必须考虑背景的原因。
 
-## 自测
+## 自测与复习
 
-**1. 单个mpk3突变体某项表型不明显，能证明MPK3不参与该过程吗？**
+??? question "1. 单个mpk3突变体某项表型不明显，能证明MPK3不参与该过程吗？"
+    **参考答案：**不能。MPK6等成员可能补偿。还应检查所测输出与时间窗口，同时注意多基因材料的发育混杂。
 
-解析：不能。MPK6等成员可能补偿。还应检查所测输出与时间窗口，同时注意多基因材料的发育混杂。
+??? question "2. 为什么不应继续把MEKK1–MKK4/5–MPK3/6写成所有模式免疫的唯一通路？"
+    **参考答案：**早期功能模型之后已有更细的遗传和生化证据，MAPKKK3/5是该分支的重要上游，MEKK1则需结合其他MAPK分支讨论。模型必须标注证据时期与条件。
 
-**2. 为什么不应继续把MEKK1–MKK4/5–MPK3/6写成所有模式免疫的唯一通路？**
+??? question "3. MPK6调节ACS蛋白与MPK3/6调节WRKY33，代表哪两种不同输出方式？"
+    **参考答案：**前者连接已有代谢酶的状态与积累，后者连接转录因子及其下游合成基因。二者说明同一类激酶可以同时调节蛋白层面和表达层面的过程。
 
-解析：早期功能模型之后已有更细的遗传和生化证据，MAPKKK3/5是该分支的重要上游，MEKK1则需结合其他MAPK分支讨论。模型必须标注证据时期与条件。
+??? question "4. 为何MAPK相关叶绿体ROS不能直接与RBOHD依赖的胞外ROS画等号？"
+    **参考答案：**它们的来源、区室和生理背景不同。持续MAPK活动可以影响光合作用与叶绿体氧化状态，而RBOHD是膜上的氧化酶；共同使用ROS这一总称不等于同一机制。
 
-**3. MPK6调节ACS蛋白与MPK3/6调节WRKY33，代表哪两种不同输出方式？**
+## 参考文献
 
-解析：前者连接已有代谢酶的状态与积累，后者连接转录因子及其下游合成基因。二者说明同一类激酶可以同时调节蛋白层面和表达层面的过程。
-
-**4. 为何MAPK相关叶绿体ROS不能直接与RBOHD依赖的胞外ROS画等号？**
-
-解析：它们的来源、区室和生理背景不同。持续MAPK活动可以影响光合作用与叶绿体氧化状态，而RBOHD是膜上的氧化酶；共同使用ROS这一总称不等于同一机制。
-
-## 原始论文与推荐阅读
-
-- Asai T et al. *MAP kinase signalling cascade in Arabidopsis innate immunity.* Nature, 2002;415:977–983. [DOI](https://doi.org/10.1038/415977a)。
-- Bi G et al. *Receptor-like cytoplasmic kinases directly link diverse pattern recognition receptors to the activation of mitogen-activated protein kinase cascades in Arabidopsis.* The Plant Cell, 2018;30:1543–1561. [DOI](https://doi.org/10.1105/tpc.17.00981)。
-- Mao G et al. *Phosphorylation of a WRKY transcription factor by two pathogen-responsive MAPKs drives phytoalexin biosynthesis in Arabidopsis.* The Plant Cell, 2011;23:1639–1653. [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3101563/)。
-- Su J et al. *Regulation of stomatal immunity by interdependent functions of a pathogen-responsive MPK3/MPK6 cascade and abscisic acid.* The Plant Cell, 2017;29:526–542. [DOI](https://doi.org/10.1105/tpc.16.00577)。
-- Su J et al. *Active photosynthetic inhibition mediated by MPK3/MPK6 is critical to effector-triggered immunity.* PLOS Biology, 2018;16:e2004122. [DOI](https://doi.org/10.1371/journal.pbio.2004122)。
-
-- Liu Y, Zhang S. *Phosphorylation of 1-aminocyclopropane-1-carboxylic acid synthase by MPK6, a stress-responsive mitogen-activated protein kinase, induces ethylene biosynthesis in Arabidopsis.* The Plant Cell, 2004;16:3386–3399. [DOI](https://doi.org/10.1105/tpc.104.026609)。
+1. Asai T et al. *MAP kinase signalling cascade in Arabidopsis innate immunity.* Nature, 2002;415:977–983. [DOI](https://doi.org/10.1038/415977a)。
+2. Liu Y, Zhang S. *Phosphorylation of 1-aminocyclopropane-1-carboxylic acid synthase by MPK6, a stress-responsive mitogen-activated protein kinase, induces ethylene biosynthesis in Arabidopsis.* The Plant Cell, 2004;16:3386–3399. [DOI](https://doi.org/10.1105/tpc.104.026609)。
+3. Mao G et al. *Phosphorylation of a WRKY transcription factor by two pathogen-responsive MAPKs drives phytoalexin biosynthesis in Arabidopsis.* The Plant Cell, 2011;23:1639–1653. [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3101563/)。
+4. Su J et al. *Regulation of stomatal immunity by interdependent functions of a pathogen-responsive MPK3/MPK6 cascade and abscisic acid.* The Plant Cell, 2017;29:526–542. [DOI](https://doi.org/10.1105/tpc.16.00577)。
+5. Bi G et al. *Receptor-like cytoplasmic kinases directly link diverse pattern recognition receptors to the activation of mitogen-activated protein kinase cascades in Arabidopsis.* The Plant Cell, 2018;30:1543–1561. [DOI](https://doi.org/10.1105/tpc.17.00981)。
+6. Su J et al. *Active photosynthetic inhibition mediated by MPK3/MPK6 is critical to effector-triggered immunity.* PLOS Biology, 2018;16:e2004122. [DOI](https://doi.org/10.1371/journal.pbio.2004122)。
 
 <!-- HISTORY READING LINKS -->
 ## 配套阅读

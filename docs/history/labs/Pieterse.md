@@ -75,9 +75,9 @@ Verhagen等[3]把根部和叶片、诱导阶段和后续响应放在同一个比
 
 2008年MYB72工作[4]首先把一个根部转录因子放入ISR起始过程。转录因子的基本作用是调控其他基因表达，它与直接在胞外发挥作用的化合物属于不同层次。因此，找到MYB72之后，关键不是立即把它命名为移动信号，而是寻找它改变的根部生理过程。
 
-Zamioudis、Hanson与Pieterse在2014年[6]比较相关遗传背景的根部表达，进一步找到MYB72依赖的β-葡萄糖苷酶BGLU42，并将其与ISR和向根际释放缺铁相关酚类物质联系起来。这里出现了一个有实质内容的连接：根部转录程序能够控制代谢物的处理与释放，而获得营养和建立防御准备可以共享部分局部调控环节。缺铁响应因此不仅是免疫研究中的环境噪声，还可能帮助解释有益菌与宿主如何共同改变根际条件。
+Zamioudis、Hanson与Pieterse在2014年[5]比较相关遗传背景的根部表达，进一步找到MYB72依赖的β-葡萄糖苷酶BGLU42，并将其与ISR和向根际释放缺铁相关酚类物质联系起来。这里出现了一个有实质内容的连接：根部转录程序能够控制代谢物的处理与释放，而获得营养和建立防御准备可以共享部分局部调控环节。缺铁响应因此不仅是免疫研究中的环境噪声，还可能帮助解释有益菌与宿主如何共同改变根际条件。
 
-2018年研究[5]把这个连接进一步落到香豆素上。糖基化的储存形式与去除糖基后的形式具有不同化学性质；论文讨论的scopolin与scopoletin关系，使“植物产生了某种化合物”和“根际实际接触到哪种化合物”成为需要分别测量的问题。MYB72相关程序、BGLU42与分泌代谢变化共同提供了比单个基因表型更具体的生理解释。
+2018年研究[6]把这个连接进一步落到香豆素上。糖基化的储存形式与去除糖基后的形式具有不同化学性质；论文讨论的scopolin与scopoletin关系，使“植物产生了某种化合物”和“根际实际接触到哪种化合物”成为需要分别测量的问题。MYB72相关程序、BGLU42与分泌代谢变化共同提供了比单个基因表型更具体的生理解释。
 
 与此同时，微生物不是对同一代谢物作出一致反应的集合。论文中所比较的部分有益根际细菌与部分真菌表现不同，这支持植物分泌物具有选择效应；它不支持把整个微生物世界分成“都耐受的有益菌”和“都敏感的病原菌”。群落是在化学环境、营养竞争、微生物彼此作用等条件下形成的，单个代谢物可以改变这些条件，却不会独自决定全部成员。
 
@@ -90,8 +90,8 @@ Zamioudis、Hanson与Pieterse在2014年[6]比较相关遗传背景的根部表�
 | 系统保护是否只有SAR一种机制？ | 保护表型与水杨酸、PR表达的分离[1] | 相近保护结果可以有不同分子状态 | 替代路线依赖什么？ |
 | 不同路线是否完全独立？ | 激素相关遗传背景及NPR1依赖[2] | 上游分工与共享节点可以共存 | 共享节点怎样处理不同输入？ |
 | 叶片没有持续激活，保护从何而来？ | 根、叶及不同响应阶段的表达比较[3] | 准备状态改变后续反应能力 | 这种能力如何建立和保持？ |
-| 根部什么过程启动这种状态？ | MYB72与BGLU42的遗传和表达联系[4,6] | 局部转录调控连接免疫与缺铁生理 | 哪些代谢变化具有功能贡献？ |
-| 植物怎样影响相遇的微生物？ | 香豆素与微生物群落证据[5] | 分泌化学参与根际选择 | 不同土壤中选择与系统保护如何耦合？ |
+| 根部什么过程启动这种状态？ | MYB72与BGLU42的遗传和表达联系[4,5] | 局部转录调控连接免疫与缺铁生理 | 哪些代谢变化具有功能贡献？ |
+| 植物怎样影响相遇的微生物？ | 香豆素与微生物群落证据[6] | 分泌化学参与根际选择 | 不同土壤中选择与系统保护如何耦合？ |
 
 ## 合作边界与开放问题
 
@@ -99,25 +99,21 @@ Zamioudis、Hanson与Pieterse在2014年[6]比较相关遗传背景的根部表�
 
 仍需回答的问题包括：不同微生物如何产生不同的预激状态，保护效果在自然土壤中怎样保持，以及营养收益和免疫代价怎样共同决定植物表现。这里最值得学习的是从稳定的生物学现象出发，再逐步收窄到能够检验的分子环节。
 
-## 自测与解释
+## 自测与复习
 
-**1. 叶片PR1没有升高，能否判定根际细菌没有诱导任何保护？**
+??? question "1. 叶片PR1没有升高，能否判定根际细菌没有诱导任何保护？"
+    **参考答案：**不能。单个标志基因并不覆盖所有系统防御状态，应结合后续响应和植物保护结果。
 
-不能。单个标志基因并不覆盖所有系统防御状态，应结合后续响应和植物保护结果。
+??? question "2. MYB72对系统抗性必需，能否据此认定它就是长距离移动信号？"
+    **参考答案：**不能。局部起始调节与信号移动是不同命题，需要不同证据证明。
 
-**2. MYB72对系统抗性必需，能否据此认定它就是长距离移动信号？**
+??? question "3. 1998年ISR依赖NPR1，为什么不能直接改称为“经典水杨酸SAR”？"
+    **参考答案：**共享调控节点不等于共享所有输入和输出。该体系的其他遗传依赖及分子表达特征支持它与经典SAR存在区别；NPR1参与其中说明网络重叠，不能替代对整条路线的判定。
 
-不能。局部起始调节与信号移动是不同命题，需要不同证据证明。
+??? question "4. 在根组织中检测到香豆素增加，能否直接预测根际群落会怎样改变？"
+    **参考答案：**不能。需要区分组织内含量、实际释放的化学形式与根际可利用程度，还要考虑不同微生物对化合物的响应及它们之间的作用。2014—2018年的推进正是把转录、代谢处理、分泌和群落这些层次连接起来。
 
-**3. 1998年ISR依赖NPR1，为什么不能直接改称为“经典水杨酸SAR”？**
-
-共享调控节点不等于共享所有输入和输出。该体系的其他遗传依赖及分子表达特征支持它与经典SAR存在区别；NPR1参与其中说明网络重叠，不能替代对整条路线的判定。
-
-**4. 在根组织中检测到香豆素增加，能否直接预测根际群落会怎样改变？**
-
-不能。需要区分组织内含量、实际释放的化学形式与根际可利用程度，还要考虑不同微生物对化合物的响应及它们之间的作用。2014—2018年的推进正是把转录、代谢处理、分泌和群落这些层次连接起来。
-
-## 核验与原始阅读
+## 参考文献
 
 按2026年9月核验，精选1996—2018年的连续转折；不把特定ISR体系的激素依赖推广为全部有益微生物互作。历史论文中WCS417的物种名称按原文保留，不由名称变化推断研究对象改变。
 
@@ -125,8 +121,8 @@ Zamioudis、Hanson与Pieterse在2014年[6]比较相关遗传背景的根部表�
 2. Pieterse CM et al. *A novel signaling pathway controlling induced systemic resistance in Arabidopsis.* The Plant Cell, 1998. [DOI](https://doi.org/10.1105/tpc.10.9.1571)
 3. Verhagen BWM et al. *The transcriptome of rhizobacteria-induced systemic resistance in Arabidopsis.* Molecular Plant-Microbe Interactions, 2004. [DOI](https://doi.org/10.1094/MPMI.2004.17.8.895)
 4. Van der Ent S et al. *MYB72 is required in early signaling steps of rhizobacteria-induced systemic resistance in Arabidopsis.* Plant Physiology, 2008. [论文记录](https://pubmed.ncbi.nlm.nih.gov/18218967/)
-5. Stringlis IA et al. *MYB72-dependent coumarin exudation shapes root microbiome assembly to promote plant health.* PNAS, 2018. [DOI](https://doi.org/10.1073/pnas.1722335115)
-6. Zamioudis C, Hanson J, Pieterse CMJ. *β-Glucosidase BGLU42 is a MYB72-dependent key regulator of rhizobacteria-induced systemic resistance and modulates iron deficiency responses in Arabidopsis roots.* New Phytologist, 2014. [DOI](https://doi.org/10.1111/nph.12980)
+5. Zamioudis C, Hanson J, Pieterse CMJ. *β-Glucosidase BGLU42 is a MYB72-dependent key regulator of rhizobacteria-induced systemic resistance and modulates iron deficiency responses in Arabidopsis roots.* New Phytologist, 2014. [DOI](https://doi.org/10.1111/nph.12980)
+6. Stringlis IA et al. *MYB72-dependent coumarin exudation shapes root microbiome assembly to promote plant health.* PNAS, 2018. [DOI](https://doi.org/10.1073/pnas.1722335115)
 
 [返回课题组研究脉络总览](index.md)
 
